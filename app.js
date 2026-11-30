@@ -81,7 +81,8 @@ function align(T, H){
 
 // ---------- Dữ liệu ----------
 let vidOffset = store.get("vidOffset", {});   // {videoId: giây}
-function segs(c){ const d=vidOffset[c.source?.videoId]||0; return c.segments.map((s,i)=>{ const o=(overrides[c.id]||{})[i]; if(o) return {...s, start:o.start, end:o.end, edited:true}; return d ? {...s, start:Math.max(0,s.start+d), end:Math.max(0.5,s.end+d), edited:true} : s; }); }
+function vkey(c){ const s=c?.source||{}; return s.platform==="mp4" ? "mp4:"+(s.file||"").split("/").pop() : s.videoId; }
+function segs(c){ const d=vidOffset[vkey(c)]||0, src=c.source?.platform||"youtube"; return c.segments.map((s,i)=>{ const o=(overrides[c.id]||{})[i]; if(o && (o.p||"youtube")===src) return {...s, start:o.start, end:o.end, edited:true}; return d ? {...s, start:Math.max(0,s.start+d), end:Math.max(0.5,s.end+d), edited:true} : s; }); }
 function seg(){ return clip ? segs(clip)[segIdx] : null; }
 async function loadClips(){
   let base=[];
@@ -117,16 +118,34 @@ function renderLib(){
 let yt=null, ytReady=false, ytPending=null, watchTimer=null, segEndAt=null, onSegEnd=null;
 window.onYouTubeIframeAPIReady = () => { ytReady=true; if(ytPending){ const p=ytPending; ytPending=null; createPlayer(p); } };
 (function(){ const s=document.createElement("script"); s.src="https://www.youtube.com/iframe_api"; s.onerror=()=>setStatus("Không tải được trình phát YouTube. Kiểm tra kết nối mạng."); document.head.appendChild(s); })();
-function createPlayer(videoId){
-  if(!ytReady){ ytPending=videoId; return; }
+let ytPlayer=null;
+// Trình phát video gốc (mp4 của TED): cùng giao diện với trình phát YouTube.
+const vEl=$("vplayer");
+const mp4Player={ kind:"mp4",
+  seekTo:s=>{ vEl.currentTime=s; }, playVideo:()=>{ const r=vEl.play(); r&&r.catch(()=>{}); }, pauseVideo:()=>vEl.pause(),
+  getCurrentTime:()=>vEl.currentTime||0, getPlayerState:()=>vEl.ended?0:(vEl.paused?2:1),
+  setPlaybackRate:r=>{ vEl.playbackRate=r; }, unloadModule:()=>{}, mute:()=>{ vEl.muted=true; },
+  getVideoData:()=>({video_id:vEl.currentSrc}) };
+function createPlayer(c){
+  const src=c?.source||{};
+  if(src.platform==="mp4" && src.file){
+    try{ ytPlayer && ytPlayer.pauseVideo(); }catch{}
+    $("player-ph").hidden=true; document.querySelector(".player-box iframe, #player")?.setAttribute("hidden","");
+    vEl.hidden=false; if(vEl.getAttribute("src")!==src.file){ vEl.src=src.file; vEl.addEventListener("loadedmetadata",()=>{ vEl.currentTime=seg()?.start||0; },{once:true}); }
+    else vEl.currentTime=seg()?.start||0;
+    yt=mp4Player; applySpeed(); return;
+  }
+  vEl.pause(); vEl.hidden=true; document.querySelector(".player-box iframe, #player")?.removeAttribute("hidden");
+  const videoId=src.videoId;
+  if(!ytReady){ ytPending=c; return; }
   $("player-ph").hidden=true;
-  if(yt){ yt.cueVideoById({videoId, startSeconds: seg()?.start||0}); return; }
-  yt = new YT.Player("player", {videoId, playerVars:{playsinline:1, rel:0, modestbranding:1, cc_load_policy:0, start:Math.floor(seg()?.start||0)},
-    events:{ onReady:()=>{ applySpeed(); try{ yt.unloadModule("captions"); }catch{} }, onStateChange:e=>{ if(e.data===1) hideCaptions(); }, onError:e=>setStatus("YouTube báo lỗi "+e.data+". Video có thể đã bị gỡ hoặc không cho nhúng.") }});
+  if(ytPlayer){ yt=ytPlayer; ytPlayer.cueVideoById({videoId, startSeconds: seg()?.start||0}); return; }
+  ytPlayer = yt = new YT.Player("player", {videoId, playerVars:{playsinline:1, rel:0, modestbranding:1, cc_load_policy:0, start:Math.floor(seg()?.start||0)},
+    events:{ onReady:()=>{ applySpeed(); try{ ytPlayer.unloadModule("captions"); }catch{} }, onStateChange:e=>{ if(e.data===1) hideCaptions(); }, onError:e=>setStatus("YouTube báo lỗi "+e.data+". Video có thể đã bị gỡ hoặc không cho nhúng.") }});
 }
 // Ẩn phụ đề của YouTube để không nhìn chữ khi luyện nghe (bật lại bằng nút CC trên trình phát).
 let captionsHidden=false;
-function hideCaptions(){ if(captionsHidden) return; try{ yt.unloadModule("captions"); captionsHidden=true; }catch{} }
+function hideCaptions(){ if(captionsHidden) return; try{ ytPlayer.unloadModule("captions"); captionsHidden=true; }catch{} }
 function applySpeed(){ try{ yt && yt.setPlaybackRate(parseFloat($("speed").value)); }catch{} }
 function playSegment(then){
   const s=seg(); if(!yt||!s||!yt.seekTo) { setStatus("Trình phát chưa sẵn sàng, thử lại sau một giây."); return; }
@@ -154,10 +173,10 @@ function openClip(id, i=0){
   const meta=$("clip-meta"); meta.innerHTML="";
   const h=el("h2",null,clip.source?.title||clip.title||"Đoạn không tên"); meta.appendChild(h);
   const bits=[clip.level, clip.source?.speaker, clip.source?.channel].filter(Boolean).join(" · "); if(bits) meta.appendChild(el("span",null,bits));
-  if(clip.source?.url && /^https:\/\//.test(clip.source.url)){ const a=el("a",null,"Mở trên YouTube"); a.href=clip.source.url; a.target="_blank"; a.rel="noopener"; meta.appendChild(a); }
+  if(clip.source?.url && /^https:\/\//.test(clip.source.url)){ const a=el("a",null,clip.source.platform==="mp4"?"Mở trên TED":"Mở trên YouTube"); a.href=clip.source.url; a.target="_blank"; a.rel="noopener"; meta.appendChild(a); }
   if(clip.source?.license) meta.appendChild(el("span",null,"Giấy phép: "+clip.source.license));
   if(clip.user){ const d=el("button","btn small","Xóa đoạn này"); d.type="button"; d.onclick=()=>removeUserClip(clip.id); meta.appendChild(d); }
-  createPlayer(clip.source?.videoId);
+  createPlayer(clip);
   renderLib(); renderSegList(); renderSeg();
   $("practice").hidden=false;
   setLib(false); $("sync").hidden=true; syncShow();
@@ -370,7 +389,7 @@ function renderTips(bad){
 // ---------- Chỉnh mốc ----------
 function setOverride(patch){
   const s=seg(); const o={start:s.start, end:s.end, ...patch}; if(o.end<=o.start+0.2) return;
-  (overrides[clip.id] ||= {})[segIdx]={start:+o.start.toFixed(2), end:+o.end.toFixed(2)}; store.set("overrides",overrides);
+  (overrides[clip.id] ||= {})[segIdx]={start:+o.start.toFixed(2), end:+o.end.toFixed(2), p:clip.source?.platform||"youtube"}; store.set("overrides",overrides);
   $("t-start").textContent=o.start.toFixed(1); $("t-end").textContent=o.end.toFixed(1); $("seg-unverified").hidden=true; renderSegList();
 }
 document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{ const s=seg(); const k=b.dataset.t; setOverride({[k]: Math.max(0, s[k]+parseFloat(b.dataset.d))}); });
@@ -434,13 +453,13 @@ $("scrim").onclick=()=>setLib(false);
 document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&document.body.classList.contains("lib-open")) setLib(false); });
 
 // ---------- Đồng bộ cả video (dời mọi câu cùng một khoảng) ----------
-function syncShow(){ const d=vidOffset[clip?.source?.videoId]||0; $("sync-val").textContent=(d>0?"+":"")+d.toFixed(1).replace(".",","); }
-function setOffset(d){ const v=clip.source.videoId; if(Math.abs(d)<0.05) delete vidOffset[v]; else vidOffset[v]=+d.toFixed(2); store.set("vidOffset",vidOffset); syncShow(); renderSegList(); renderSeg(); }
+function syncShow(){ const d=vidOffset[vkey(clip)]||0; $("sync-val").textContent=(d>0?"+":"")+d.toFixed(1).replace(".",","); }
+function setOffset(d){ const v=vkey(clip); if(Math.abs(d)<0.05) delete vidOffset[v]; else vidOffset[v]=+d.toFixed(2); store.set("vidOffset",vidOffset); syncShow(); renderSegList(); renderSeg(); }
 $("sync-open").onclick=()=>{ $("sync").hidden=!$("sync").hidden; syncShow(); };
 $("sync-close").onclick=()=>{ $("sync").hidden=true; };
 $("sync-play").onclick=()=>{ if(!yt||!yt.seekTo) return; clearInterval(watchTimer); const raw=clip.segments[segIdx].start; yt.seekTo(Math.max(0,raw-30),true); try{ yt.setPlaybackRate(1);}catch{} yt.playVideo(); setStatus("Đang dò: nghe kỹ và bấm “Câu bắt đầu ở đây” khi câu này bắt đầu."); };
 $("sync-mark").onclick=()=>{ let t; try{ t=yt.getCurrentTime(); }catch{ return; } const raw=clip.segments[segIdx].start; setOffset(t-0.35-raw); yt.pauseVideo(); setStatus("Đã đồng bộ. Bấm “Nghe thử câu” để kiểm tra, lệch thì chỉnh ±0,5."); };
-document.querySelectorAll("[data-sync]").forEach(b=>b.onclick=()=>{ setOffset((vidOffset[clip.source.videoId]||0)+parseFloat(b.dataset.sync)); playSegment(); });
+document.querySelectorAll("[data-sync]").forEach(b=>b.onclick=()=>{ setOffset((vidOffset[vkey(clip)]||0)+parseFloat(b.dataset.sync)); playSegment(); });
 $("sync-test").onclick=()=>playSegment();
 $("sync-reset").onclick=()=>setOffset(0);
 $("sync-copy").onclick=async()=>{ const txt="DONGBO "+Object.entries(vidOffset).map(([v,d])=>v+"="+d).join(" "); try{ await navigator.clipboard.writeText(txt); setStatus("Đã sao chép mã đồng bộ. Dán vào chat cho Claude."); }catch{ prompt("Sao chép mã này:",txt); } };
