@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Phòng nói Shadowing</title>
+<meta name="description" content="Luyện nói tiếng Đức và tiếng Anh Mỹ theo phương pháp shadowing với giọng người thật, trình độ B1 đến C2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Phòng nói Shadowing</h1>
+      <p>Giọng người thật · B1 đến C2 · bấm vào từ để xem nghĩa</p>
+    </div>
+    <div class="top-right">
+      <div class="seg" role="group" aria-label="Chọn ngôn ngữ">
+        <button id="lang-de" data-lang="de" aria-pressed="true">Deutsch</button>
+        <button id="lang-en" data-lang="en" aria-pressed="false">English (US)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <aside class="panel lib" aria-label="Thư viện đoạn nói">
+      <div class="lib-head"><h2>Thư viện</h2><button class="btn small" id="open-add" type="button">+ Thêm video</button></div>
+      <div class="chips" id="lvl-filter" role="group" aria-label="Lọc trình độ"></div>
+      <ul class="clips" id="clips"></ul>
+      <p class="empty" id="lib-empty" hidden>Chưa có đoạn nào cho ngôn ngữ và trình độ này. Bấm “Thêm video” để tự thêm một video YouTube.</p>
+    </aside>
+
+    <main class="stage">
+      <section class="panel player-card">
+        <div class="clip-meta" id="clip-meta"></div>
+        <div class="player-box"><div id="player"></div><div class="player-placeholder" id="player-ph">Chọn một đoạn trong thư viện để bắt đầu.</div></div>
+        <div class="seg-list" id="seg-list" aria-label="Các câu trong đoạn"></div>
+      </section>
+
+      <section class="panel practice" id="practice" hidden>
+        <div class="practice-head">
+          <span class="tag" id="seg-pos">Câu 1/1</span>
+          <span class="unverified" id="seg-unverified" hidden title="Mốc thời gian chưa đối chiếu với phụ đề thật">Mốc chưa kiểm tra</span>
+        </div>
+        <div class="sentence" id="sentence"></div>
+        <p class="trans" id="trans"></p>
+
+        <div class="controls">
+          <button class="btn primary" id="play-seg" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Nghe câu gốc</button>
+          <button class="btn rec" id="rec" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/></svg><span id="rec-label">Ghi âm</span></button>
+          <button class="btn" id="play-mine" type="button" disabled>Nghe giọng tôi</button>
+          <button class="btn" id="ab" type="button" disabled title="Phát câu gốc rồi phát ngay giọng của bạn">Gốc rồi tôi</button>
+          <span class="nav"><button class="btn" id="prev" type="button" aria-label="Câu trước">‹</button><button class="btn" id="next" type="button" aria-label="Câu sau">›</button></span>
+        </div>
+
+        <div class="settings">
+          <fieldset class="mode">
+            <legend>Cách luyện</legend>
+            <label><input type="radio" name="mode" id="mode-repeat" value="repeat" checked> Nghe rồi nhắc lại</label>
+            <label><input type="radio" name="mode" id="mode-shadow" value="shadow"> Nói đè theo gốc <small>(đeo tai nghe)</small></label>
+          </fieldset>
+          <label class="field" for="speed">Tốc độ video
+            <select id="speed"><option value="0.75">0,75×</option><option value="0.85">0,85×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option></select>
+          </label>
+          <label class="field check" for="loop"><input type="checkbox" id="loop"> Lặp câu</label>
+        </div>
+
+        <div class="status"><span class="dot" id="dot"></span><span id="status">Bấm “Nghe câu gốc”, sau đó “Ghi âm” và nói theo.</span></div>
+        <div class="live" id="live" aria-live="polite"></div>
+        <p class="notice" id="no-sr" hidden>Trình duyệt này không có nhận dạng giọng nói, nên chỉ ghi âm để bạn tự nghe lại, không chấm điểm. Muốn chấm điểm hãy dùng Chrome hoặc Edge.</p>
+
+        <div class="result" id="result" hidden>
+          <div class="score-row"><div class="score" id="score">0<small>%</small></div><div class="bar"><i id="bar"></i></div></div>
+          <div class="legend"><span style="--c:var(--ok)">Máy nghe đúng</span><span style="--c:var(--near)">Gần đúng</span><span style="--c:var(--miss)">Chưa nghe ra</span></div>
+          <div class="cmp" id="cmp"></div>
+          <div class="heard-line" id="heard-line"></div>
+          <div class="tips" id="tips"></div>
+        </div>
+
+        <details class="timing" id="timing">
+          <summary>Chỉnh mốc thời gian của câu này</summary>
+          <div class="timing-body">
+            <p>Nếu câu bị cắt sớm hoặc lẫn câu khác, dừng video đúng chỗ rồi bấm “Đặt bắt đầu” hoặc “Đặt kết thúc”. Mốc đã chỉnh được lưu trong trình duyệt này.</p>
+            <div class="timing-row">
+              <span>Bắt đầu <b id="t-start">0.0</b>s</span>
+              <button class="btn small" data-t="start" data-d="-0.3" type="button">−0,3</button>
+              <button class="btn small" data-t="start" data-d="0.3" type="button">+0,3</button>
+              <button class="btn small" id="set-start" type="button">Đặt bắt đầu = vị trí video</button>
+            </div>
+            <div class="timing-row">
+              <span>Kết thúc <b id="t-end">0.0</b>s</span>
+              <button class="btn small" data-t="end" data-d="-0.3" type="button">−0,3</button>
+              <button class="btn small" data-t="end" data-d="0.3" type="button">+0,3</button>
+              <button class="btn small" id="set-end" type="button">Đặt kết thúc = vị trí video</button>
+            </div>
+            <div class="timing-row">
+              <button class="btn small" id="reset-time" type="button">Về mốc gốc</button>
+              <button class="btn small" id="export" type="button">Tải các mốc đã chỉnh (JSON)</button>
+            </div>
+          </div>
+        </details>
+      </section>
+    </main>
+  </div>
+
+  <footer class="foot">
+    Video phát từ YouTube và thuộc về chủ sở hữu. Cách chấm: trình duyệt chuyển giọng bạn thành chữ rồi so từng từ với câu gốc, nên điểm chỉ là ước lượng.
+    Phím tắt: <kbd>Space</kbd> ghi âm hoặc dừng, <kbd>P</kbd> nghe câu gốc, <kbd>←</kbd> <kbd>→</kbd> đổi câu.
+  </footer>
+</div>
+
+<div class="pop" id="pop" role="dialog" aria-modal="false" aria-labelledby="pop-word" hidden>
+  <div class="pop-head">
+    <div><div class="pop-word" id="pop-word"></div><div class="pop-sub" id="pop-sub"></div></div>
+    <button class="icon-btn" id="pop-close" type="button" aria-label="Đóng">×</button>
+  </div>
+  <div class="pop-body" id="pop-body"></div>
+  <div class="pop-links" id="pop-links"></div>
+</div>
+
+<dialog id="add-dlg">
+  <form method="dialog" id="add-form">
+    <h2>Thêm video YouTube</h2>
+    <label class="field" for="add-url">Link YouTube<input id="add-url" required placeholder="https://www.youtube.com/watch?v=…"></label>
+    <div class="row2">
+      <label class="field" for="add-lang">Ngôn ngữ<select id="add-lang"><option value="de">Deutsch</option><option value="en">English (US)</option></select></label>
+      <label class="field" for="add-level">Trình độ<select id="add-level"><option>B1</option><option selected>B2</option><option>C1</option><option>C2</option></select></label>
+    </div>
+    <label class="field" for="add-title">Tên đoạn<input id="add-title" placeholder="Ví dụ: Phỏng vấn về nghề nghiệp"></label>
+    <label class="field" for="add-text">Lời thoại, mỗi câu một dòng. Có thể ghi mốc ở đầu dòng, ví dụ <code>1:05-1:09 Câu nói…</code>
+      <textarea id="add-text" rows="7" required></textarea></label>
+    <p class="hint">Câu không có mốc sẽ được chia đều, bạn chỉnh lại bằng “Chỉnh mốc thời gian”.</p>
+    <div class="dlg-actions"><button class="btn" value="cancel" formnovalidate type="submit">Hủy</button><button class="btn primary" value="ok" type="submit">Thêm</button></div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

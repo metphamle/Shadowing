@@ -1,0 +1,579 @@
+[
+ {
+  "id": "de-b2-wer-bin-ich",
+  "lang": "de",
+  "level": "B2",
+  "source": {
+   "platform": "youtube",
+   "videoId": "UmNG4B2IYWI",
+   "url": "https://www.youtube.com/watch?v=UmNG4B2IYWI",
+   "title": "Wer bin ich - und wenn ja, wo?",
+   "speaker": "Leonie",
+   "channel": "TEDx Talks",
+   "license": "CC BY-NC-ND 4.0 (TEDx)"
+  },
+  "segments": [
+   {
+    "start": 22.17,
+    "end": 23.6,
+    "text": "Ich bin Leonie.",
+    "vi": "Tôi là Leonie.",
+    "verified": true
+   },
+   {
+    "start": 23.6,
+    "end": 25.45,
+    "text": "Ich bin 23 Jahre alt.",
+    "vi": "Tôi 23 tuổi.",
+    "verified": true
+   },
+   {
+    "start": 26.22,
+    "end": 27.94,
+    "text": "Ich bin Studentin.",
+    "vi": "Tôi là sinh viên.",
+    "verified": true
+   },
+   {
+    "start": 31.23,
+    "end": 37.3,
+    "text": "In unserer Gesellschaft ist es üblich, dass wir uns anhand bestimmter Faktoren vorstellen, wenn wir uns kennen lernen.",
+    "vi": "Trong xã hội chúng ta, khi làm quen, người ta thường giới thiệu bản thân dựa trên một số yếu tố nhất định.",
+    "verified": true,
+    "notes": [
+     "\"anhand\" nhấn âm đầu: AN-hand. \"Gesellschaft\": sch rõ, nhấn \"SELL\"."
+    ]
+   },
+   {
+    "start": 44.69,
+    "end": 48.15,
+    "text": "Früher gab es einfach den einen Ort, den man genannt hat.",
+    "vi": "Ngày trước, đơn giản là có một nơi duy nhất mà người ta nêu ra.",
+    "verified": true
+   },
+   {
+    "start": 48.15,
+    "end": 52.33,
+    "text": "Eben den Ort, an dem man geboren ist, an dem man lebt und arbeitet.",
+    "vi": "Chính là nơi mình sinh ra, nơi mình sống và làm việc.",
+    "verified": true
+   },
+   {
+    "start": 54.15,
+    "end": 58.52,
+    "text": "Denken Sie mal kurz an die Orte, die in Ihrem Leben eine Rolle spielen.",
+    "vi": "Bạn hãy thử nghĩ một chút về những nơi có vai trò trong cuộc đời mình.",
+    "verified": true
+   },
+   {
+    "start": 58.52,
+    "end": 61.1,
+    "text": "Wie stellen Sie sich vor?",
+    "vi": "Bạn giới thiệu bản thân như thế nào?",
+    "verified": true
+   },
+   {
+    "start": 61.1,
+    "end": 68.25,
+    "text": "Gibt es den einen, einzelnen Ort, über den Sie sich definieren und über den Ihr Gegenüber Sie einordnen kann?",
+    "vi": "Có một nơi duy nhất mà bạn dùng để định nghĩa mình, và qua đó người đối diện có thể hình dung bạn là ai không?",
+    "verified": true,
+    "notes": [
+     "Câu dài: ngắt hơi sau \"Ort\" rồi sau \"definieren\"."
+    ]
+   },
+   {
+    "start": 68.25,
+    "end": 70.36,
+    "text": "Ich sehe schon ein Kopfschütteln.",
+    "vi": "Tôi đã thấy có người lắc đầu rồi.",
+    "verified": true
+   },
+   {
+    "start": 71.27,
+    "end": 72.95,
+    "text": "Bei mir auch nicht.",
+    "vi": "Tôi cũng không có.",
+    "verified": true
+   },
+   {
+    "start": 73.86,
+    "end": 76.82,
+    "text": "Das hier ist mein Mietvertrag.",
+    "vi": "Đây là hợp đồng thuê nhà của tôi.",
+    "verified": true
+   },
+   {
+    "start": 78.02,
+    "end": 87.47,
+    "text": "Ich habe am 1.Mai, wie Aljosha schon angekündigt hat, meine Wohnung in Stuttgart gekündigt, und habe seitdem diese BahnCard 100 anstelle eines eigenen Wohnraumes.",
+    "vi": "Như Aljosha đã giới thiệu, ngày 1 tháng 5 tôi đã trả căn hộ ở Stuttgart, và từ đó tôi dùng chiếc thẻ BahnCard 100 này thay cho một chỗ ở riêng.",
+    "verified": true,
+    "notes": [
+     "\"gekündigt\": ü + g cuối đọc như ch nhẹ ở giọng chuẩn miền Bắc (ge-KÜN-dicht)."
+    ]
+   },
+   {
+    "start": 87.47,
+    "end": 93.09,
+    "text": "Mit dieser Karte kann ich ein Jahr lang in jeden Zug in Deutschland steigen, ohne ein Ticket dafür kaufen zu müssen.",
+    "vi": "Với tấm thẻ này, trong suốt một năm tôi có thể lên bất kỳ chuyến tàu nào ở Đức mà không cần mua vé.",
+    "verified": true,
+    "notes": [
+     "\"Zug\" = \"tsuk\"; \"steigen\": st đầu = \"scht\"."
+    ]
+   },
+   {
+    "start": 93.09,
+    "end": 95.17,
+    "text": "Denn ich habe schon eins.",
+    "vi": "Vì tôi đã có vé rồi.",
+    "verified": true
+   },
+   {
+    "start": 95.63,
+    "end": 98.38,
+    "text": "Mein Alltag sieht zurzeit so aus:",
+    "vi": "Cuộc sống hằng ngày của tôi hiện giờ như thế này:",
+    "verified": true
+   },
+   {
+    "start": 98.38,
+    "end": 101.65,
+    "text": "Ich studiere Medienwissenschaft und Soziologie in Tübingen.",
+    "vi": "Tôi học ngành truyền thông và xã hội học ở Tübingen.",
+    "verified": true
+   },
+   {
+    "start": 101.65,
+    "end": 104.98,
+    "text": "Vorher habe ich in Stuttgart gewohnt, da habe ich Familie und Freunde.",
+    "vi": "Trước đó tôi sống ở Stuttgart, ở đó tôi có gia đình và bạn bè.",
+    "verified": true
+   },
+   {
+    "start": 104.98,
+    "end": 113.37,
+    "text": "Mein Freund wohnt hier in Köln, meine Oma wohnt in meiner Heimatstadt Bielefeld, und meine Mutter ist vor mehreren Jahren nach Berlin gezogen.",
+    "vi": "Bạn trai tôi sống ở Köln, bà tôi sống ở quê tôi là Bielefeld, còn mẹ tôi đã chuyển đến Berlin từ vài năm trước.",
+    "verified": true
+   },
+   {
+    "start": 114.4,
+    "end": 118.94,
+    "text": "Seit dem 1.Mai bin ich konstant zwischen diesen Orten unterwegs, mit dem Zug.",
+    "vi": "Từ ngày 1 tháng 5, tôi liên tục di chuyển giữa những nơi này bằng tàu.",
+    "verified": true,
+    "notes": [
+     "\"zwischen\": z = ts, sch: \"TSVI-schen\"."
+    ]
+   },
+   {
+    "start": 118.94,
+    "end": 121.65,
+    "text": "Ich habe ja kein eignen Wohnraum mehr.",
+    "vi": "Vì tôi đâu còn chỗ ở riêng nữa.",
+    "verified": true,
+    "notes": [
+     "Phụ đề ghi \"kein eignen\"; theo ngữ pháp chuẩn là \"keinen eigenen Wohnraum\". Nghe kỹ xem người nói đọc thế nào."
+    ]
+   },
+   {
+    "start": 121.65,
+    "end": 124.52,
+    "text": "Übernachten tue ich normalerweise bei Freunden und Familie.",
+    "vi": "Tôi thường ngủ nhờ ở nhà bạn bè và gia đình.",
+    "verified": true
+   },
+   {
+    "start": 124.52,
+    "end": 127.66,
+    "text": "Das ist im Zug ein bisschen zu unsicher und zu unbequem.",
+    "vi": "Ngủ trên tàu thì hơi không an toàn và không thoải mái.",
+    "verified": true
+   },
+   {
+    "start": 127.66,
+    "end": 132.45,
+    "text": "Ansonsten mache ich aber alles das, was ich vorher in meiner Wohnung gemacht habe, jetzt im Zug.",
+    "vi": "Còn lại thì tôi làm tất cả những việc trước đây tôi làm ở nhà, giờ làm trên tàu.",
+    "verified": true
+   },
+   {
+    "start": 132.45,
+    "end": 142.0,
+    "text": "Also ich schreibe Hausarbeiten, ich bereite Referate vor, ich schreibe Artikel für meinen Blog, Ich schaue aus dem Fenster, und wenn ich alleine bin, singe ich auch schon mal.",
+    "vi": "Tôi viết bài tiểu luận, chuẩn bị bài thuyết trình, viết bài cho blog, ngắm cảnh qua cửa sổ, và khi ở một mình thì thỉnh thoảng tôi cũng hát.",
+    "verified": true,
+    "notes": [
+     "Nhịp kể liệt kê: mỗi vế một hơi, giọng hơi lên ở cuối mỗi vế."
+    ]
+   },
+   {
+    "start": 143.8,
+    "end": 150.49,
+    "text": "Die Idee ist entstanden, als ich einen Streit mit meiner Vermieterin hatte, und dort nicht mehr wohnen wollte.",
+    "vi": "Ý tưởng này nảy ra khi tôi cãi nhau với bà chủ nhà và không muốn ở đó nữa.",
+    "verified": true
+   },
+   {
+    "start": 150.49,
+    "end": 153.23,
+    "text": "Gleichzeitig fing meine Beziehung hier in Köln an.",
+    "vi": "Cùng lúc đó tôi bắt đầu một mối quan hệ ở Köln.",
+    "verified": true
+   },
+   {
+    "start": 153.23,
+    "end": 154.43,
+    "text": "Und ich dachte mir:",
+    "vi": "Và tôi tự nghĩ:",
+    "verified": true
+   },
+   {
+    "start": 154.43,
+    "end": 160.28,
+    "text": "Okay, meine Leute sind sowieso schon überall über Deutschland verstreut, und jetzt habe ich auch eine Beziehung in Köln.",
+    "vi": "Được rồi, người thân của mình vốn đã sống rải rác khắp nước Đức, giờ mình lại có người yêu ở Köln.",
+    "verified": true,
+    "notes": [
+     "\"verstreut\": eu = oi, st sau tiền tố = \"scht\": fer-SCHTROIT."
+    ]
+   },
+   {
+    "start": 160.28,
+    "end": 164.23,
+    "text": "Ich bin sowieso nie in meiner Wohnung, warum brauche ich dann eine.",
+    "vi": "Đằng nào mình cũng chẳng bao giờ ở nhà, vậy cần nhà làm gì.",
+    "verified": true
+   },
+   {
+    "start": 164.23,
+    "end": 167.08,
+    "text": "Ich habe festgestellt, ich brauche keine.",
+    "vi": "Tôi nhận ra là tôi không cần.",
+    "verified": true
+   },
+   {
+    "start": 167.89,
+    "end": 173.13,
+    "text": "Das hier sind 2 Fotos; die einzigen Fotos, die ich heute mitgebracht habe.",
+    "vi": "Đây là 2 tấm ảnh, những tấm ảnh duy nhất tôi mang theo hôm nay.",
+    "verified": true
+   },
+   {
+    "start": 173.13,
+    "end": 175.96,
+    "text": "Ich mache sehr viel im Zug und unterwegs.",
+    "vi": "Tôi làm rất nhiều việc trên tàu và trên đường đi.",
+    "verified": true
+   },
+   {
+    "start": 175.96,
+    "end": 178.94,
+    "text": "Normalerweise dusche ich bei den Leuten, die mir Obdach geben.",
+    "vi": "Bình thường tôi tắm ở nhà những người cho tôi tá túc.",
+    "verified": true
+   },
+   {
+    "start": 178.94,
+    "end": 181.81,
+    "text": "Im Hochsommer habe ich mir schon die Haare im Zug gewaschen.",
+    "vi": "Giữa mùa hè, tôi từng gội đầu ngay trên tàu.",
+    "verified": true,
+    "notes": [
+     "\"Hochsommer\": ch sau o là âm khàn [x]."
+    ]
+   },
+   {
+    "start": 181.82,
+    "end": 183.18,
+    "text": "Das funktioniert ganz gut.",
+    "vi": "Việc đó cũng ổn lắm.",
+    "verified": true
+   },
+   {
+    "start": 183.18,
+    "end": 187.97,
+    "text": "Falls Sie sich gefragt haben, ob man sich eigentlich auch eine Pizza ans Gleis liefern lassen kann.",
+    "vi": "Nếu bạn đang thắc mắc liệu có thể gọi pizza giao đến tận sân ga không.",
+    "verified": true
+   },
+   {
+    "start": 187.97,
+    "end": 189.34,
+    "text": "Ja, das geht auch.",
+    "vi": "Có, làm vậy cũng được.",
+    "verified": true
+   },
+   {
+    "start": 189.34,
+    "end": 193.69,
+    "text": "Man muss das nur richtig timen, damit die Pizza dann nicht kalt ist, wenn man ankommt.",
+    "vi": "Chỉ cần canh giờ cho đúng để lúc mình tới thì pizza chưa nguội.",
+    "verified": true,
+    "notes": [
+     "\"timen\" là từ mượn tiếng Anh, đọc \"TAI-men\"."
+    ]
+   }
+  ],
+  "glossary": {
+   "üblich": {
+    "lemma": "üblich",
+    "pos": "Adj",
+    "ipa": "ˈyːplɪç",
+    "meaning_vi": "thông thường, thường lệ",
+    "usage_vi": "Hay đi với \"es ist üblich, dass ...\" (theo lệ thường thì ...).",
+    "example": "Es ist üblich, Trinkgeld zu geben.",
+    "example_vi": "Thường người ta sẽ cho tiền boa."
+   },
+   "anhand": {
+    "lemma": "anhand",
+    "pos": "Präp + Gen",
+    "ipa": "anˈhant",
+    "meaning_vi": "dựa vào, căn cứ vào",
+    "usage_vi": "Giới từ đi với cách 2 (Genitiv), văn viết và nói trang trọng.",
+    "example": "Anhand dieser Daten können wir das erklären.",
+    "example_vi": "Dựa vào số liệu này chúng ta có thể giải thích điều đó."
+   },
+   "eine rolle spielen": {
+    "lemma": "eine Rolle spielen",
+    "pos": "Cụm từ",
+    "ipa": "",
+    "meaning_vi": "đóng vai trò, quan trọng",
+    "usage_vi": "Thường dùng: \"Das spielt keine Rolle\" = điều đó không quan trọng.",
+    "example": "Geld spielt für mich keine Rolle.",
+    "example_vi": "Tiền với tôi không quan trọng."
+   },
+   "gegenüber": {
+    "lemma": "das Gegenüber",
+    "pos": "Nomen (n)",
+    "ipa": "ɡeːɡn̩ˈʔyːbɐ",
+    "meaning_vi": "người đối diện, người đang nói chuyện với mình",
+    "usage_vi": "Ở đây là danh từ (viết hoa). Viết thường là giới từ \"đối diện\".",
+    "example": "Hör deinem Gegenüber gut zu.",
+    "example_vi": "Hãy lắng nghe kỹ người đối diện."
+   },
+   "einordnen": {
+    "lemma": "einordnen",
+    "pos": "Verb (tách)",
+    "ipa": "ˈaɪ̯nˌʔɔʁdnən",
+    "meaning_vi": "xếp loại, định vị (ai đó/cái gì) vào một nhóm",
+    "usage_vi": "jemanden einordnen = hình dung ai thuộc kiểu người nào.",
+    "example": "Ich kann ihn nicht richtig einordnen.",
+    "example_vi": "Tôi không biết xếp anh ta vào kiểu người nào."
+   },
+   "kopfschütteln": {
+    "lemma": "das Kopfschütteln",
+    "pos": "Nomen (n)",
+    "ipa": "ˈkɔpfˌʃʏtl̩n",
+    "meaning_vi": "cái lắc đầu",
+    "usage_vi": "Danh từ hóa từ \"den Kopf schütteln\" (lắc đầu).",
+    "example": "Er reagierte nur mit Kopfschütteln.",
+    "example_vi": "Anh ấy chỉ lắc đầu."
+   },
+   "mietvertrag": {
+    "lemma": "der Mietvertrag",
+    "pos": "Nomen (m)",
+    "ipa": "ˈmiːtfɛɐ̯ˌtʁaːk",
+    "meaning_vi": "hợp đồng thuê nhà",
+    "usage_vi": "Từ ghép: Miete (tiền thuê) + Vertrag (hợp đồng).",
+    "example": "Ich habe den Mietvertrag unterschrieben.",
+    "example_vi": "Tôi đã ký hợp đồng thuê nhà."
+   },
+   "gekündigt": {
+    "lemma": "kündigen",
+    "pos": "Verb",
+    "ipa": "ˈkʏndɪɡn̩",
+    "meaning_vi": "chấm dứt (hợp đồng), trả nhà, nghỉ việc",
+    "usage_vi": "die Wohnung kündigen = báo trả nhà; den Job kündigen = xin nghỉ việc.",
+    "example": "Sie hat ihren Job gekündigt.",
+    "example_vi": "Cô ấy đã xin nghỉ việc."
+   },
+   "angekündigt": {
+    "lemma": "ankündigen",
+    "pos": "Verb (tách)",
+    "ipa": "ˈanˌkʏndɪɡn̩",
+    "meaning_vi": "thông báo trước, giới thiệu",
+    "usage_vi": "Dễ nhầm với \"kündigen\": thêm an- thì nghĩa là báo trước.",
+    "example": "Der Zug wurde angekündigt.",
+    "example_vi": "Chuyến tàu đã được thông báo."
+   },
+   "anstelle": {
+    "lemma": "anstelle",
+    "pos": "Präp + Gen",
+    "ipa": "anˈʃtɛlə",
+    "meaning_vi": "thay cho, thay vì",
+    "usage_vi": "anstelle + Genitiv, hoặc anstelle von + Dativ.",
+    "example": "Anstelle eines Autos fahre ich Fahrrad.",
+    "example_vi": "Thay vì ô tô tôi đi xe đạp."
+   },
+   "wohnraum": {
+    "lemma": "der Wohnraum",
+    "pos": "Nomen (m)",
+    "ipa": "ˈvoːnˌʁaʊ̯m",
+    "meaning_vi": "chỗ ở, không gian sống",
+    "usage_vi": "Từ hơi hành chính; hội thoại thường nói \"Wohnung\".",
+    "example": "In Großstädten fehlt bezahlbarer Wohnraum.",
+    "example_vi": "Ở thành phố lớn thiếu chỗ ở giá phải chăng."
+   },
+   "alltag": {
+    "lemma": "der Alltag",
+    "pos": "Nomen (m)",
+    "ipa": "ˈalˌtaːk",
+    "meaning_vi": "cuộc sống thường ngày",
+    "usage_vi": "\"Mein Alltag sieht so aus: ...\" = ngày thường của tôi diễn ra thế này.",
+    "example": "Im Alltag spreche ich viel Deutsch.",
+    "example_vi": "Hằng ngày tôi nói nhiều tiếng Đức."
+   },
+   "heimatstadt": {
+    "lemma": "die Heimatstadt",
+    "pos": "Nomen (f)",
+    "ipa": "ˈhaɪ̯maːtˌʃtat",
+    "meaning_vi": "thành phố quê hương",
+    "usage_vi": "Heimat = quê hương, mang sắc thái tình cảm.",
+    "example": "Meine Heimatstadt ist klein.",
+    "example_vi": "Quê tôi là một thành phố nhỏ."
+   },
+   "unterwegs": {
+    "lemma": "unterwegs",
+    "pos": "Adv",
+    "ipa": "ʊntɐˈveːks",
+    "meaning_vi": "đang trên đường, đang đi",
+    "usage_vi": "\"Ich bin unterwegs\" = tôi đang ở ngoài, đang di chuyển.",
+    "example": "Ich bin gerade unterwegs, ich rufe später an.",
+    "example_vi": "Tôi đang ở ngoài, lát gọi lại."
+   },
+   "übernachten": {
+    "lemma": "übernachten",
+    "pos": "Verb",
+    "ipa": "yːbɐˈnaxtn̩",
+    "meaning_vi": "ngủ qua đêm, nghỉ đêm",
+    "usage_vi": "Không tách: \"ich übernachte\". bei jemandem übernachten = ngủ nhờ nhà ai.",
+    "example": "Wir übernachten im Hotel.",
+    "example_vi": "Chúng tôi nghỉ đêm ở khách sạn."
+   },
+   "ansonsten": {
+    "lemma": "ansonsten",
+    "pos": "Adv",
+    "ipa": "anˈzɔnstn̩",
+    "meaning_vi": "ngoài ra, còn lại thì",
+    "usage_vi": "Dùng nhiều trong văn nói để chuyển ý.",
+    "example": "Ansonsten ist alles gut.",
+    "example_vi": "Ngoài ra thì mọi thứ đều ổn."
+   },
+   "hausarbeiten": {
+    "lemma": "die Hausarbeit",
+    "pos": "Nomen (f)",
+    "ipa": "ˈhaʊ̯sˌʔaʁbaɪ̯t",
+    "meaning_vi": "bài tiểu luận (ở đại học); cũng có nghĩa việc nhà",
+    "usage_vi": "Ở trường đại học Đức, Hausarbeit là bài viết học kỳ.",
+    "example": "Ich muss noch eine Hausarbeit schreiben.",
+    "example_vi": "Tôi còn phải viết một bài tiểu luận."
+   },
+   "referate": {
+    "lemma": "das Referat",
+    "pos": "Nomen (n)",
+    "ipa": "ʁefeˈʁaːt",
+    "meaning_vi": "bài thuyết trình (ở lớp)",
+    "usage_vi": "ein Referat halten = thuyết trình; ein Referat vorbereiten = chuẩn bị bài thuyết trình.",
+    "example": "Morgen halte ich ein Referat.",
+    "example_vi": "Mai tôi thuyết trình."
+   },
+   "entstanden": {
+    "lemma": "entstehen",
+    "pos": "Verb",
+    "ipa": "ɛntˈʃteːən",
+    "meaning_vi": "hình thành, nảy sinh",
+    "usage_vi": "Dùng với sein ở Perfekt: \"ist entstanden\".",
+    "example": "So ist die Idee entstanden.",
+    "example_vi": "Ý tưởng đã ra đời như thế."
+   },
+   "vermieterin": {
+    "lemma": "die Vermieterin",
+    "pos": "Nomen (f)",
+    "ipa": "fɛɐ̯ˈmiːtəʁɪn",
+    "meaning_vi": "bà chủ nhà (người cho thuê)",
+    "usage_vi": "vermieten = cho thuê; mieten = đi thuê. Mieter = người thuê.",
+    "example": "Meine Vermieterin ist sehr nett.",
+    "example_vi": "Bà chủ nhà của tôi rất tốt."
+   },
+   "sowieso": {
+    "lemma": "sowieso",
+    "pos": "Adv",
+    "ipa": "zoviˈzoː",
+    "meaning_vi": "đằng nào cũng, vốn dĩ",
+    "usage_vi": "Rất hay dùng trong văn nói.",
+    "example": "Ich wollte sowieso gehen.",
+    "example_vi": "Đằng nào tôi cũng định đi."
+   },
+   "verstreut": {
+    "lemma": "verstreut",
+    "pos": "Adj/Partizip",
+    "ipa": "fɛɐ̯ˈʃtʁɔɪ̯t",
+    "meaning_vi": "rải rác, phân tán",
+    "usage_vi": "über ... verstreut sein = sống rải rác khắp ...",
+    "example": "Meine Freunde sind über ganz Europa verstreut.",
+    "example_vi": "Bạn bè tôi sống rải rác khắp châu Âu."
+   },
+   "festgestellt": {
+    "lemma": "feststellen",
+    "pos": "Verb (tách)",
+    "ipa": "ˈfɛstˌʃtɛlən",
+    "meaning_vi": "nhận ra, xác định",
+    "usage_vi": "Ich habe festgestellt, dass ... = tôi nhận ra rằng ...",
+    "example": "Ich habe festgestellt, dass ich müde bin.",
+    "example_vi": "Tôi nhận ra là mình mệt."
+   },
+   "obdach": {
+    "lemma": "das Obdach",
+    "pos": "Nomen (n)",
+    "ipa": "ˈɔpdax",
+    "meaning_vi": "chỗ trú, chỗ nương náu",
+    "usage_vi": "Từ trang trọng; jemandem Obdach geben = cho ai tá túc. obdachlos = vô gia cư.",
+    "example": "Sie gaben uns für eine Nacht Obdach.",
+    "example_vi": "Họ cho chúng tôi tá túc một đêm."
+   },
+   "gleis": {
+    "lemma": "das Gleis",
+    "pos": "Nomen (n)",
+    "ipa": "ɡlaɪ̯s",
+    "meaning_vi": "đường ray, sân ga (số ...)",
+    "usage_vi": "\"Der Zug fährt von Gleis 3\" = tàu chạy từ đường ray số 3.",
+    "example": "Der Zug fährt heute von Gleis 5 ab.",
+    "example_vi": "Hôm nay tàu khởi hành từ đường ray số 5."
+   },
+   "liefern lassen": {
+    "lemma": "etwas liefern lassen",
+    "pos": "Cụm động từ",
+    "ipa": "",
+    "meaning_vi": "cho người giao (hàng, đồ ăn) đến",
+    "usage_vi": "lassen + Infinitiv = nhờ/cho ai làm việc gì.",
+    "example": "Wir lassen uns heute Sushi liefern.",
+    "example_vi": "Hôm nay bọn mình gọi sushi giao tới."
+   },
+   "vorstellen": {
+    "lemma": "sich vorstellen",
+    "pos": "Verb (tách)",
+    "ipa": "ˈfoːɐ̯ˌʃtɛlən",
+    "meaning_vi": "giới thiệu bản thân",
+    "usage_vi": "Với Akkusativ (sich) = giới thiệu mình; với Dativ (sich etwas vorstellen) = hình dung, tưởng tượng.",
+    "example": "Darf ich mich kurz vorstellen?",
+    "example_vi": "Cho phép tôi tự giới thiệu ngắn gọn nhé?"
+   },
+   "sieht": {
+    "lemma": "aussehen",
+    "pos": "Verb (tách)",
+    "ipa": "ˈaʊ̯sˌzeːən",
+    "meaning_vi": "trông như, diễn ra như",
+    "usage_vi": "Tách ra: \"sieht ... aus\". \"Wie sieht es aus?\" = tình hình sao rồi?",
+    "example": "Das sieht gut aus.",
+    "example_vi": "Trông được đấy."
+   }
+  },
+  "notes": [
+   "Mốc giây và lời thoại lấy từ phụ đề tiếng Đức do người làm trên YouTube (không phải phụ đề tự động).",
+   "Giọng tiếng Đức chuẩn, nói rõ, tốc độ vừa: hợp B2. Mức C1 ghi trong danh sách gợi ý trước đó là đoán sai, đã sửa thành B2."
+  ]
+ }
+]
