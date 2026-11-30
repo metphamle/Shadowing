@@ -1171,18 +1171,19 @@
   "lang": "en",
   "level": "B2",
   "source": {
-   "platform": "youtube",
+   "platform": "mp4",
    "videoId": "arj7oStGLkU",
-   "url": "https://www.youtube.com/watch?v=arj7oStGLkU",
+   "url": "https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator",
    "title": "Inside the mind of a master procrastinator",
    "speaker": "Tim Urban",
    "channel": "TED",
-   "license": "CC BY-NC-ND 4.0 (TED)"
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "file": "https://py.tedcdn.com/consus/projects/00/25/85/002/products/2016-tim-urban-002-fallback-55735968f97a8eee68f728b8c2110631-1200k.mp4"
   },
   "segments": [
    {
-    "start": 0.65,
-    "end": 7.42,
+    "start": 3.71,
+    "end": 10.43,
     "text": "So in college, I was a government major, which means I had to write a lot of papers.",
     "vi": "Hồi đại học, tôi học chuyên ngành chính phủ học, nghĩa là tôi phải viết rất nhiều bài luận.",
     "verified": true,
@@ -1191,71 +1192,71 @@
     ]
    },
    {
-    "start": 7.42,
-    "end": 11.89,
+    "start": 10.65,
+    "end": 14.25,
     "text": "Now, when a normal student writes a paper, they might spread the work out a little like this.",
     "vi": "Khi một sinh viên bình thường viết bài luận, họ có thể chia đều khối lượng công việc ra kiểu như thế này.",
     "verified": true
    },
    {
-    "start": 14.75,
-    "end": 22.63,
+    "start": 16.69,
+    "end": 25.81,
     "text": "you get started maybe a little slowly, but you get enough done in the first week that, with some heavier days later on, everything gets done, things stay civil.",
     "vi": "Có thể lúc đầu bạn hơi chậm, nhưng tuần đầu bạn làm được đủ nhiều, nên dù sau đó có vài ngày nặng hơn, mọi việc vẫn xong, mọi thứ vẫn êm đẹp.",
     "verified": true
    },
    {
-    "start": 27.37,
-    "end": 34.36,
+    "start": 30.65,
+    "end": 37.27,
     "text": "I would have it all ready to go, but then, actually, the paper would come along, and then I would kind of do this.",
     "vi": "Tôi chuẩn bị sẵn sàng hết, nhưng rồi khi bài luận thực sự tới, tôi lại kiểu làm thế này.",
     "verified": true
    },
    {
-    "start": 36.76,
-    "end": 39.64,
+    "start": 39.53,
+    "end": 42.27,
     "text": "And that would happen every single paper.",
     "vi": "Và bài luận nào cũng vậy.",
     "verified": true
    },
    {
-    "start": 39.64,
-    "end": 45.85,
+    "start": 42.67,
+    "end": 48.93,
     "text": "But then came my 90-page senior thesis, a paper you're supposed to spend a year on.",
     "vi": "Nhưng rồi đến luận văn tốt nghiệp 90 trang, loại bài mà lẽ ra bạn phải làm trong cả một năm.",
     "verified": true
    },
    {
-    "start": 45.85,
-    "end": 49.5,
+    "start": 49.19,
+    "end": 52.91,
     "text": "And I knew for a paper like that, my normal work flow was not an option.",
     "vi": "Tôi biết với một bài như thế, cách làm việc thường ngày của tôi là không được.",
     "verified": true
    },
    {
-    "start": 49.5,
-    "end": 50.92,
+    "start": 52.91,
+    "end": 53.81,
     "text": "It was way too big a project.",
     "vi": "Dự án đó quá lớn.",
     "verified": true
    },
    {
-    "start": 50.92,
-    "end": 55.78,
+    "start": 53.81,
+    "end": 58.73,
     "text": "So I planned things out, and I decided I kind of had to go something like this.",
     "vi": "Nên tôi lên kế hoạch, và quyết định mình phải làm đại khái như thế này.",
     "verified": true
    },
    {
-    "start": 55.78,
-    "end": 57.26,
+    "start": 59.07,
+    "end": 60.45,
     "text": "This is how the year would go.",
     "vi": "Một năm sẽ diễn ra như vầy.",
     "verified": true
    },
    {
-    "start": 57.26,
-    "end": 65.7,
+    "start": 60.45,
+    "end": 68.89,
     "text": "So I'd start off light, and I'd bump it up in the middle months, and then at the end, I would kick it up into high gear just like a little staircase.",
     "vi": "Tôi sẽ bắt đầu nhẹ nhàng, tăng dần vào những tháng giữa, rồi đến cuối thì tăng tốc tối đa, y như một cái cầu thang nhỏ.",
     "verified": true,
@@ -1264,15 +1265,15 @@
     ]
    },
    {
-    "start": 65.7,
-    "end": 68.23,
+    "start": 69.11,
+    "end": 71.11,
     "text": "How hard could it be to walk up the stairs?",
     "vi": "Leo cầu thang thì khó gì đâu?",
-    "verified": true
+    "verified": false
    },
    {
-    "start": 68.23,
-    "end": 71.09,
+    "start": 71.67,
+    "end": 72.81,
     "text": "No big deal, right?",
     "vi": "Chuyện nhỏ, đúng không?",
     "verified": true,
@@ -1281,43 +1282,43 @@
     ]
    },
    {
-    "start": 71.09,
-    "end": 72.92,
+    "start": 74.19,
+    "end": 76.53,
     "text": "But then, the funniest thing happened.",
     "vi": "Nhưng rồi, chuyện buồn cười nhất đã xảy ra.",
     "verified": true
    },
    {
-    "start": 74.79,
-    "end": 77.59,
+    "start": 78.25,
+    "end": 80.77,
     "text": "They came and went, and I couldn't quite do stuff.",
     "vi": "Chúng đến rồi đi, và tôi chẳng làm được gì mấy.",
     "verified": true
    },
    {
-    "start": 77.59,
-    "end": 79.46,
+    "start": 80.77,
+    "end": 82.99,
     "text": "So we had an awesome new revised plan.",
     "vi": "Thế là chúng tôi có một kế hoạch sửa đổi mới toanh, tuyệt vời.",
     "verified": true
    },
    {
-    "start": 83.74,
-    "end": 91.5,
+    "start": 84.19,
+    "end": 94.07,
     "text": "But then those middle months actually went by, and I didn't really write words, and so we were here.",
     "vi": "Nhưng rồi mấy tháng giữa cũng trôi qua, tôi gần như chưa viết chữ nào, và thế là chúng tôi ở đây.",
     "verified": true
    },
    {
-    "start": 91.5,
-    "end": 95.75,
+    "start": 94.93,
+    "end": 98.99,
     "text": "And then two months turned into one month, which turned into two weeks.",
     "vi": "Rồi hai tháng thành một tháng, một tháng thành hai tuần.",
     "verified": true
    },
    {
-    "start": 95.75,
-    "end": 108.17,
+    "start": 99.13,
+    "end": 111.63,
     "text": "And one day I woke up with three days until the deadline, still not having written a word, and so I did the only thing I could: I wrote 90 pages over 72 hours,",
     "vi": "Một ngày tôi thức dậy khi chỉ còn ba ngày nữa là hết hạn, vẫn chưa viết được chữ nào, nên tôi làm điều duy nhất có thể: tôi viết 90 trang trong 72 giờ,",
     "verified": true,
@@ -1326,43 +1327,43 @@
     ]
    },
    {
-    "start": 108.17,
-    "end": 119.98,
+    "start": 111.63,
+    "end": 123.17,
     "text": "pulling not one but two all-nighters – humans are not supposed to pull two all-nighters – sprinted across campus, dove in slow motion, and got it in just at the deadline.",
     "vi": "thức trắng không phải một mà hai đêm (con người đâu có được tạo ra để thức trắng hai đêm), chạy hộc tốc qua khuôn viên trường, lao người như quay chậm, và nộp kịp đúng hạn chót.",
     "verified": true
    },
    {
-    "start": 119.98,
-    "end": 122.03,
+    "start": 123.51,
+    "end": 124.93,
     "text": "I thought that was the end of everything.",
     "vi": "Tôi tưởng thế là xong mọi chuyện.",
     "verified": true
    },
    {
-    "start": 122.03,
-    "end": 125.76,
+    "start": 125.03,
+    "end": 128.15,
     "text": "But a week later I get a call, and it's the school.",
     "vi": "Nhưng một tuần sau tôi nhận được một cuộc gọi, từ trường.",
     "verified": true
    },
    {
-    "start": 125.76,
-    "end": 127.42,
+    "start": 128.83,
+    "end": 130.57,
     "text": "And they say, \"Is this Tim Urban?\"",
     "vi": "Họ hỏi: \"Có phải Tim Urban không?\"",
     "verified": true
    },
    {
-    "start": 127.42,
-    "end": 128.91,
+    "start": 130.57,
+    "end": 132.05,
     "text": "And I say, \"Yeah.\"",
     "vi": "Tôi đáp: \"Vâng.\"",
     "verified": true
    },
    {
-    "start": 128.91,
-    "end": 131.28,
+    "start": 132.05,
+    "end": 134.23,
     "text": "And they say, \"We need to talk about your thesis.\"",
     "vi": "Họ nói: \"Chúng tôi cần nói chuyện về luận văn của cậu.\"",
     "verified": true
