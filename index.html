@@ -6,27 +6,28 @@
 <title>Phòng nói Shadowing</title>
 <meta name="description" content="Luyện nói tiếng Đức và tiếng Anh Mỹ theo phương pháp shadowing với giọng người thật, trình độ B1 đến C2.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
+<header class="top">
+  <div class="top-in">
+    <button class="lib-toggle" id="open-lib" type="button" aria-controls="lib" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h10v2H4z"/></svg><span>Bài học</span></button>
     <div class="brand">
-      <h1>Phòng nói Shadowing</h1>
-      <p>Giọng người thật · B1 đến C2 · bấm vào từ để xem nghĩa</p>
+      <span class="mark" aria-hidden="true">S</span>
+      <div><h1><span class="h-pre">Phòng nói </span>Shadowing</h1><p>Giọng người thật · B1 đến C2</p></div>
     </div>
-    <div class="top-right">
-      <div class="seg" role="group" aria-label="Chọn ngôn ngữ">
-        <button id="lang-de" data-lang="de" aria-pressed="true">Deutsch</button>
-        <button id="lang-en" data-lang="en" aria-pressed="false">English (US)</button>
-      </div>
+    <div class="seg" role="group" aria-label="Chọn ngôn ngữ">
+      <button id="lang-de" data-lang="de" aria-pressed="true">Deutsch</button>
+      <button id="lang-en" data-lang="en" aria-pressed="false">English</button>
     </div>
-  </header>
-
-  <div class="grid">
-    <aside class="panel lib" aria-label="Thư viện đoạn nói">
-      <div class="lib-head"><h2>Thư viện</h2><button class="btn small" id="open-add" type="button">+ Thêm video</button></div>
+  </div>
+</header>
+<div class="wrap">
+<div class="grid">
+    <div class="scrim" id="scrim" hidden></div>
+    <aside class="panel lib" id="lib" aria-label="Thư viện bài học">
+      <div class="lib-head"><h2>Thư viện</h2><button class="btn small ghost" id="open-add" type="button">+ Thêm video</button><button class="icon-btn lib-close" id="close-lib" type="button" aria-label="Đóng thư viện">×</button></div>
       <div class="chips" id="lvl-filter" role="group" aria-label="Lọc trình độ"></div>
       <ul class="clips" id="clips"></ul>
       <p class="empty" id="lib-empty" hidden>Chưa có đoạn nào cho ngôn ngữ và trình độ này. Bấm “Thêm video” để tự thêm một video YouTube.</p>
@@ -34,25 +35,29 @@
 
     <main class="stage">
       <section class="panel player-card">
+        <div class="card-label">Video</div>
         <div class="clip-meta" id="clip-meta"></div>
-        <div class="player-box"><div id="player"></div><div class="player-placeholder" id="player-ph">Chọn một đoạn trong thư viện để bắt đầu.</div></div>
+        <div class="player-box"><div id="player"></div><div class="player-placeholder" id="player-ph">Chọn một bài trong thư viện để bắt đầu.</div></div>
+        <div class="card-label sub">Lời thoại</div>
         <div class="seg-list" id="seg-list" aria-label="Các câu trong đoạn"></div>
       </section>
 
       <section class="panel practice" id="practice" hidden>
         <div class="practice-head">
           <span class="tag" id="seg-pos">Câu 1/1</span>
+          <span class="nav"><button class="btn icon" id="prev" type="button" aria-label="Câu trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button><button class="btn icon" id="next" type="button" aria-label="Câu sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button></span>
           <span class="unverified" id="seg-unverified" hidden title="Mốc thời gian chưa đối chiếu với phụ đề thật">Mốc chưa kiểm tra</span>
         </div>
         <div class="sentence" id="sentence"></div>
         <p class="trans" id="trans"></p>
+        <p class="hint-word">Bấm vào một từ để xem nghĩa và cách dùng. Từ có gạch chân chấm có giải thích riêng.</p>
 
         <div class="controls">
           <button class="btn primary" id="play-seg" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Nghe câu gốc</button>
           <button class="btn rec" id="rec" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/></svg><span id="rec-label">Ghi âm</span></button>
-          <button class="btn" id="play-mine" type="button" disabled>Nghe giọng tôi</button>
+          <button class="btn" id="play-mine" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 5V5L7 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>Nghe giọng tôi</button>
           <button class="btn" id="ab" type="button" disabled title="Phát câu gốc rồi phát ngay giọng của bạn">Gốc rồi tôi</button>
-          <span class="nav"><button class="btn" id="prev" type="button" aria-label="Câu trước">‹</button><button class="btn" id="next" type="button" aria-label="Câu sau">›</button></span>
+          
         </div>
 
         <div class="settings">
@@ -61,7 +66,7 @@
             <label><input type="radio" name="mode" id="mode-repeat" value="repeat" checked> Nghe rồi nhắc lại</label>
             <label><input type="radio" name="mode" id="mode-shadow" value="shadow"> Nói đè theo gốc <small>(đeo tai nghe)</small></label>
           </fieldset>
-          <label class="field" for="speed">Tốc độ video
+          <label class="field" for="speed">Tốc độ
             <select id="speed"><option value="0.75">0,75×</option><option value="0.85">0,85×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option></select>
           </label>
           <label class="field check" for="loop"><input type="checkbox" id="loop"> Lặp câu</label>

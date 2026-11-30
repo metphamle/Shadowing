@@ -96,7 +96,7 @@ function parseTime(t){ const p=t.split(":").map(Number); return p.reduce((a,x)=>
 function renderLib(){
   ["de","en"].forEach(l=>$("lang-"+l).setAttribute("aria-pressed", String(l===lang)));
   const f=$("lvl-filter"); f.innerHTML="";
-  ["Tất cả",...LEVELS].forEach(l=>{ const b=el("button","chip",l); b.type="button"; b.setAttribute("aria-pressed",String(l===level)); b.onclick=()=>{level=l; renderLib();}; f.appendChild(b); });
+  ["Tất cả",...LEVELS].forEach(l=>{ const n=clips.filter(c=>c.lang===lang&&(l==="Tất cả"||c.level===l)).length; const b=el("button","chip",l); b.appendChild(el("span","n",String(n))); b.type="button"; b.setAttribute("aria-pressed",String(l===level)); b.onclick=()=>{level=l; renderLib();}; f.appendChild(b); });
   const list=$("clips"); list.innerHTML="";
   const vis=clips.filter(c=>c.lang===lang && (level==="Tất cả"||c.level===level))
     .sort((x,y)=>(LEVELS.indexOf(x.level)-LEVELS.indexOf(y.level)) || (x.user?1:0)-(y.user?1:0));
@@ -155,6 +155,7 @@ function openClip(id, i=0){
   createPlayer(clip.source?.videoId);
   renderLib(); renderSegList(); renderSeg();
   $("practice").hidden=false;
+  setLib(false);
 }
 function removeUserClip(id){
   if(!$("confirm-del")){ /* xác nhận ngay trong trang */ }
@@ -415,3 +416,14 @@ document.addEventListener("keydown", e=>{
   const first = (last && clips.find(c=>c.id===last.id)) ? last : (clips.find(c=>c.lang===lang) ? {id:clips.find(c=>c.lang===lang).id, i:0} : null);
   if(first){ const c=clips.find(x=>x.id===first.id); lang=c.lang; renderLib(); openClip(first.id, first.i); }
 })();
+
+// ---------- Ngăn thư viện trên màn hình nhỏ ----------
+function setLib(open){
+  document.body.classList.toggle("lib-open",open); $("scrim").hidden=!open;
+  $("open-lib").setAttribute("aria-expanded",String(open));
+  if(open){ const cur=document.querySelector('.clip[aria-current="true"]')||document.querySelector(".clip"); cur&&cur.focus({preventScroll:false}); }
+}
+$("open-lib").onclick=()=>setLib(!document.body.classList.contains("lib-open"));
+$("close-lib").onclick=()=>setLib(false);
+$("scrim").onclick=()=>setLib(false);
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&document.body.classList.contains("lib-open")) setLib(false); });
