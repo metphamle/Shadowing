@@ -132,9 +132,13 @@ function playSegment(then){
   const s=seg(); if(!yt||!s||!yt.seekTo) { setStatus("Trình phát chưa sẵn sàng, thử lại sau một giây."); return; }
   clearInterval(watchTimer); onSegEnd=then||null; segEndAt=s.end;
   applySpeed(); yt.seekTo(s.start, true); yt.playVideo();
+  // Một số trình duyệt (nhất là điện thoại) bỏ qua lệnh tua khi video chưa chạy: kiểm tra và tua lại.
+  let fixes=0; const t0=Date.now();
   watchTimer=setInterval(()=>{
-    let t=0; try{ t=yt.getCurrentTime(); }catch{}
-    if(t>=segEndAt-0.05){
+    let t=0, st=-1; try{ t=yt.getCurrentTime(); st=yt.getPlayerState(); }catch{}
+    if(st===1 && (t<s.start-1 || t>segEndAt+1.5) && fixes<8 && Date.now()-t0<8000){ fixes++; yt.seekTo(s.start,true); return; }
+    if(t>segEndAt+1.5 && Date.now()-t0>=8000){ yt.pauseVideo(); clearInterval(watchTimer); return; }
+    if(t>=segEndAt-0.05 && t<=segEndAt+1.5){
       if($("loop").checked && !rec.active && !onSegEnd){ yt.seekTo(seg().start,true); return; }
       yt.pauseVideo(); clearInterval(watchTimer); const cb=onSegEnd; onSegEnd=null; cb && cb();
     }
