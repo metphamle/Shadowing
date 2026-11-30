@@ -80,7 +80,8 @@ function align(T, H){
 }
 
 // ---------- Dữ liệu ----------
-function segs(c){ return c.segments.map((s,i)=>{ const o=(overrides[c.id]||{})[i]; return o ? {...s, start:o.start, end:o.end, edited:true} : s; }); }
+let vidOffset = store.get("vidOffset", {});   // {videoId: giây}
+function segs(c){ const d=vidOffset[c.source?.videoId]||0; return c.segments.map((s,i)=>{ const o=(overrides[c.id]||{})[i]; if(o) return {...s, start:o.start, end:o.end, edited:true}; return d ? {...s, start:Math.max(0,s.start+d), end:Math.max(0.5,s.end+d), edited:true} : s; }); }
 function seg(){ return clip ? segs(clip)[segIdx] : null; }
 async function loadClips(){
   let base=[];
@@ -155,7 +156,7 @@ function openClip(id, i=0){
   createPlayer(clip.source?.videoId);
   renderLib(); renderSegList(); renderSeg();
   $("practice").hidden=false;
-  setLib(false);
+  setLib(false); $("sync").hidden=true; syncShow();
 }
 function removeUserClip(id){
   if(!$("confirm-del")){ /* xác nhận ngay trong trang */ }
@@ -427,3 +428,15 @@ $("open-lib").onclick=()=>setLib(!document.body.classList.contains("lib-open"));
 $("close-lib").onclick=()=>setLib(false);
 $("scrim").onclick=()=>setLib(false);
 document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&document.body.classList.contains("lib-open")) setLib(false); });
+
+// ---------- Đồng bộ cả video (dời mọi câu cùng một khoảng) ----------
+function syncShow(){ const d=vidOffset[clip?.source?.videoId]||0; $("sync-val").textContent=(d>0?"+":"")+d.toFixed(1).replace(".",","); }
+function setOffset(d){ const v=clip.source.videoId; if(Math.abs(d)<0.05) delete vidOffset[v]; else vidOffset[v]=+d.toFixed(2); store.set("vidOffset",vidOffset); syncShow(); renderSegList(); renderSeg(); }
+$("sync-open").onclick=()=>{ $("sync").hidden=!$("sync").hidden; syncShow(); };
+$("sync-close").onclick=()=>{ $("sync").hidden=true; };
+$("sync-play").onclick=()=>{ if(!yt||!yt.seekTo) return; clearInterval(watchTimer); const raw=clip.segments[segIdx].start; yt.seekTo(Math.max(0,raw-30),true); try{ yt.setPlaybackRate(1);}catch{} yt.playVideo(); setStatus("Đang dò: nghe kỹ và bấm “Câu bắt đầu ở đây” khi câu này bắt đầu."); };
+$("sync-mark").onclick=()=>{ let t; try{ t=yt.getCurrentTime(); }catch{ return; } const raw=clip.segments[segIdx].start; setOffset(t-0.35-raw); yt.pauseVideo(); setStatus("Đã đồng bộ. Bấm “Nghe thử câu” để kiểm tra, lệch thì chỉnh ±0,5."); };
+document.querySelectorAll("[data-sync]").forEach(b=>b.onclick=()=>{ setOffset((vidOffset[clip.source.videoId]||0)+parseFloat(b.dataset.sync)); playSegment(); });
+$("sync-test").onclick=()=>playSegment();
+$("sync-reset").onclick=()=>setOffset(0);
+$("sync-copy").onclick=async()=>{ const txt="DONGBO "+Object.entries(vidOffset).map(([v,d])=>v+"="+d).join(" "); try{ await navigator.clipboard.writeText(txt); setStatus("Đã sao chép mã đồng bộ. Dán vào chat cho Claude."); }catch{ prompt("Sao chép mã này:",txt); } };

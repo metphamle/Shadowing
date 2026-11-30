@@ -264,3 +264,8 @@ body{font-weight:500;font-size:15.5px}
 .chip,.seg button,.btn{font-weight:700}
 .mode,.field.check{font-weight:500}
 .foot{color:var(--muted)}
+.sync{display:flex;flex-direction:column;gap:10px;padding:16px;border:1px solid var(--accent-line);background:var(--accent-soft);border-radius:12px}
+.sync h3{font-size:1.05rem}
+.sync ol{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:4px;font-size:.9rem}
+.sync-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.88rem}
+.sync-note{margin:0;font-size:.8rem;color:var(--muted)}

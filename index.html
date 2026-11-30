@@ -47,6 +47,7 @@
           <span class="tag" id="seg-pos">Câu 1/1</span>
           <span class="nav"><button class="btn icon" id="prev" type="button" aria-label="Câu trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button><button class="btn icon" id="next" type="button" aria-label="Câu sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button></span>
           <span class="unverified" id="seg-unverified" hidden title="Mốc thời gian chưa đối chiếu với phụ đề thật">Mốc chưa kiểm tra</span>
+          <button class="btn small ghost" id="sync-open" type="button">Tiếng lệch với chữ?</button>
         </div>
         <div class="sentence" id="sentence"></div>
         <p class="trans" id="trans"></p>
@@ -59,6 +60,31 @@
           <button class="btn" id="ab" type="button" disabled title="Phát câu gốc rồi phát ngay giọng của bạn">Gốc rồi tôi</button>
           
         </div>
+
+        <section class="sync" id="sync" hidden aria-labelledby="sync-h">
+          <h3 id="sync-h">Đồng bộ tiếng với chữ</h3>
+          <ol>
+            <li>Bấm <b>Phát để dò</b>. Video chạy từ trước câu này khoảng 30 giây.</li>
+            <li>Khi nghe người nói <b>bắt đầu câu đang hiện ở trên</b>, bấm ngay <b>Câu bắt đầu ở đây</b>.</li>
+          </ol>
+          <p class="sync-note">Chỉ cần làm một lần cho mỗi video, mọi câu và mọi phần của video đó sẽ được dời theo.</p>
+          <div class="sync-row">
+            <button class="btn" id="sync-play" type="button">Phát để dò</button>
+            <button class="btn primary" id="sync-mark" type="button">Câu bắt đầu ở đây</button>
+          </div>
+          <div class="sync-row">
+            <span>Độ lệch của video này: <b id="sync-val">0,0</b> giây</span>
+            <button class="btn small" data-sync="-0.5" type="button">−0,5</button>
+            <button class="btn small" data-sync="0.5" type="button">+0,5</button>
+            <button class="btn small" id="sync-test" type="button">Nghe thử câu</button>
+            <button class="btn small" id="sync-reset" type="button">Bỏ đồng bộ</button>
+          </div>
+          <div class="sync-row">
+            <button class="btn small" id="sync-copy" type="button">Sao chép mã đồng bộ</button>
+            <span class="sync-note">Dán mã này vào chat cho Claude để sửa cho mọi máy.</span>
+            <button class="btn small ghost" id="sync-close" type="button">Đóng</button>
+          </div>
+        </section>
 
         <div class="settings">
           <fieldset class="mode">
