@@ -30922,5 +30922,3408 @@
   "notes": [
    "Đoạn đầu trừu tượng, đoạn sau kể chuyện cụ thể về lồng ấp. Chú ý đọc rõ số 'forty thousand dollar'."
   ]
+ },
+ {
+  "id": "en-ted-smith-towel",
+  "lang": "en",
+  "level": "B1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "SciUx65Q94U",
+   "url": "https://www.ted.com/talks/joe_smith_how_to_use_a_paper_towel",
+   "title": "How to use a paper towel",
+   "speaker": "Joe Smith",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/joe_smith_how_to_use_a_paper_towel/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/13/15/001/products/2012x-joe-smith-001-fallback-1545171d5c7930d73d466d19077d9a02-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 6.81,
+    "end": 18.27,
+    "text": "Five hundred seventy-one million two hundred thirty thousand pounds of paper towels are used by Americans every year.",
+    "verified": false,
+    "vi": "Mỗi năm người Mỹ dùng năm trăm bảy mươi mốt triệu hai trăm ba mươi nghìn pound khăn giấy."
+   },
+   {
+    "start": 19.9,
+    "end": 25.07,
+    "text": "If we could – correction, wrong figure – 13 billion used every year.",
+    "verified": true,
+    "vi": "Nếu chúng ta có thể... à, đính chính, sai số rồi, mỗi năm dùng 13 tỷ."
+   },
+   {
+    "start": 25.07,
+    "end": 38.49,
+    "text": "If we could reduce the usage of paper towels, one paper towel per person per day, 571,230,000 pounds of paper not used.",
+    "verified": true,
+    "vi": "Nếu ta có thể giảm lượng khăn giấy, mỗi người mỗi ngày bớt một tờ, thì 571.230.000 pound giấy sẽ không bị dùng."
+   },
+   {
+    "start": 38.75,
+    "end": 40.01,
+    "text": "We can do that.",
+    "verified": false,
+    "vi": "Chúng ta làm được điều đó."
+   },
+   {
+    "start": 40.29,
+    "end": 43.75,
+    "text": "Now there are all kinds of paper towel dispensers.",
+    "verified": true,
+    "vi": "Có đủ loại hộp đựng khăn giấy."
+   },
+   {
+    "start": 44.35,
+    "end": 48.21,
+    "text": "There's the tri-fold. People typically take two or three.",
+    "verified": true,
+    "vi": "Có loại gấp ba. Người ta thường lấy hai hoặc ba tờ."
+   },
+   {
+    "start": 48.77,
+    "end": 52.57,
+    "text": "There's the one that cuts it, that you have to tear off.",
+    "verified": true,
+    "vi": "Có loại cắt sẵn, bạn phải xé ra."
+   },
+   {
+    "start": 52.57,
+    "end": 54.29,
+    "text": "People go one, two, three, four, tear.",
+    "verified": true,
+    "vi": "Người ta kéo một, hai, ba, bốn, rồi xé."
+   },
+   {
+    "start": 54.29,
+    "end": 55.95,
+    "text": "This much, right?",
+    "verified": true,
+    "vi": "Dài cỡ này, đúng không?"
+   },
+   {
+    "start": 56.39,
+    "end": 58.59,
+    "text": "There's the one that cuts itself.",
+    "verified": true,
+    "vi": "Có loại tự cắt."
+   },
+   {
+    "start": 59.13,
+    "end": 61.55,
+    "text": "People go, one, two, three, four.",
+    "verified": true,
+    "vi": "Người ta kéo một, hai, ba, bốn."
+   },
+   {
+    "start": 62.99,
+    "end": 69.83,
+    "text": "Or there's the same thing, but recycled paper, you have to get five of those because they're not as absorbent, of course.",
+    "verified": true,
+    "vi": "Hoặc có loại tương tự nhưng bằng giấy tái chế, bạn phải lấy năm tờ vì chúng không thấm nước bằng, tất nhiên rồi."
+   },
+   {
+    "start": 71.37,
+    "end": 77.25,
+    "text": "The fact is, you can do it all with one towel.",
+    "verified": true,
+    "vi": "Sự thật là bạn có thể làm tất cả chỉ với một tờ."
+   },
+   {
+    "start": 78.45,
+    "end": 84.47,
+    "text": "The key, two words: This half of the room, your word is \"shake.\"",
+    "verified": true,
+    "vi": "Bí quyết là hai từ: Nửa phòng bên này, từ của các bạn là \"vẩy\"."
+   },
+   {
+    "start": 84.47,
+    "end": 87.09,
+    "text": "Let's hear it. Shake. Louder.",
+    "verified": true,
+    "vi": "Nghe thử nào. Vẩy. To lên."
+   }
+  ],
+  "glossary": {
+   "paper towels": {
+    "lemma": "paper towel",
+    "pos": "noun",
+    "ipa": "/ˈpeɪpər ˌtaʊəl/",
+    "meaning_vi": "khăn giấy (lau tay)",
+    "usage_vi": "Số nhiều: paper towels.",
+    "example": "Grab a paper towel and wipe the table.",
+    "example_vi": "Lấy tờ khăn giấy lau bàn đi."
+   },
+   "correction": {
+    "lemma": "correction",
+    "pos": "noun",
+    "ipa": "/kəˈrekʃən/",
+    "meaning_vi": "sự đính chính, sửa lại",
+    "usage_vi": "Nói \"Correction:\" khi tự sửa lỗi vừa nói.",
+    "example": "Correction: the meeting is at three, not two.",
+    "example_vi": "Đính chính: cuộc họp lúc ba giờ, không phải hai giờ."
+   },
+   "reduce": {
+    "lemma": "reduce",
+    "pos": "verb",
+    "ipa": "/rɪˈduːs/",
+    "meaning_vi": "giảm",
+    "usage_vi": "reduce + danh từ; danh từ: reduction.",
+    "example": "We need to reduce our costs.",
+    "example_vi": "Chúng ta cần giảm chi phí."
+   },
+   "usage": {
+    "lemma": "usage",
+    "pos": "noun",
+    "ipa": "/ˈjuːsɪdʒ/",
+    "meaning_vi": "lượng sử dụng; cách dùng",
+    "usage_vi": "",
+    "example": "Water usage is high in summer.",
+    "example_vi": "Lượng nước dùng vào mùa hè cao."
+   },
+   "dispensers": {
+    "lemma": "dispenser",
+    "pos": "noun",
+    "ipa": "/dɪˈspensər/",
+    "meaning_vi": "hộp/máy phân phát (xà phòng, khăn giấy)",
+    "usage_vi": "soap dispenser = hộp xà phòng.",
+    "example": "The soap dispenser is empty.",
+    "example_vi": "Hộp xà phòng hết rồi."
+   },
+   "typically": {
+    "lemma": "typically",
+    "pos": "adverb",
+    "ipa": "/ˈtɪpɪkli/",
+    "meaning_vi": "thường thì, điển hình là",
+    "usage_vi": "",
+    "example": "I typically wake up at seven.",
+    "example_vi": "Tôi thường dậy lúc bảy giờ."
+   },
+   "tear off": {
+    "lemma": "tear off",
+    "pos": "phrasal verb",
+    "ipa": "/ter ˈɔːf/",
+    "meaning_vi": "xé ra",
+    "usage_vi": "tear (xé) đọc /ter/, khác tear (nước mắt) /tɪr/.",
+    "example": "Tear off a piece of paper.",
+    "example_vi": "Xé một mẩu giấy ra."
+   },
+   "recycled": {
+    "lemma": "recycled",
+    "pos": "adjective",
+    "ipa": "/riːˈsaɪkəld/",
+    "meaning_vi": "tái chế",
+    "usage_vi": "recycle = tái chế.",
+    "example": "This bag is made of recycled plastic.",
+    "example_vi": "Túi này làm bằng nhựa tái chế."
+   },
+   "absorbent": {
+    "lemma": "absorbent",
+    "pos": "adjective",
+    "ipa": "/əbˈzɔːrbənt/",
+    "meaning_vi": "thấm hút tốt",
+    "usage_vi": "absorb = hấp thụ, thấm.",
+    "example": "These towels are very absorbent.",
+    "example_vi": "Khăn này thấm hút rất tốt."
+   },
+   "the key": {
+    "lemma": "the key (to sth)",
+    "pos": "noun",
+    "ipa": "/kiː/",
+    "meaning_vi": "bí quyết, chìa khoá",
+    "usage_vi": "The key is ... = Bí quyết là...",
+    "example": "The key to success is practice.",
+    "example_vi": "Bí quyết thành công là luyện tập."
+   },
+   "louder": {
+    "lemma": "loud",
+    "pos": "adjective",
+    "ipa": "/laʊd/",
+    "meaning_vi": "to, ồn",
+    "usage_vi": "Louder! = To lên!",
+    "example": "Can you speak louder, please?",
+    "example_vi": "Bạn nói to hơn được không?"
+   }
+  },
+  "notes": [
+   "Joe Smith nói chậm, rõ, giọng Mỹ, nhiều câu ngắn rất hợp để nhại theo.",
+   "Cuối bài (không nằm trong đoạn này) khán giả đồng thanh, nên bài chỉ lấy phần đầu."
+  ]
+ },
+ {
+  "id": "en-ted-russell-model",
+  "lang": "en",
+  "level": "B1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "KM4Xe6Dlp0Y",
+   "url": "https://www.ted.com/talks/cameron_russell_looks_aren_t_everything_believe_me_i_m_a_model",
+   "title": "Looks aren't everything. Believe me, I'm a model.",
+   "speaker": "Cameron Russell",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/cameron_russell_looks_aren_t_everything_believe_me_i_m_a_model/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/38/59/004/products/2012x-cameron-russell-004-fallback-decd266991ffcd4ace087e32359f5ec2-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 3.89,
+    "end": 11.57,
+    "text": "Hi. My name is Cameron Russell, and for the last little while, I've been a model.",
+    "verified": true,
+    "vi": "Xin chào. Tôi là Cameron Russell, và thời gian qua tôi làm người mẫu."
+   },
+   {
+    "start": 11.57,
+    "end": 14.77,
+    "text": "Actually, for 10 years.",
+    "verified": true,
+    "vi": "Thật ra là 10 năm."
+   },
+   {
+    "start": 16.87,
+    "end": 23.11,
+    "text": "And I feel like there's an uncomfortable tension in the room right now because I should not have worn this dress.",
+    "verified": true,
+    "vi": "Và tôi cảm thấy trong phòng đang có chút căng thẳng khó chịu vì lẽ ra tôi không nên mặc chiếc váy này."
+   },
+   {
+    "start": 24.57,
+    "end": 27.41,
+    "text": "So luckily, I brought an outfit change.",
+    "verified": true,
+    "vi": "Nên may là tôi có mang đồ để thay."
+   },
+   {
+    "start": 28.27,
+    "end": 33.91,
+    "text": "This is the first outfit change on the TED stage, so you guys are pretty lucky to witness it, I think.",
+    "verified": true,
+    "vi": "Đây là lần thay đồ đầu tiên trên sân khấu TED, nên các bạn khá may mắn được chứng kiến, tôi nghĩ vậy."
+   },
+   {
+    "start": 34.85,
+    "end": 39.83,
+    "text": "If some of the women were really horrified when I came out, you don't have to tell me now, but I'll find out later on Twitter.",
+    "verified": true,
+    "vi": "Nếu có chị em nào thật sự hoảng khi tôi bước ra, giờ không cần nói với tôi đâu, lát nữa tôi sẽ biết trên Twitter."
+   },
+   {
+    "start": 45.79,
+    "end": 53.15,
+    "text": "I'd also note that I'm quite privileged to be able to transform what you think of me in a very brief 10 seconds.",
+    "verified": true,
+    "vi": "Tôi cũng xin nói là tôi khá đặc quyền khi có thể thay đổi suy nghĩ của các bạn về tôi chỉ trong 10 giây ngắn ngủi."
+   },
+   {
+    "start": 53.21,
+    "end": 55.37,
+    "text": "Not everybody gets to do that.",
+    "verified": true,
+    "vi": "Không phải ai cũng làm được thế."
+   },
+   {
+    "start": 56.63,
+    "end": 60.39,
+    "text": "These heels are very uncomfortable, so good thing I wasn't going to wear them.",
+    "verified": true,
+    "vi": "Đôi giày cao gót này rất khó chịu, may mà tôi không định mang chúng."
+   },
+   {
+    "start": 62.43,
+    "end": 68.59,
+    "text": "The worst part is putting this sweater over my head, because that's when you'll all laugh at me, so don't do anything while it's over my head.",
+    "verified": true,
+    "vi": "Tệ nhất là lúc chui đầu vào cái áo len này, vì đó là lúc các bạn sẽ cười tôi, nên đừng làm gì khi nó đang trùm qua đầu tôi nhé."
+   },
+   {
+    "start": 74.47,
+    "end": 76.43,
+    "text": "So, why did I do that?",
+    "verified": true,
+    "vi": "Vậy, tại sao tôi làm vậy?"
+   },
+   {
+    "start": 76.97,
+    "end": 78.09,
+    "text": "That was awkward.",
+    "verified": true,
+    "vi": "Thật là ngượng."
+   },
+   {
+    "start": 83.81,
+    "end": 86.03,
+    "text": "Hopefully not as awkward as that picture.",
+    "verified": true,
+    "vi": "Mong là không ngượng bằng tấm ảnh đó."
+   },
+   {
+    "start": 88.21,
+    "end": 94.93,
+    "text": "Image is powerful, but also, image is superficial.",
+    "verified": true,
+    "vi": "Hình ảnh có sức mạnh, nhưng hình ảnh cũng hời hợt."
+   },
+   {
+    "start": 96.27,
+    "end": 100.71,
+    "text": "I just totally transformed what you thought of me, in six seconds.",
+    "verified": true,
+    "vi": "Tôi vừa thay đổi hoàn toàn suy nghĩ của các bạn về tôi, trong sáu giây."
+   },
+   {
+    "start": 101.41,
+    "end": 105.59,
+    "text": "And in this picture, I had actually never had a boyfriend in real life.",
+    "verified": true,
+    "vi": "Và trong tấm ảnh này, thật ra ngoài đời tôi chưa từng có bạn trai."
+   },
+   {
+    "start": 105.93,
+    "end": 111.97,
+    "text": "I was totally uncomfortable, and the photographer was telling me to arch my back and put my hand in that guy's hair.",
+    "verified": true,
+    "vi": "Tôi hoàn toàn không thoải mái, và nhiếp ảnh gia cứ bảo tôi ưỡn lưng và đặt tay vào tóc anh chàng kia."
+   }
+  ],
+  "glossary": {
+   "model": {
+    "lemma": "model",
+    "pos": "noun",
+    "ipa": "/ˈmɑːdəl/",
+    "meaning_vi": "người mẫu; mô hình",
+    "usage_vi": "",
+    "example": "She works as a fashion model.",
+    "example_vi": "Cô ấy làm người mẫu thời trang."
+   },
+   "tension": {
+    "lemma": "tension",
+    "pos": "noun",
+    "ipa": "/ˈtenʃən/",
+    "meaning_vi": "sự căng thẳng",
+    "usage_vi": "",
+    "example": "There was tension between them.",
+    "example_vi": "Giữa họ có căng thẳng."
+   },
+   "outfit change": {
+    "lemma": "outfit change",
+    "pos": "noun",
+    "ipa": "/ˈaʊtfɪt tʃeɪndʒ/",
+    "meaning_vi": "sự thay trang phục",
+    "usage_vi": "outfit = bộ trang phục.",
+    "example": "I love your outfit!",
+    "example_vi": "Tôi thích bộ đồ của bạn!"
+   },
+   "witness": {
+    "lemma": "witness",
+    "pos": "verb",
+    "ipa": "/ˈwɪtnəs/",
+    "meaning_vi": "chứng kiến",
+    "usage_vi": "Danh từ: nhân chứng.",
+    "example": "We witnessed a strange event.",
+    "example_vi": "Chúng tôi chứng kiến một chuyện lạ."
+   },
+   "horrified": {
+    "lemma": "horrified",
+    "pos": "adjective",
+    "ipa": "/ˈhɔːrɪfaɪd/",
+    "meaning_vi": "hoảng sợ, kinh hãi",
+    "usage_vi": "",
+    "example": "I was horrified by the news.",
+    "example_vi": "Tôi kinh hãi trước tin đó."
+   },
+   "privileged": {
+    "lemma": "privileged",
+    "pos": "adjective",
+    "ipa": "/ˈprɪvəlɪdʒd/",
+    "meaning_vi": "có đặc quyền; vinh dự",
+    "usage_vi": "I'm privileged to ... = Tôi vinh dự được...",
+    "example": "I feel privileged to work here.",
+    "example_vi": "Tôi thấy vinh dự được làm ở đây."
+   },
+   "heels": {
+    "lemma": "heels",
+    "pos": "noun",
+    "ipa": "/hiːlz/",
+    "meaning_vi": "giày cao gót; gót chân",
+    "usage_vi": "high heels = giày cao gót.",
+    "example": "She can't walk in high heels.",
+    "example_vi": "Cô ấy không đi được giày cao gót."
+   },
+   "awkward": {
+    "lemma": "awkward",
+    "pos": "adjective",
+    "ipa": "/ˈɔːkwərd/",
+    "meaning_vi": "ngượng ngùng, khó xử",
+    "usage_vi": "",
+    "example": "There was an awkward silence.",
+    "example_vi": "Có một khoảng im lặng khó xử."
+   },
+   "superficial": {
+    "lemma": "superficial",
+    "pos": "adjective",
+    "ipa": "/ˌsuːpərˈfɪʃəl/",
+    "meaning_vi": "hời hợt, bề ngoài",
+    "usage_vi": "",
+    "example": "Don't judge people on superficial things.",
+    "example_vi": "Đừng đánh giá người khác qua bề ngoài."
+   },
+   "arch my back": {
+    "lemma": "arch your back",
+    "pos": "phrase",
+    "ipa": "/ɑːrtʃ/",
+    "meaning_vi": "ưỡn lưng",
+    "usage_vi": "",
+    "example": "The cat arched its back.",
+    "example_vi": "Con mèo ưỡn lưng."
+   },
+   "uncomfortable": {
+    "lemma": "uncomfortable",
+    "pos": "adjective",
+    "ipa": "/ʌnˈkʌmftərbəl/",
+    "meaning_vi": "khó chịu, không thoải mái",
+    "usage_vi": "Đọc nhanh: un-COMF-ter-bul.",
+    "example": "These shoes are uncomfortable.",
+    "example_vi": "Đôi giày này khó chịu."
+   }
+  },
+  "notes": [
+   "Cameron Russell là người mẫu Mỹ. Giọng rõ, nói tự nhiên, hơi nhanh ở các câu đùa."
+  ]
+ },
+ {
+  "id": "en-ted-finley-garden",
+  "lang": "en",
+  "level": "B2",
+  "source": {
+   "platform": "mp4",
+   "videoId": "EzZzZ_qpZ4w",
+   "url": "https://www.ted.com/talks/ron_finley_a_guerilla_gardener_in_south_central_la",
+   "title": "A guerrilla gardener in South Central LA",
+   "speaker": "Ron Finley",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/ron_finley_a_guerilla_gardener_in_south_central_la/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/08/96/004/products/2013-ron-finley-004-fallback-677b7e48152011b5d040f9831d7960ac-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 3.37,
+    "end": 5.51,
+    "text": "I live in South Central.",
+    "verified": true,
+    "vi": "Tôi sống ở South Central."
+   },
+   {
+    "start": 5.51,
+    "end": 15.85,
+    "text": "This is South Central: liquor stores, fast food, vacant lots.",
+    "verified": true,
+    "vi": "Đây là South Central: cửa hàng rượu, đồ ăn nhanh, đất bỏ trống."
+   },
+   {
+    "start": 16.71,
+    "end": 27.41,
+    "text": "So the city planners, they get together and they figure they're going to change the name South Central to make it represent something else, so they change it to South Los Angeles, like this is going to fix what's really going wrong in the city.",
+    "verified": true,
+    "vi": "Thế là các nhà quy hoạch thành phố họp lại và nghĩ họ sẽ đổi tên South Central để nó mang ý nghĩa khác, nên họ đổi thành South Los Angeles, như thể vậy sẽ chữa được những gì thật sự đang hỏng trong thành phố."
+   },
+   {
+    "start": 27.41,
+    "end": 38.13,
+    "text": "This is South Los Angeles. Liquor stores, fast food, vacant lots.",
+    "verified": true,
+    "vi": "Đây là South Los Angeles. Cửa hàng rượu, đồ ăn nhanh, đất bỏ trống."
+   },
+   {
+    "start": 39.29,
+    "end": 50.45,
+    "text": "Just like 26.5 million other Americans, I live in a food desert, South Central Los Angeles, home of the drive-thru and the drive-by.",
+    "verified": true,
+    "vi": "Cũng như 26,5 triệu người Mỹ khác, tôi sống trong một \"sa mạc thực phẩm\", South Central Los Angeles, quê hương của quán mua đồ ăn từ xe và những vụ bắn từ xe."
+   },
+   {
+    "start": 51.65,
+    "end": 56.01,
+    "text": "Funny thing is, the drive-thrus are killing more people than the drive-bys.",
+    "verified": false,
+    "vi": "Buồn cười là quán mua đồ từ xe đang giết nhiều người hơn cả những vụ bắn từ xe."
+   },
+   {
+    "start": 56.83,
+    "end": 61.51,
+    "text": "People are dying from curable diseases in South Central Los Angeles.",
+    "verified": true,
+    "vi": "Người ta đang chết vì những bệnh chữa được ở South Central Los Angeles."
+   },
+   {
+    "start": 63.03,
+    "end": 71.47,
+    "text": "For instance, the obesity rate in my neighborhood is five times higher than, say, Beverly Hills, which is probably eight, 10 miles away.",
+    "verified": true,
+    "vi": "Chẳng hạn, tỷ lệ béo phì ở khu tôi cao gấp năm lần, giả sử, Beverly Hills, chỉ cách chừng tám, mười dặm."
+   },
+   {
+    "start": 72.05,
+    "end": 76.01,
+    "text": "I got tired of seeing this happening.",
+    "verified": true,
+    "vi": "Tôi phát ngán khi thấy chuyện này xảy ra."
+   },
+   {
+    "start": 76.21,
+    "end": 86.85,
+    "text": "And I was wondering, how would you feel if you had no access to healthy food, if every time you walk out your door you see the ill effects that the present food system has on your neighborhood?",
+    "verified": true,
+    "vi": "Và tôi tự hỏi, bạn sẽ thấy sao nếu không được tiếp cận thực phẩm lành mạnh, nếu mỗi lần bước ra khỏi cửa bạn lại thấy tác hại của hệ thống thực phẩm hiện nay lên khu phố mình?"
+   },
+   {
+    "start": 87.65,
+    "end": 91.97,
+    "text": "I see wheelchairs bought and sold like used cars.",
+    "verified": true,
+    "vi": "Tôi thấy xe lăn được mua bán như xe cũ."
+   },
+   {
+    "start": 92.33,
+    "end": 94.69,
+    "text": "I see dialysis centers popping up like Starbucks.",
+    "verified": true,
+    "vi": "Tôi thấy trung tâm chạy thận mọc lên như Starbucks."
+   },
+   {
+    "start": 94.69,
+    "end": 99.11,
+    "text": "And I figured, this has to stop.",
+    "verified": true,
+    "vi": "Và tôi nghĩ, chuyện này phải dừng lại."
+   },
+   {
+    "start": 99.73,
+    "end": 104.85,
+    "text": "So I figured that the problem is the solution.",
+    "verified": true,
+    "vi": "Nên tôi nghĩ vấn đề chính là giải pháp."
+   },
+   {
+    "start": 105.73,
+    "end": 109.09,
+    "text": "Food is the problem and food is the solution.",
+    "verified": true,
+    "vi": "Thực phẩm là vấn đề và thực phẩm là giải pháp."
+   },
+   {
+    "start": 109.09,
+    "end": 115.31,
+    "text": "Plus I got tired of driving 45 minutes round trip to get an apple that wasn't impregnated with pesticides.",
+    "verified": true,
+    "vi": "Hơn nữa tôi phát ngán việc lái xe 45 phút cả đi lẫn về để mua một quả táo không bị ngấm thuốc trừ sâu."
+   },
+   {
+    "start": 116.29,
+    "end": 120.57,
+    "text": "So what I did, I planted a food forest in front of my house.",
+    "verified": true,
+    "vi": "Nên tôi đã trồng một khu rừng thực phẩm trước nhà."
+   },
+   {
+    "start": 121.25,
+    "end": 123.21,
+    "text": "It was on a strip of land that we call a parkway.",
+    "verified": false,
+    "vi": "Đó là một dải đất mà chúng tôi gọi là parkway."
+   },
+   {
+    "start": 123.21,
+    "end": 126.65,
+    "text": "It's 150 feet by 10 feet.",
+    "verified": true,
+    "vi": "Nó dài 150 feet, rộng 10 feet."
+   },
+   {
+    "start": 126.93,
+    "end": 128.59,
+    "text": "Thing is, it's owned by the city.",
+    "verified": true,
+    "vi": "Vấn đề là nó thuộc sở hữu của thành phố."
+   },
+   {
+    "start": 129.07,
+    "end": 131.61,
+    "text": "But you have to maintain it.",
+    "verified": true,
+    "vi": "Nhưng bạn phải chăm sóc nó."
+   },
+   {
+    "start": 131.61,
+    "end": 139.97,
+    "text": "So I'm like, \"Cool. I can do whatever the hell I want, since it's my responsibility and I gotta maintain it.\"",
+    "verified": true,
+    "vi": "Nên tôi kiểu: \"Ngon. Tôi muốn làm gì thì làm, vì đó là trách nhiệm của tôi và tôi phải chăm sóc nó.\""
+   },
+   {
+    "start": 139.97,
+    "end": 142.33,
+    "text": "And this is how I decided to maintain it.",
+    "verified": true,
+    "vi": "Và đây là cách tôi quyết định chăm sóc nó."
+   },
+   {
+    "start": 142.95,
+    "end": 150.27,
+    "text": "So me and my group, L.A. Green Grounds, we got together and we started planting my food forest, fruit trees, you know, the whole nine, vegetables.",
+    "verified": true,
+    "vi": "Thế là tôi và nhóm của tôi, L.A. Green Grounds, cùng nhau bắt đầu trồng khu rừng thực phẩm, cây ăn quả, đủ cả, rau củ."
+   }
+  ],
+  "glossary": {
+   "liquor stores": {
+    "lemma": "liquor store",
+    "pos": "noun",
+    "ipa": "/ˈlɪkər stɔːr/",
+    "meaning_vi": "cửa hàng bán rượu",
+    "usage_vi": "liquor = rượu mạnh.",
+    "example": "There's a liquor store on every corner.",
+    "example_vi": "Góc phố nào cũng có cửa hàng rượu."
+   },
+   "vacant lots": {
+    "lemma": "vacant lot",
+    "pos": "noun",
+    "ipa": "/ˈveɪkənt lɑːt/",
+    "meaning_vi": "lô đất trống",
+    "usage_vi": "vacant = trống, bỏ không.",
+    "example": "Kids played football on the vacant lot.",
+    "example_vi": "Lũ trẻ đá bóng trên bãi đất trống."
+   },
+   "food desert": {
+    "lemma": "food desert",
+    "pos": "noun",
+    "ipa": "/fuːd ˈdezərt/",
+    "meaning_vi": "\"sa mạc thực phẩm\": khu không có thực phẩm tươi lành mạnh",
+    "usage_vi": "",
+    "example": "Many poor neighborhoods are food deserts.",
+    "example_vi": "Nhiều khu nghèo là sa mạc thực phẩm."
+   },
+   "curable": {
+    "lemma": "curable",
+    "pos": "adjective",
+    "ipa": "/ˈkjʊrəbəl/",
+    "meaning_vi": "chữa được",
+    "usage_vi": "Trái nghĩa: incurable.",
+    "example": "Most of these diseases are curable.",
+    "example_vi": "Phần lớn các bệnh này chữa được."
+   },
+   "obesity": {
+    "lemma": "obesity",
+    "pos": "noun",
+    "ipa": "/oʊˈbiːsəti/",
+    "meaning_vi": "bệnh béo phì",
+    "usage_vi": "Tính từ: obese.",
+    "example": "Obesity is a growing problem.",
+    "example_vi": "Béo phì là vấn đề ngày càng lớn."
+   },
+   "got tired of": {
+    "lemma": "get tired of",
+    "pos": "phrase",
+    "ipa": "/ˈtaɪərd/",
+    "meaning_vi": "phát ngán, chán",
+    "usage_vi": "get tired of + V-ing.",
+    "example": "I got tired of waiting.",
+    "example_vi": "Tôi chán chờ rồi."
+   },
+   "popping up": {
+    "lemma": "pop up",
+    "pos": "phrasal verb",
+    "ipa": "/pɑːp ʌp/",
+    "meaning_vi": "mọc lên, xuất hiện bất ngờ",
+    "usage_vi": "",
+    "example": "New cafés keep popping up.",
+    "example_vi": "Quán cà phê mới cứ mọc lên."
+   },
+   "round trip": {
+    "lemma": "round trip",
+    "pos": "noun",
+    "ipa": "/ˌraʊnd ˈtrɪp/",
+    "meaning_vi": "chuyến đi khứ hồi",
+    "usage_vi": "",
+    "example": "It's two hours round trip.",
+    "example_vi": "Đi về mất hai tiếng."
+   },
+   "pesticides": {
+    "lemma": "pesticide",
+    "pos": "noun",
+    "ipa": "/ˈpestɪsaɪd/",
+    "meaning_vi": "thuốc trừ sâu",
+    "usage_vi": "",
+    "example": "They grow vegetables without pesticides.",
+    "example_vi": "Họ trồng rau không thuốc trừ sâu."
+   },
+   "maintain": {
+    "lemma": "maintain",
+    "pos": "verb",
+    "ipa": "/meɪnˈteɪn/",
+    "meaning_vi": "bảo trì, chăm sóc; duy trì",
+    "usage_vi": "",
+    "example": "It's expensive to maintain an old car.",
+    "example_vi": "Bảo dưỡng xe cũ tốn kém."
+   },
+   "the whole nine": {
+    "lemma": "the whole nine yards",
+    "pos": "idiom",
+    "ipa": "/hoʊl naɪn jɑːrdz/",
+    "meaning_vi": "tất tần tật, đủ cả",
+    "usage_vi": "Ron nói tắt \"the whole nine\".",
+    "example": "We had music, food, the whole nine yards.",
+    "example_vi": "Có nhạc, đồ ăn, đủ cả."
+   },
+   "driveby": {
+    "lemma": "drive-by (shooting)",
+    "pos": "noun",
+    "ipa": "/ˈdraɪv baɪ/",
+    "meaning_vi": "vụ bắn từ xe đang chạy",
+    "usage_vi": "Chơi chữ với drive-thru (mua đồ ăn không xuống xe).",
+    "example": "There was a drive-by last night.",
+    "example_vi": "Tối qua có một vụ bắn từ xe."
+   }
+  },
+  "notes": [
+   "Ron Finley nói giọng Mỹ đường phố Los Angeles, nhiều tiếng lóng (gotta, I'm like, cool), tốc độ vừa. Rất hay để luyện văn nói thật."
+  ]
+ },
+ {
+  "id": "en-ted-rhimes-yes",
+  "lang": "en",
+  "level": "B2",
+  "source": {
+   "platform": "mp4",
+   "videoId": "gmj-azFbpkA",
+   "url": "https://www.ted.com/talks/shonda_rhimes_my_year_of_saying_yes_to_everything",
+   "title": "My year of saying yes to everything",
+   "speaker": "Shonda Rhimes",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/shonda_rhimes_my_year_of_saying_yes_to_everything/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/24/69/004/products/2016-shonda-rhimes-004-fallback-b912663bb2b4240147d20e363f727598-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 4.09,
+    "end": 7.23,
+    "text": "So a while ago, I tried an experiment.",
+    "verified": true,
+    "vi": "Cách đây ít lâu tôi đã thử một thí nghiệm."
+   },
+   {
+    "start": 7.73,
+    "end": 11.77,
+    "text": "For one year, I would say yes to all the things that scared me.",
+    "verified": true,
+    "vi": "Trong một năm, tôi sẽ nói \"có\" với mọi thứ làm tôi sợ."
+   },
+   {
+    "start": 11.97,
+    "end": 17.43,
+    "text": "Anything that made me nervous, took me out of my comfort zone, I forced myself to say yes to.",
+    "verified": true,
+    "vi": "Bất cứ điều gì làm tôi lo lắng, đưa tôi ra khỏi vùng an toàn, tôi đều ép mình nói \"có\"."
+   },
+   {
+    "start": 17.81,
+    "end": 19.11,
+    "text": "Did I want to speak in public?",
+    "verified": true,
+    "vi": "Tôi có muốn nói trước công chúng không?"
+   },
+   {
+    "start": 19.51,
+    "end": 21.15,
+    "text": "No, but yes.",
+    "verified": true,
+    "vi": "Không, nhưng có."
+   },
+   {
+    "start": 21.55,
+    "end": 23.17,
+    "text": "Did I want to be on live TV?",
+    "verified": true,
+    "vi": "Tôi có muốn lên truyền hình trực tiếp không?"
+   },
+   {
+    "start": 23.65,
+    "end": 25.43,
+    "text": "No, but yes.",
+    "verified": true,
+    "vi": "Không, nhưng có."
+   },
+   {
+    "start": 25.75,
+    "end": 27.47,
+    "text": "Did I want to try acting?",
+    "verified": true,
+    "vi": "Tôi có muốn thử diễn xuất không?"
+   },
+   {
+    "start": 27.85,
+    "end": 30.69,
+    "text": "No, no, no, but yes, yes, yes.",
+    "verified": true,
+    "vi": "Không, không, không, nhưng có, có, có."
+   },
+   {
+    "start": 30.69,
+    "end": 38.59,
+    "text": "And a crazy thing happened: the very act of doing the thing that scared me undid the fear, made it not scary.",
+    "verified": true,
+    "vi": "Và một chuyện điên rồ đã xảy ra: chính việc làm điều khiến tôi sợ đã xoá đi nỗi sợ, làm nó không còn đáng sợ."
+   },
+   {
+    "start": 38.77,
+    "end": 43.27,
+    "text": "My fear of public speaking, my social anxiety, poof, gone.",
+    "verified": true,
+    "vi": "Nỗi sợ nói trước đám đông, chứng lo âu xã hội của tôi, bùm, biến mất."
+   },
+   {
+    "start": 43.85,
+    "end": 46.55,
+    "text": "It's amazing, the power of one word.",
+    "verified": true,
+    "vi": "Thật kỳ diệu, sức mạnh của một từ."
+   },
+   {
+    "start": 46.85,
+    "end": 48.89,
+    "text": "\"Yes\" changed my life.",
+    "verified": true,
+    "vi": "\"Có\" đã thay đổi cuộc đời tôi."
+   },
+   {
+    "start": 49.11,
+    "end": 50.59,
+    "text": "\"Yes\" changed me.",
+    "verified": true,
+    "vi": "\"Có\" đã thay đổi tôi."
+   },
+   {
+    "start": 50.69,
+    "end": 60.59,
+    "text": "But there was one particular yes that affected my life in the most profound way, in a way I never imagined, and it started with a question from my toddler.",
+    "verified": true,
+    "vi": "Nhưng có một lần nói \"có\" đặc biệt ảnh hưởng tới đời tôi sâu sắc nhất, theo cách tôi chưa từng tưởng tượng, và nó bắt đầu bằng một câu hỏi của đứa con mới biết đi của tôi."
+   },
+   {
+    "start": 61.59,
+    "end": 68.41,
+    "text": "I have these three amazing daughters, Harper, Beckett and Emerson, and Emerson is a toddler who inexplicably refers to everyone as \"honey.\"",
+    "verified": true,
+    "vi": "Tôi có ba cô con gái tuyệt vời, Harper, Beckett và Emerson, và Emerson là một bé chập chững mà không hiểu sao gọi ai cũng là \"cưng\"."
+   },
+   {
+    "start": 68.41,
+    "end": 70.17,
+    "text": "as though she's a Southern waitress.",
+    "verified": true,
+    "vi": "cứ như thể con bé là một cô phục vụ ở miền Nam nước Mỹ."
+   },
+   {
+    "start": 71.29,
+    "end": 74.59,
+    "text": "\"Honey, I'm gonna need some milk for my sippy cup.\"",
+    "verified": true,
+    "vi": "\"Cưng ơi, con cần ít sữa vào cốc tập uống nhé.\""
+   },
+   {
+    "start": 75.85,
+    "end": 82.17,
+    "text": "The Southern waitress asked me to play with her one evening when I was on my way somewhere, and I said, \"Yes.\"",
+    "verified": true,
+    "vi": "Một tối, cô phục vụ miền Nam ấy rủ tôi chơi cùng khi tôi đang chuẩn bị đi đâu đó, và tôi nói: \"Có.\""
+   },
+   {
+    "start": 82.25,
+    "end": 85.99,
+    "text": "And that yes was the beginning of a new way of life for my family.",
+    "verified": true,
+    "vi": "Và lần nói \"có\" đó là khởi đầu cho một lối sống mới của gia đình tôi."
+   },
+   {
+    "start": 86.21,
+    "end": 97.01,
+    "text": "I made a vow that from now on, every time one of my children asks me to play, no matter what I'm doing or where I'm going, I say yes, every single time.",
+    "verified": true,
+    "vi": "Tôi thề rằng từ giờ trở đi, mỗi khi một đứa con rủ tôi chơi, dù tôi đang làm gì hay sắp đi đâu, tôi sẽ nói có, lần nào cũng vậy."
+   },
+   {
+    "start": 97.53,
+    "end": 101.33,
+    "text": "Almost. I'm not perfect at it, but I try hard to practice it.",
+    "verified": true,
+    "vi": "Gần như thế. Tôi không hoàn hảo, nhưng tôi cố gắng thực hành."
+   },
+   {
+    "start": 101.33,
+    "end": 106.19,
+    "text": "And it's had a magical effect on me, on my children, on our family.",
+    "verified": true,
+    "vi": "Và nó có tác dụng kỳ diệu với tôi, với các con, với gia đình tôi."
+   },
+   {
+    "start": 106.61,
+    "end": 119.07,
+    "text": "But it's also had a stunning side effect, and it wasn't until recently that I fully understood it, that I understood that saying yes to playing with my children likely saved my career.",
+    "verified": true,
+    "vi": "Nhưng nó cũng có một tác dụng phụ đáng kinh ngạc, và mãi gần đây tôi mới hiểu hết, rằng việc nói có với chuyện chơi cùng các con có lẽ đã cứu sự nghiệp của tôi."
+   },
+   {
+    "start": 119.75,
+    "end": 123.03,
+    "text": "See, I have what most people would call a dream job.",
+    "verified": true,
+    "vi": "Bạn thấy đấy, tôi có thứ mà hầu hết mọi người gọi là công việc mơ ước."
+   }
+  ],
+  "glossary": {
+   "comfort zone": {
+    "lemma": "comfort zone",
+    "pos": "noun",
+    "ipa": "/ˈkʌmfərt zoʊn/",
+    "meaning_vi": "vùng an toàn, vùng thoải mái",
+    "usage_vi": "step out of your comfort zone = bước ra khỏi vùng an toàn.",
+    "example": "Try to step out of your comfort zone.",
+    "example_vi": "Hãy thử bước ra khỏi vùng an toàn."
+   },
+   "forced myself": {
+    "lemma": "force yourself to",
+    "pos": "phrase",
+    "ipa": "/fɔːrs/",
+    "meaning_vi": "ép bản thân làm gì",
+    "usage_vi": "",
+    "example": "I forced myself to get up early.",
+    "example_vi": "Tôi ép mình dậy sớm."
+   },
+   "in public": {
+    "lemma": "in public",
+    "pos": "phrase",
+    "ipa": "/ɪn ˈpʌblɪk/",
+    "meaning_vi": "trước công chúng, nơi công cộng",
+    "usage_vi": "speak in public = nói trước đám đông.",
+    "example": "He hates speaking in public.",
+    "example_vi": "Anh ấy ghét nói trước đám đông."
+   },
+   "live tv": {
+    "lemma": "live TV",
+    "pos": "noun",
+    "ipa": "/laɪv tiː ˈviː/",
+    "meaning_vi": "truyền hình trực tiếp",
+    "usage_vi": "live (tính từ) đọc /laɪv/, khác live (sống) /lɪv/.",
+    "example": "The concert is on live TV.",
+    "example_vi": "Buổi hoà nhạc được truyền hình trực tiếp."
+   },
+   "undid": {
+    "lemma": "undo",
+    "pos": "verb",
+    "ipa": "/ʌnˈduː/",
+    "meaning_vi": "xoá bỏ, huỷ (tác dụng)",
+    "usage_vi": "Quá khứ: undid.",
+    "example": "You can't undo the past.",
+    "example_vi": "Bạn không thể xoá bỏ quá khứ."
+   },
+   "social anxiety": {
+    "lemma": "social anxiety",
+    "pos": "noun",
+    "ipa": "/ˈsoʊʃəl æŋˈzaɪəti/",
+    "meaning_vi": "chứng lo âu xã hội",
+    "usage_vi": "",
+    "example": "Social anxiety makes parties hard for her.",
+    "example_vi": "Lo âu xã hội khiến tiệc tùng thành khó khăn với cô ấy."
+   },
+   "profound": {
+    "lemma": "profound",
+    "pos": "adjective",
+    "ipa": "/prəˈfaʊnd/",
+    "meaning_vi": "sâu sắc",
+    "usage_vi": "",
+    "example": "The book had a profound effect on me.",
+    "example_vi": "Cuốn sách ảnh hưởng sâu sắc tới tôi."
+   },
+   "toddler": {
+    "lemma": "toddler",
+    "pos": "noun",
+    "ipa": "/ˈtɑːdlər/",
+    "meaning_vi": "trẻ mới biết đi",
+    "usage_vi": "",
+    "example": "Toddlers need a lot of attention.",
+    "example_vi": "Trẻ chập chững cần được để ý nhiều."
+   },
+   "inexplicably": {
+    "lemma": "inexplicably",
+    "pos": "adverb",
+    "ipa": "/ˌɪnɪkˈsplɪkəbli/",
+    "meaning_vi": "không giải thích được, không hiểu sao",
+    "usage_vi": "",
+    "example": "The train was inexplicably delayed.",
+    "example_vi": "Tàu bị trễ không rõ lý do."
+   },
+   "made a vow": {
+    "lemma": "make a vow",
+    "pos": "phrase",
+    "ipa": "/vaʊ/",
+    "meaning_vi": "thề, hứa chắc",
+    "usage_vi": "",
+    "example": "She made a vow to quit smoking.",
+    "example_vi": "Cô ấy thề bỏ thuốc."
+   },
+   "side effect": {
+    "lemma": "side effect",
+    "pos": "noun",
+    "ipa": "/ˈsaɪd ɪˌfekt/",
+    "meaning_vi": "tác dụng phụ",
+    "usage_vi": "",
+    "example": "This medicine has no side effects.",
+    "example_vi": "Thuốc này không có tác dụng phụ."
+   },
+   "dream job": {
+    "lemma": "dream job",
+    "pos": "noun",
+    "ipa": "/driːm dʒɑːb/",
+    "meaning_vi": "công việc mơ ước",
+    "usage_vi": "",
+    "example": "Being a pilot is my dream job.",
+    "example_vi": "Làm phi công là công việc mơ ước của tôi."
+   }
+  },
+  "notes": [
+   "Shonda Rhimes là nhà biên kịch, nhà sản xuất truyền hình Mỹ (Grey's Anatomy, Scandal). Giọng rõ, có nhịp kể chuyện, nhiều câu lặp rất dễ nhại."
+  ]
+ },
+ {
+  "id": "en-ted-pink-motivation",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "rrkrvAUbU9Y",
+   "url": "https://www.ted.com/talks/dan_pink_the_puzzle_of_motivation",
+   "title": "The puzzle of motivation",
+   "speaker": "Daniel H. Pink",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/dan_pink_the_puzzle_of_motivation/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/20/33/005/products/2009g-dan-pink-005-fallback-f1b96462359a7383b5bc217e250a6784-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 3.53,
+    "end": 7.03,
+    "text": "I need to make a confession at the outset here.",
+    "verified": true,
+    "vi": "Tôi cần thú nhận một chuyện ngay từ đầu."
+   },
+   {
+    "start": 7.27,
+    "end": 16.01,
+    "text": "A little over 20 years ago, I did something that I regret, something that I'm not particularly proud of.",
+    "verified": true,
+    "vi": "Hơn 20 năm trước, tôi đã làm một việc mà tôi hối hận, một việc tôi chẳng tự hào gì."
+   },
+   {
+    "start": 16.07,
+    "end": 22.57,
+    "text": "Something that, in many ways, I wish no one would ever know, but here I feel kind of obliged to reveal.",
+    "verified": true,
+    "vi": "Một việc mà về nhiều mặt tôi ước không ai biết, nhưng ở đây tôi thấy có phần buộc phải tiết lộ."
+   },
+   {
+    "start": 22.97,
+    "end": 31.89,
+    "text": "In the late 1980s, in a moment of youthful indiscretion, I went to law school.",
+    "verified": true,
+    "vi": "Cuối thập niên 1980, trong một phút bồng bột tuổi trẻ, tôi đã học trường luật."
+   },
+   {
+    "start": 36.83,
+    "end": 41.97,
+    "text": "In America, law is a professional degree: after your university degree, you go on to law school.",
+    "verified": true,
+    "vi": "Ở Mỹ, luật là bằng chuyên nghiệp: học xong đại học, bạn mới vào trường luật."
+   },
+   {
+    "start": 41.97,
+    "end": 45.67,
+    "text": "When I got to law school, I didn't do very well.",
+    "verified": true,
+    "vi": "Khi vào trường luật, tôi học không giỏi lắm."
+   },
+   {
+    "start": 45.67,
+    "end": 48.37,
+    "text": "To put it mildly, I didn't do very well.",
+    "verified": true,
+    "vi": "Nói nhẹ nhàng thì tôi học không giỏi lắm."
+   },
+   {
+    "start": 48.37,
+    "end": 55.31,
+    "text": "I, in fact, graduated in the part of my law school class that made the top 90% possible.",
+    "verified": true,
+    "vi": "Thật ra tôi tốt nghiệp trong nhóm sinh viên đã giúp nhóm 90% đứng đầu có thể tồn tại."
+   },
+   {
+    "start": 61.79,
+    "end": 67.77,
+    "text": "I never practiced law a day in my life; I pretty much wasn't allowed to.",
+    "verified": true,
+    "vi": "Tôi chưa từng hành nghề luật ngày nào; gần như là tôi không được phép."
+   },
+   {
+    "start": 70.11,
+    "end": 82.21,
+    "text": "But today, against my better judgment, against the advice of my own wife, I want to try to dust off some of those legal skills – what's left of those legal skills.",
+    "verified": true,
+    "vi": "Nhưng hôm nay, trái với lý trí của mình, trái với lời khuyên của chính vợ tôi, tôi muốn phủi bụi vài kỹ năng pháp lý, những gì còn sót lại."
+   },
+   {
+    "start": 82.63,
+    "end": 84.33,
+    "text": "I don't want to tell you a story.",
+    "verified": true,
+    "vi": "Tôi không muốn kể cho các bạn một câu chuyện."
+   },
+   {
+    "start": 85.05,
+    "end": 86.63,
+    "text": "I want to make a case.",
+    "verified": true,
+    "vi": "Tôi muốn trình bày một lập luận."
+   },
+   {
+    "start": 87.29,
+    "end": 97.09,
+    "text": "I want to make a hard-headed, evidence-based, dare I say lawyerly case, for rethinking how we run our businesses.",
+    "verified": true,
+    "vi": "Tôi muốn trình bày một lập luận chặt chẽ, dựa trên bằng chứng, dám nói là đậm chất luật sư, để nghĩ lại cách chúng ta điều hành doanh nghiệp."
+   },
+   {
+    "start": 98.29,
+    "end": 102.37,
+    "text": "So, ladies and gentlemen of the jury, take a look at this.",
+    "verified": true,
+    "vi": "Vậy, thưa quý vị bồi thẩm đoàn, hãy nhìn đây."
+   },
+   {
+    "start": 102.37,
+    "end": 104.49,
+    "text": "This is called the candle problem.",
+    "verified": true,
+    "vi": "Đây gọi là bài toán cây nến."
+   },
+   {
+    "start": 104.49,
+    "end": 105.87,
+    "text": "Some of you might know it.",
+    "verified": false,
+    "vi": "Có thể vài bạn đã biết."
+   },
+   {
+    "start": 106.49,
+    "end": 109.55,
+    "text": "It's created in 1945 by a psychologist named Karl Duncker.",
+    "verified": true,
+    "vi": "Nó do một nhà tâm lý học tên Karl Duncker tạo ra năm 1945."
+   },
+   {
+    "start": 111.03,
+    "end": 115.01,
+    "text": "He created this experiment that is used in many other experiments in behavioral science.",
+    "verified": false,
+    "vi": "Ông tạo ra thí nghiệm này, được dùng trong nhiều thí nghiệm khác của khoa học hành vi."
+   },
+   {
+    "start": 115.01,
+    "end": 118.35,
+    "text": "And here's how it works. Suppose I'm the experimenter.",
+    "verified": true,
+    "vi": "Và đây là cách nó diễn ra. Giả sử tôi là người làm thí nghiệm."
+   },
+   {
+    "start": 118.35,
+    "end": 119.99,
+    "text": "I bring you into a room.",
+    "verified": true,
+    "vi": "Tôi đưa bạn vào một căn phòng."
+   },
+   {
+    "start": 119.99,
+    "end": 124.35,
+    "text": "I give you a candle, some thumbtacks and some matches.",
+    "verified": true,
+    "vi": "Tôi đưa bạn một cây nến, vài chiếc đinh ghim và vài que diêm."
+   },
+   {
+    "start": 124.37,
+    "end": 131.55,
+    "text": "And I say to you, \"Your job is to attach the candle to the wall so the wax doesn't drip onto the table.\"",
+    "verified": true,
+    "vi": "Và tôi nói: \"Nhiệm vụ của bạn là gắn cây nến lên tường sao cho sáp không nhỏ xuống bàn.\""
+   },
+   {
+    "start": 131.55,
+    "end": 132.71,
+    "text": "Now what would you do?",
+    "verified": true,
+    "vi": "Giờ bạn sẽ làm gì?"
+   },
+   {
+    "start": 132.71,
+    "end": 136.29,
+    "text": "Many people begin trying to thumbtack the candle to the wall.",
+    "verified": true,
+    "vi": "Nhiều người bắt đầu thử ghim cây nến lên tường."
+   },
+   {
+    "start": 139.61,
+    "end": 149.05,
+    "text": "I saw somebody kind of make the motion over here – some people have a great idea where they light the match, melt the side of the candle, try to adhere it to the wall.",
+    "verified": true,
+    "vi": "Tôi thấy có người làm động tác này ở đằng kia, có người nảy ra ý hay là đốt que diêm, làm chảy một bên nến, rồi cố dính nó lên tường."
+   }
+  ],
+  "glossary": {
+   "at the outset": {
+    "lemma": "at the outset",
+    "pos": "phrase",
+    "ipa": "/æt ði ˈaʊtset/",
+    "meaning_vi": "ngay từ đầu",
+    "usage_vi": "Trang trọng hơn at the beginning.",
+    "example": "Let me say at the outset that I agree.",
+    "example_vi": "Ngay từ đầu tôi xin nói là tôi đồng ý."
+   },
+   "obliged": {
+    "lemma": "feel obliged to",
+    "pos": "phrase",
+    "ipa": "/əˈblaɪdʒd/",
+    "meaning_vi": "thấy có nghĩa vụ phải",
+    "usage_vi": "",
+    "example": "I felt obliged to help.",
+    "example_vi": "Tôi thấy mình phải giúp."
+   },
+   "youthful indiscretion": {
+    "lemma": "youthful indiscretion",
+    "pos": "noun",
+    "ipa": "/ˈjuːθfəl ˌɪndɪˈskreʃən/",
+    "meaning_vi": "phút bồng bột tuổi trẻ",
+    "usage_vi": "Nói đùa, tự giễu.",
+    "example": "It was a youthful indiscretion.",
+    "example_vi": "Đó là phút bồng bột tuổi trẻ."
+   },
+   "to put it mildly": {
+    "lemma": "to put it mildly",
+    "pos": "idiom",
+    "ipa": "/ˈmaɪldli/",
+    "meaning_vi": "nói nhẹ nhàng thì",
+    "usage_vi": "Ý là thực tế còn tệ hơn.",
+    "example": "The food was not great, to put it mildly.",
+    "example_vi": "Đồ ăn không ngon lắm, nói nhẹ nhàng là vậy."
+   },
+   "practiced law": {
+    "lemma": "practice law",
+    "pos": "phrase",
+    "ipa": "/ˈpræktɪs lɔː/",
+    "meaning_vi": "hành nghề luật",
+    "usage_vi": "practice medicine = hành nghề y.",
+    "example": "She practiced law for 20 years.",
+    "example_vi": "Bà hành nghề luật 20 năm."
+   },
+   "against my better judgment": {
+    "lemma": "against your better judgment",
+    "pos": "idiom",
+    "ipa": "/ˈdʒʌdʒmənt/",
+    "meaning_vi": "trái với lý trí, biết là không nên",
+    "usage_vi": "",
+    "example": "Against my better judgment, I lent him money.",
+    "example_vi": "Biết là không nên mà tôi vẫn cho anh ta vay tiền."
+   },
+   "dust off": {
+    "lemma": "dust off",
+    "pos": "phrasal verb",
+    "ipa": "/dʌst ɔːf/",
+    "meaning_vi": "phủi bụi; dùng lại thứ lâu không dùng",
+    "usage_vi": "",
+    "example": "I dusted off my old guitar.",
+    "example_vi": "Tôi lôi cây đàn cũ ra chơi lại."
+   },
+   "make a case": {
+    "lemma": "make a case (for)",
+    "pos": "phrase",
+    "ipa": "/keɪs/",
+    "meaning_vi": "trình bày lập luận (ủng hộ)",
+    "usage_vi": "",
+    "example": "She made a strong case for change.",
+    "example_vi": "Bà đưa ra lập luận mạnh mẽ cho sự thay đổi."
+   },
+   "jury": {
+    "lemma": "jury",
+    "pos": "noun",
+    "ipa": "/ˈdʒʊri/",
+    "meaning_vi": "bồi thẩm đoàn",
+    "usage_vi": "Ladies and gentlemen of the jury: câu mở đầu quen thuộc của luật sư Mỹ.",
+    "example": "The jury found him guilty.",
+    "example_vi": "Bồi thẩm đoàn tuyên anh ta có tội."
+   },
+   "thumbtacks": {
+    "lemma": "thumbtack",
+    "pos": "noun",
+    "ipa": "/ˈθʌmtæk/",
+    "meaning_vi": "đinh ghim, đinh bấm",
+    "usage_vi": "Ở đây còn dùng như động từ: thumbtack sth to the wall.",
+    "example": "Pin it with a thumbtack.",
+    "example_vi": "Ghim nó bằng đinh bấm."
+   },
+   "drip": {
+    "lemma": "drip",
+    "pos": "verb",
+    "ipa": "/drɪp/",
+    "meaning_vi": "nhỏ giọt",
+    "usage_vi": "",
+    "example": "Water is dripping from the ceiling.",
+    "example_vi": "Nước nhỏ giọt từ trần."
+   },
+   "adhere": {
+    "lemma": "adhere",
+    "pos": "verb",
+    "ipa": "/ədˈhɪr/",
+    "meaning_vi": "dính, bám; tuân thủ",
+    "usage_vi": "adhere to the rules = tuân thủ quy định.",
+    "example": "The label won't adhere to wet glass.",
+    "example_vi": "Nhãn không dính được vào kính ướt."
+   },
+   "hardheaded": {
+    "lemma": "hard-headed",
+    "pos": "adjective",
+    "ipa": "/ˌhɑːrdˈhedɪd/",
+    "meaning_vi": "thực tế, tỉnh táo; cứng đầu",
+    "usage_vi": "",
+    "example": "We need a hard-headed analysis.",
+    "example_vi": "Chúng ta cần một phân tích tỉnh táo."
+   }
+  },
+  "notes": [
+   "Dan Pink nói rõ, nhịp kiểu luật sư trình bày, hài khô. Câu số 7 là đùa: ông thuộc nhóm đội sổ."
+  ]
+ },
+ {
+  "id": "en-ted-stevenson-injustice",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "c2tOp7OxyQ8",
+   "url": "https://www.ted.com/talks/bryan_stevenson_we_need_to_talk_about_an_injustice",
+   "title": "We need to talk about an injustice",
+   "speaker": "Bryan Stevenson",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/bryan_stevenson_we_need_to_talk_about_an_injustice/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/13/32/006/products/2012-bryan-stevenson-006-fallback-54ce48ad36a87718b8e0ad8dc5c84c9b-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 3.73,
+    "end": 7.39,
+    "text": "Well, this is a really extraordinary honor for me.",
+    "verified": true,
+    "vi": "Đây thực sự là một vinh dự phi thường đối với tôi."
+   },
+   {
+    "start": 7.39,
+    "end": 11.63,
+    "text": "I spend most of my time in jails, in prisons, on death row.",
+    "verified": true,
+    "vi": "Phần lớn thời gian tôi ở trong trại tạm giam, nhà tù, khu tử tù."
+   },
+   {
+    "start": 11.63,
+    "end": 18.07,
+    "text": "I spend most of my time in very low-income communities, in the projects and places where there's a great deal of hopelessness.",
+    "verified": true,
+    "vi": "Phần lớn thời gian tôi ở những cộng đồng rất nghèo, trong các khu nhà ở xã hội và những nơi đầy tuyệt vọng."
+   },
+   {
+    "start": 18.39,
+    "end": 23.89,
+    "text": "And being here at TED and seeing the stimulation, hearing it, has been very, very energizing to me.",
+    "verified": true,
+    "vi": "Và có mặt ở TED, thấy sự sôi nổi, nghe nó, khiến tôi thấy rất, rất phấn chấn."
+   },
+   {
+    "start": 23.89,
+    "end": 28.15,
+    "text": "And one of the things that's emerged in my short time here is that TED has an identity.",
+    "verified": true,
+    "vi": "Một điều tôi nhận ra trong thời gian ngắn ở đây là TED có một bản sắc."
+   },
+   {
+    "start": 28.15,
+    "end": 33.89,
+    "text": "And you can actually say things here that have impacts around the world.",
+    "verified": true,
+    "vi": "Và ở đây bạn thực sự có thể nói những điều có sức ảnh hưởng khắp thế giới."
+   },
+   {
+    "start": 33.89,
+    "end": 40.63,
+    "text": "And sometimes when it comes through TED, it has meaning and power that it doesn't have when it doesn't.",
+    "verified": true,
+    "vi": "Đôi khi khi điều gì đó đến qua TED, nó có ý nghĩa và sức mạnh mà nếu không qua TED thì nó không có."
+   },
+   {
+    "start": 40.71,
+    "end": 43.81,
+    "text": "And I mention that because I think identity is really important.",
+    "verified": true,
+    "vi": "Tôi nhắc đến điều đó vì tôi nghĩ bản sắc thực sự quan trọng."
+   },
+   {
+    "start": 44.21,
+    "end": 46.45,
+    "text": "And we've had some fantastic presentations.",
+    "verified": true,
+    "vi": "Và chúng ta đã có những bài trình bày tuyệt vời."
+   },
+   {
+    "start": 47.09,
+    "end": 54.01,
+    "text": "And I think what we've learned is that, if you're a teacher, your words can be meaningful, but if you're a compassionate teacher, they can be especially meaningful.",
+    "verified": true,
+    "vi": "Tôi nghĩ điều ta học được là, nếu bạn là giáo viên, lời bạn nói có thể có ý nghĩa, nhưng nếu bạn là một giáo viên giàu lòng trắc ẩn, lời bạn nói có thể đặc biệt ý nghĩa."
+   },
+   {
+    "start": 54.01,
+    "end": 59.61,
+    "text": "If you're a doctor, you can do some good things, but if you're a caring doctor, you can do some other things.",
+    "verified": true,
+    "vi": "Nếu bạn là bác sĩ, bạn có thể làm vài điều tốt, nhưng nếu bạn là một bác sĩ tận tâm, bạn có thể làm được những điều khác nữa."
+   },
+   {
+    "start": 59.89,
+    "end": 62.65,
+    "text": "So I want to talk about the power of identity.",
+    "verified": true,
+    "vi": "Vì vậy tôi muốn nói về sức mạnh của bản sắc."
+   },
+   {
+    "start": 63.29,
+    "end": 67.23,
+    "text": "And I didn't learn about this actually practicing law and doing the work that I do.",
+    "verified": true,
+    "vi": "Và tôi thực ra không học được điều này khi hành nghề luật hay làm công việc của mình."
+   },
+   {
+    "start": 67.23,
+    "end": 69.71,
+    "text": "I actually learned about this from my grandmother.",
+    "verified": true,
+    "vi": "Tôi thực ra học được điều này từ bà tôi."
+   },
+   {
+    "start": 69.71,
+    "end": 77.89,
+    "text": "I grew up in a house that was the traditional African American home that was dominated by a matriarch, and that matriarch was my grandmother.",
+    "verified": true,
+    "vi": "Tôi lớn lên trong một gia đình người Mỹ gốc Phi truyền thống, do một người phụ nữ làm chủ, và người đó chính là bà tôi."
+   },
+   {
+    "start": 78.05,
+    "end": 81.91,
+    "text": "She was tough, she was strong, she was powerful.",
+    "verified": true,
+    "vi": "Bà cứng rắn, mạnh mẽ, đầy uy quyền."
+   },
+   {
+    "start": 82.33,
+    "end": 85.77,
+    "text": "She was the end of every argument in our family.",
+    "verified": true,
+    "vi": "Bà là người kết thúc mọi cuộc cãi vã trong nhà."
+   },
+   {
+    "start": 86.37,
+    "end": 89.51,
+    "text": "She was the beginning of a lot of arguments in our family.",
+    "verified": true,
+    "vi": "Bà cũng là người khơi mào khá nhiều cuộc cãi vã trong nhà."
+   },
+   {
+    "start": 89.83,
+    "end": 92.33,
+    "text": "She was the daughter of people who were actually enslaved.",
+    "verified": true,
+    "vi": "Bà là con gái của những người từng thực sự bị bắt làm nô lệ."
+   },
+   {
+    "start": 92.79,
+    "end": 95.89,
+    "text": "Her parents were born in slavery in Virginia in the 1840s.",
+    "verified": true,
+    "vi": "Cha mẹ bà sinh ra trong cảnh nô lệ ở Virginia vào những năm 1840."
+   },
+   {
+    "start": 95.89,
+    "end": 101.39,
+    "text": "She was born in the 1880s, and the experience of slavery very much shaped the way she saw the world.",
+    "verified": true,
+    "vi": "Bà sinh vào những năm 1880, và trải nghiệm chế độ nô lệ đã định hình rất rõ cách bà nhìn thế giới."
+   },
+   {
+    "start": 101.79,
+    "end": 104.43,
+    "text": "And my grandmother was tough, but she was also loving.",
+    "verified": true,
+    "vi": "Bà tôi cứng rắn, nhưng bà cũng rất thương con cháu."
+   },
+   {
+    "start": 104.43,
+    "end": 107.11,
+    "text": "When I would see her as a little boy, she'd come up to me and give me these hugs.",
+    "verified": true,
+    "vi": "Hồi tôi còn bé, mỗi khi gặp, bà lại tới ôm tôi thật chặt."
+   },
+   {
+    "start": 107.11,
+    "end": 111.93,
+    "text": "And she'd squeeze me so tight I could barely breathe, and then she'd let me go.",
+    "verified": true,
+    "vi": "Bà siết chặt đến mức tôi gần như không thở được, rồi mới buông ra."
+   },
+   {
+    "start": 112.35,
+    "end": 117.43,
+    "text": "And an hour or two later, if I saw her, she'd come over to me and say, \"Bryan, do you still feel me hugging you?\"",
+    "verified": true,
+    "vi": "Và một hai tiếng sau, nếu gặp lại, bà sẽ tới hỏi: \"Bryan, cháu có còn cảm thấy bà đang ôm cháu không?\""
+   }
+  ],
+  "glossary": {
+   "death row": {
+    "lemma": "death row",
+    "pos": "noun",
+    "ipa": "/ˌdeθ ˈroʊ/",
+    "meaning_vi": "khu biệt giam tử tù",
+    "usage_vi": "on death row = đang chờ thi hành án tử hình.",
+    "example": "He spent 20 years on death row.",
+    "example_vi": "Ông ấy ở khu tử tù 20 năm."
+   },
+   "jails": {
+    "lemma": "jail",
+    "pos": "noun",
+    "ipa": "/dʒeɪl/",
+    "meaning_vi": "trại giam, nhà tạm giam",
+    "usage_vi": "Ở Mỹ: jail giam ngắn hạn/chờ xét xử; prison giam dài hạn sau khi kết án.",
+    "example": "He was held in jail before the trial.",
+    "example_vi": "Anh ta bị tạm giam trước phiên toà."
+   },
+   "the projects": {
+    "lemma": "the projects",
+    "pos": "noun",
+    "ipa": "/ˈprɑːdʒekts/",
+    "meaning_vi": "khu nhà ở xã hội (cho người thu nhập thấp)",
+    "usage_vi": "Tiếng Mỹ thân mật; cũng gọi housing projects.",
+    "example": "She grew up in the projects.",
+    "example_vi": "Cô ấy lớn lên ở khu nhà ở xã hội."
+   },
+   "hopelessness": {
+    "lemma": "hopelessness",
+    "pos": "noun",
+    "ipa": "/ˈhoʊpləsnəs/",
+    "meaning_vi": "sự tuyệt vọng",
+    "usage_vi": "hopeless (tính từ) + -ness.",
+    "example": "There was a sense of hopelessness in the town.",
+    "example_vi": "Thị trấn có một cảm giác tuyệt vọng."
+   },
+   "energizing": {
+    "lemma": "energizing",
+    "pos": "adjective",
+    "ipa": "/ˈenərdʒaɪzɪŋ/",
+    "meaning_vi": "tiếp thêm năng lượng, làm phấn chấn",
+    "usage_vi": "",
+    "example": "The meeting was really energizing.",
+    "example_vi": "Cuộc họp thật sự tiếp thêm năng lượng."
+   },
+   "compassionate": {
+    "lemma": "compassionate",
+    "pos": "adjective",
+    "ipa": "/kəmˈpæʃənət/",
+    "meaning_vi": "giàu lòng trắc ẩn",
+    "usage_vi": "compassion = lòng trắc ẩn.",
+    "example": "The judge was fair and compassionate.",
+    "example_vi": "Thẩm phán công bằng và giàu lòng trắc ẩn."
+   },
+   "practicing law": {
+    "lemma": "practice law",
+    "pos": "verb phrase",
+    "ipa": "/ˈpræktɪs lɔː/",
+    "meaning_vi": "hành nghề luật",
+    "usage_vi": "practice medicine = hành nghề y.",
+    "example": "She has been practicing law for ten years.",
+    "example_vi": "Cô ấy hành nghề luật mười năm rồi."
+   },
+   "matriarch": {
+    "lemma": "matriarch",
+    "pos": "noun",
+    "ipa": "/ˈmeɪtriɑːrk/",
+    "meaning_vi": "người phụ nữ đứng đầu gia đình",
+    "usage_vi": "Đối lập: patriarch.",
+    "example": "My grandmother was the family matriarch.",
+    "example_vi": "Bà tôi là người đứng đầu gia đình."
+   },
+   "enslaved": {
+    "lemma": "enslaved",
+    "pos": "adjective",
+    "ipa": "/ɪnˈsleɪvd/",
+    "meaning_vi": "bị bắt làm nô lệ",
+    "usage_vi": "Cách nói hiện nay nhấn mạnh con người bị cưỡng ép, thay vì slaves.",
+    "example": "Millions of people were enslaved.",
+    "example_vi": "Hàng triệu người bị bắt làm nô lệ."
+   },
+   "shaped": {
+    "lemma": "shape",
+    "pos": "verb",
+    "ipa": "/ʃeɪp/",
+    "meaning_vi": "định hình, ảnh hưởng sâu đến",
+    "usage_vi": "shape the way sb sees sth.",
+    "example": "Her childhood shaped her values.",
+    "example_vi": "Tuổi thơ định hình giá trị của cô ấy."
+   },
+   "barely": {
+    "lemma": "barely",
+    "pos": "adverb",
+    "ipa": "/ˈberli/",
+    "meaning_vi": "gần như không, vừa đủ",
+    "usage_vi": "could barely + V = gần như không thể.",
+    "example": "I could barely hear him.",
+    "example_vi": "Tôi gần như không nghe thấy anh ấy."
+   },
+   "squeeze": {
+    "lemma": "squeeze",
+    "pos": "verb",
+    "ipa": "/skwiːz/",
+    "meaning_vi": "siết, bóp chặt",
+    "usage_vi": "",
+    "example": "She squeezed my hand.",
+    "example_vi": "Cô ấy siết tay tôi."
+   }
+  },
+  "notes": [
+   "Bryan Stevenson là luật sư bào chữa cho tử tù, sáng lập Equal Justice Initiative.",
+   "Giọng Mỹ miền Nam ấm, chậm, ngắt nghỉ rõ, rất hợp để nhại ngữ điệu kể chuyện."
+  ]
+ },
+ {
+  "id": "en-ted-foss-prosecutor",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "H1fvr9rGgSg",
+   "url": "https://www.ted.com/talks/adam_foss_a_prosecutor_s_vision_for_a_better_justice_system",
+   "title": "A prosecutor's vision for a better justice system",
+   "speaker": "Adam Foss",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/adam_foss_a_prosecutor_s_vision_for_a_better_justice_system/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/25/82/002/products/2016-adam-foss-002-fallback-52b53668c464b6c67ac7b7f6fa0eeb76-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 3.49,
+    "end": 9.99,
+    "text": "The following are my opinions, and do not reflect the opinions or policies of any particular prosecutor's office.",
+    "verified": true,
+    "vi": "Sau đây là quan điểm cá nhân của tôi, không phản ánh quan điểm hay chính sách của bất kỳ văn phòng công tố nào."
+   },
+   {
+    "start": 12.43,
+    "end": 14.21,
+    "text": "I am a prosecutor.",
+    "verified": true,
+    "vi": "Tôi là một công tố viên."
+   },
+   {
+    "start": 14.59,
+    "end": 16.05,
+    "text": "I believe in law and order.",
+    "verified": true,
+    "vi": "Tôi tin vào luật pháp và trật tự."
+   },
+   {
+    "start": 16.17,
+    "end": 19.77,
+    "text": "I am the adopted son of a police officer, a Marine and a hairdresser.",
+    "verified": true,
+    "vi": "Tôi là con nuôi của một cảnh sát, một lính thuỷ đánh bộ và một thợ làm tóc."
+   },
+   {
+    "start": 20.07,
+    "end": 26.77,
+    "text": "I believe in accountability and that we should all be safe in our communities.",
+    "verified": true,
+    "vi": "Tôi tin vào trách nhiệm giải trình và rằng tất cả chúng ta nên được an toàn trong cộng đồng của mình."
+   },
+   {
+    "start": 27.11,
+    "end": 31.21,
+    "text": "I love my job and the people that do it.",
+    "verified": true,
+    "vi": "Tôi yêu công việc của mình và những người làm nghề này."
+   },
+   {
+    "start": 31.75,
+    "end": 34.89,
+    "text": "I just think that it's our responsibility to do it better.",
+    "verified": true,
+    "vi": "Tôi chỉ nghĩ rằng chúng ta có trách nhiệm làm tốt hơn."
+   },
+   {
+    "start": 36.23,
+    "end": 49.33,
+    "text": "By a show of hands, how many of you, by the age of 25, had either acted up in school, went somewhere you were specifically told to stay out of, or drank alcohol before your legal age?",
+    "verified": true,
+    "vi": "Xin giơ tay: bao nhiêu người trong các bạn, trước 25 tuổi, từng quậy phá ở trường, đi tới nơi mà bạn đã bị dặn rõ là không được tới,"
+   },
+   {
+    "start": 51.87,
+    "end": 60.27,
+    "text": "How many of you shoplifted, tried an illegal drug or got into a physical fight – yes, even with a sibling?",
+    "verified": true,
+    "vi": "hoặc uống rượu khi chưa đủ tuổi luật định?"
+   },
+   {
+    "start": 62.67,
+    "end": 67.71,
+    "text": "Now, how many of you ever spent one day in jail for any of those decisions?",
+    "verified": true,
+    "vi": "Bao nhiêu người từng ăn cắp vặt trong cửa hàng, thử ma tuý hay đánh nhau, vâng, kể cả với anh chị em ruột?"
+   },
+   {
+    "start": 72.91,
+    "end": 79.57,
+    "text": "How many of you sitting here today think that you're a danger to society or should be defined by those actions of youthful indiscretion?",
+    "verified": true,
+    "vi": "Giờ thì, bao nhiêu người trong các bạn từng phải ngồi tù dù chỉ một ngày vì bất kỳ quyết định nào trong số đó?"
+   },
+   {
+    "start": 86.65,
+    "end": 95.81,
+    "text": "When we talk about criminal justice reform, we often focus on a few things, and that's what I want to talk to you about today.",
+    "verified": true,
+    "vi": "Bao nhiêu người ngồi đây hôm nay nghĩ rằng mình là mối nguy cho xã hội, hay nên bị định nghĩa bằng những hành động bồng bột tuổi trẻ đó?"
+   },
+   {
+    "start": 96.21,
+    "end": 100.09,
+    "text": "But first I'm going to – since you shared with me, I'm going to give you a confession on my part.",
+    "verified": true,
+    "vi": "Khi nói về cải cách tư pháp hình sự, ta thường tập trung vào vài điều, và đó là điều tôi muốn nói với các bạn hôm nay."
+   },
+   {
+    "start": 100.09,
+    "end": 103.17,
+    "text": "I went to law school to make money.",
+    "verified": true,
+    "vi": "Nhưng trước hết, vì các bạn đã chia sẻ với tôi, tôi sẽ thú nhận một điều về bản thân."
+   },
+   {
+    "start": 103.85,
+    "end": 111.09,
+    "text": "I had no interest in being a public servant, I had no interest in criminal law, and I definitely didn't think that I would ever be a prosecutor.",
+    "verified": true,
+    "vi": "Tôi học trường luật để kiếm tiền."
+   },
+   {
+    "start": 112.39,
+    "end": 117.59,
+    "text": "Near the end of my first year of law school, I got an internship in the Roxbury Division of Boston Municipal Court.",
+    "verified": true,
+    "vi": "Tôi không hề muốn làm công chức, không hề quan tâm đến luật hình sự, và chắc chắn không nghĩ mình sẽ có ngày làm công tố viên."
+   },
+   {
+    "start": 118.01,
+    "end": 125.67,
+    "text": "I knew of Roxbury as an impoverished neighborhood in Boston, plagued by gun violence and drug crime.",
+    "verified": true,
+    "vi": "Gần cuối năm nhất trường luật, tôi được nhận thực tập ở Phân khu Roxbury của Toà án Thành phố Boston."
+   },
+   {
+    "start": 126.93,
+    "end": 131.37,
+    "text": "My life and my legal career changed the first day of that internship.",
+    "verified": true,
+    "vi": "Tôi biết Roxbury là một khu nghèo ở Boston, bị bạo lực súng đạn và tội phạm ma tuý hoành hành."
+   },
+   {
+    "start": 131.37,
+    "end": 141.63,
+    "text": "I walked into a courtroom, and I saw an auditorium of people who, one by one, would approach the front of that courtroom to say two words and two words only:",
+    "verified": true,
+    "vi": "Cuộc đời và sự nghiệp pháp lý của tôi thay đổi ngay ngày đầu thực tập đó."
+   }
+  ],
+  "glossary": {
+   "prosecutor": {
+    "lemma": "prosecutor",
+    "pos": "noun",
+    "ipa": "/ˈprɑːsɪkjuːtər/",
+    "meaning_vi": "công tố viên (bên buộc tội)",
+    "usage_vi": "prosecute = truy tố; prosecution = bên công tố. Đối lập: defense attorney.",
+    "example": "The prosecutor asked for a longer sentence.",
+    "example_vi": "Công tố viên đề nghị mức án dài hơn."
+   },
+   "law and order": {
+    "lemma": "law and order",
+    "pos": "phrase",
+    "ipa": "/ˌlɔː ən ˈɔːrdər/",
+    "meaning_vi": "luật pháp và trật tự (an ninh)",
+    "usage_vi": "Cụm cố định, hay dùng trong chính trị.",
+    "example": "The mayor promised law and order.",
+    "example_vi": "Thị trưởng hứa giữ luật pháp và trật tự."
+   },
+   "accountability": {
+    "lemma": "accountability",
+    "pos": "noun",
+    "ipa": "/əˌkaʊntəˈbɪləti/",
+    "meaning_vi": "trách nhiệm giải trình, chịu trách nhiệm",
+    "usage_vi": "be held accountable for = bị buộc chịu trách nhiệm về.",
+    "example": "We need more accountability in government.",
+    "example_vi": "Chính phủ cần minh bạch trách nhiệm hơn."
+   },
+   "acted up": {
+    "lemma": "act up",
+    "pos": "phrasal verb",
+    "ipa": "/ækt ˈʌp/",
+    "meaning_vi": "quậy, cư xử không đúng mực",
+    "usage_vi": "Thường dùng cho trẻ con.",
+    "example": "The kids always act up when they're tired.",
+    "example_vi": "Bọn trẻ cứ mệt là quậy."
+   },
+   "legal age": {
+    "lemma": "legal age",
+    "pos": "noun",
+    "ipa": "/ˈliːɡəl eɪdʒ/",
+    "meaning_vi": "độ tuổi luật định",
+    "usage_vi": "the legal drinking age = tuổi được phép uống rượu.",
+    "example": "The legal age for drinking in the US is 21.",
+    "example_vi": "Tuổi được uống rượu ở Mỹ là 21."
+   },
+   "shoplifted": {
+    "lemma": "shoplift",
+    "pos": "verb",
+    "ipa": "/ˈʃɑːplɪft/",
+    "meaning_vi": "ăn cắp trong cửa hàng",
+    "usage_vi": "shoplifting = tội trộm cắp trong cửa hàng.",
+    "example": "He was caught shoplifting.",
+    "example_vi": "Anh ta bị bắt quả tang ăn cắp đồ trong cửa hàng."
+   },
+   "criminal justice reform": {
+    "lemma": "criminal justice reform",
+    "pos": "noun",
+    "ipa": "/ˈkrɪmɪnəl ˈdʒʌstɪs rɪˈfɔːrm/",
+    "meaning_vi": "cải cách tư pháp hình sự",
+    "usage_vi": "criminal justice system = hệ thống tư pháp hình sự.",
+    "example": "Criminal justice reform is a hot topic.",
+    "example_vi": "Cải cách tư pháp hình sự là chủ đề nóng."
+   },
+   "indiscretion": {
+    "lemma": "indiscretion",
+    "pos": "noun",
+    "ipa": "/ˌɪndɪˈskreʃən/",
+    "meaning_vi": "hành động thiếu suy nghĩ, bồng bột",
+    "usage_vi": "youthful indiscretion = sai lầm tuổi trẻ.",
+    "example": "It was a youthful indiscretion.",
+    "example_vi": "Đó là một sai lầm tuổi trẻ."
+   },
+   "law school": {
+    "lemma": "law school",
+    "pos": "noun",
+    "ipa": "/ˈlɔː skuːl/",
+    "meaning_vi": "trường luật",
+    "usage_vi": "go to law school = học luật (sau đại học ở Mỹ).",
+    "example": "She went to law school at Harvard.",
+    "example_vi": "Cô ấy học luật ở Harvard."
+   },
+   "public servant": {
+    "lemma": "public servant",
+    "pos": "noun",
+    "ipa": "/ˌpʌblɪk ˈsɜːrvənt/",
+    "meaning_vi": "công chức, người phục vụ công",
+    "usage_vi": "",
+    "example": "Teachers are public servants too.",
+    "example_vi": "Giáo viên cũng là người phục vụ công."
+   },
+   "criminal law": {
+    "lemma": "criminal law",
+    "pos": "noun",
+    "ipa": "/ˈkrɪmɪnəl lɔː/",
+    "meaning_vi": "luật hình sự",
+    "usage_vi": "Đối lập: civil law (luật dân sự).",
+    "example": "He specializes in criminal law.",
+    "example_vi": "Anh ấy chuyên về luật hình sự."
+   },
+   "internship": {
+    "lemma": "internship",
+    "pos": "noun",
+    "ipa": "/ˈɪntɜːrnʃɪp/",
+    "meaning_vi": "kỳ thực tập",
+    "usage_vi": "intern = thực tập sinh.",
+    "example": "I did an internship at a law firm.",
+    "example_vi": "Tôi thực tập ở một hãng luật."
+   },
+   "municipal court": {
+    "lemma": "municipal court",
+    "pos": "noun",
+    "ipa": "/mjuːˈnɪsɪpəl kɔːrt/",
+    "meaning_vi": "toà án thành phố (cấp địa phương)",
+    "usage_vi": "",
+    "example": "The case was heard in municipal court.",
+    "example_vi": "Vụ việc được xét ở toà thành phố."
+   },
+   "plagued": {
+    "lemma": "plague",
+    "pos": "verb",
+    "ipa": "/pleɪɡ/",
+    "meaning_vi": "hoành hành, gây khổ sở dai dẳng",
+    "usage_vi": "be plagued by = bị (vấn đề gì) đeo bám.",
+    "example": "The project was plagued by delays.",
+    "example_vi": "Dự án liên tục bị chậm trễ."
+   }
+  },
+  "notes": [
+   "Adam Foss là cựu công tố viên ở Boston, nói về cải cách tư pháp hình sự.",
+   "Giọng Mỹ vùng Boston, nói nhanh vừa, nhiều câu hỏi tu từ để nhại ngữ điệu."
+  ]
+ },
+ {
+  "id": "en-ted-howard-legal",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "IWdzrZdRa38",
+   "url": "https://www.ted.com/talks/philip_k_howard_four_ways_to_fix_a_broken_legal_system",
+   "title": "Four ways to fix a broken legal system",
+   "speaker": "Philip K. Howard",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/philip_k_howard_four_ways_to_fix_a_broken_legal_system/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/09/96/005/products/2010-philip-k-howard-005-fallback-a9ddfb85ca6605f1394fdc48ee49da0b-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 3.71,
+    "end": 10.47,
+    "text": "I've always been interested in the relationship of formal structures and human behavior.",
+    "verified": true,
+    "vi": "Tôi luôn quan tâm đến mối quan hệ giữa các cấu trúc chính thức và hành vi con người."
+   },
+   {
+    "start": 10.53,
+    "end": 15.39,
+    "text": "If you build a wide road out to the outskirts of town, people will move there.",
+    "verified": true,
+    "vi": "Nếu bạn làm một con đường rộng ra tận ngoại ô, người ta sẽ chuyển ra đó sống."
+   },
+   {
+    "start": 15.81,
+    "end": 20.11,
+    "text": "Well, law is also a powerful driver of human behavior.",
+    "verified": true,
+    "vi": "Luật pháp cũng là một động lực mạnh mẽ chi phối hành vi con người."
+   },
+   {
+    "start": 20.35,
+    "end": 32.99,
+    "text": "And what I'd like to discuss today is the need to overhaul and simplify the law to release the energy and passion of Americans, so that we can begin to address the challenges of our society.",
+    "verified": true,
+    "vi": "Điều tôi muốn bàn hôm nay là nhu cầu đại tu và đơn giản hoá luật pháp để giải phóng năng lượng và nhiệt huyết của người Mỹ, để chúng ta có thể bắt đầu"
+   },
+   {
+    "start": 33.57,
+    "end": 39.87,
+    "text": "You might have noticed that law has grown progressively denser in your lives over the last decade or two.",
+    "verified": true,
+    "vi": "giải quyết những thách thức của xã hội."
+   },
+   {
+    "start": 40.03,
+    "end": 45.69,
+    "text": "If you run a business, it's hard to do much of anything without calling your general counsel.",
+    "verified": true,
+    "vi": "Có lẽ bạn đã nhận thấy luật pháp ngày càng dày đặc hơn trong cuộc sống của bạn suốt một hai thập kỷ qua."
+   },
+   {
+    "start": 45.83,
+    "end": 50.25,
+    "text": "Indeed, there is this phenomenon now where the general counsels are becoming the CEOs.",
+    "verified": false,
+    "vi": "Nếu bạn điều hành một doanh nghiệp, khó mà làm được gì mà không gọi luật sư trưởng của công ty."
+   },
+   {
+    "start": 50.69,
+    "end": 53.07,
+    "text": "It's a little bit like the Invasion Of The Body Snatchers.",
+    "verified": true,
+    "vi": "Thật vậy, giờ đang có hiện tượng các luật sư trưởng trở thành CEO."
+   },
+   {
+    "start": 53.27,
+    "end": 57.45,
+    "text": "You need a lawyer to run the company, because there's so much law.",
+    "verified": true,
+    "vi": "Hơi giống phim \"Cuộc xâm lăng của những kẻ cướp xác\"."
+   },
+   {
+    "start": 57.61,
+    "end": 64.63,
+    "text": "But it's not just business that's affected by this, it's actually pressed down into the daily activities of ordinary people.",
+    "verified": true,
+    "vi": "Bạn cần một luật sư để điều hành công ty, vì có quá nhiều luật."
+   },
+   {
+    "start": 64.63,
+    "end": 67.93,
+    "text": "A couple of years ago I was hiking near Cody, Wyoming.",
+    "verified": true,
+    "vi": "Nhưng không chỉ doanh nghiệp bị ảnh hưởng, nó còn đè xuống cả sinh hoạt hằng ngày của người bình thường."
+   },
+   {
+    "start": 68.19,
+    "end": 72.33,
+    "text": "It was in a grizzly bear preserve, although no one told me that before we went.",
+    "verified": true,
+    "vi": "Vài năm trước tôi đi bộ đường dài gần Cody, bang Wyoming."
+   },
+   {
+    "start": 72.39,
+    "end": 76.03,
+    "text": "And our guide was a local science teacher.",
+    "verified": true,
+    "vi": "Đó là khu bảo tồn gấu xám, dù trước khi đi chẳng ai nói với tôi điều đó."
+   },
+   {
+    "start": 76.13,
+    "end": 81.21,
+    "text": "She was wholly unconcerned about the bears, but she was terrified of lawyers.",
+    "verified": true,
+    "vi": "Hướng dẫn viên của chúng tôi là một giáo viên khoa học ở địa phương."
+   },
+   {
+    "start": 81.33,
+    "end": 83.37,
+    "text": "The stories started pouring out.",
+    "verified": true,
+    "vi": "Cô ấy hoàn toàn không lo về lũ gấu, nhưng lại sợ luật sư khiếp vía."
+   },
+   {
+    "start": 83.37,
+    "end": 92.61,
+    "text": "She'd just been involved in an episode where a parent had threatened to sue the school because she lowered the grade of the student by 10 percent when he turned the paper in late.",
+    "verified": true,
+    "vi": "Những câu chuyện bắt đầu tuôn ra."
+   },
+   {
+    "start": 92.89,
+    "end": 97.17,
+    "text": "The principal didn't want to stand up to the parent because he didn't want to get dragged into some legal proceedings.",
+    "verified": true,
+    "vi": "Cô vừa dính vào một vụ: một phụ huynh doạ kiện nhà trường vì cô hạ điểm học sinh 10 phần trăm khi cậu ta nộp bài muộn."
+   },
+   {
+    "start": 97.17,
+    "end": 100.85,
+    "text": "So, she had to go to meeting after meeting, same arguments made over and over again.",
+    "verified": true,
+    "vi": "Hiệu trưởng không muốn đứng lên đối đầu phụ huynh vì ông không muốn bị kéo vào thủ tục pháp lý nào đó."
+   },
+   {
+    "start": 101.05,
+    "end": 106.07,
+    "text": "After 30 days of sleepless nights, she finally capitulated and raised the grade.",
+    "verified": true,
+    "vi": "Thế là cô phải đi họp hết buổi này đến buổi khác, cùng những lý lẽ lặp đi lặp lại."
+   },
+   {
+    "start": 106.07,
+    "end": 108.97,
+    "text": "She said, \"Life's too short, I just can't keep going with this.\"",
+    "verified": true,
+    "vi": "Sau 30 ngày mất ngủ, cuối cùng cô đầu hàng và nâng điểm."
+   },
+   {
+    "start": 108.97,
+    "end": 117.33,
+    "text": "About the same time, she was going to take two students to a leadership conference in Laramie, which is a couple of hours away, and she was going to drive them in her car,",
+    "verified": true,
+    "vi": "Cô nói: \"Đời ngắn lắm, tôi không thể tiếp tục chuyện này nữa.\""
+   },
+   {
+    "start": 117.55,
+    "end": 121.21,
+    "text": "but the school said, \"No, you can't drive them in the car for liability reasons.",
+    "verified": true,
+    "vi": "Cũng khoảng thời gian đó, cô định đưa hai học sinh đến một hội nghị lãnh đạo ở Laramie, cách đó vài tiếng, và cô định chở các em bằng xe của mình,"
+   },
+   {
+    "start": 121.27,
+    "end": 123.47,
+    "text": "You have to go in a school bus.\"",
+    "verified": true,
+    "vi": "nhưng nhà trường bảo: \"Không, cô không được chở các em bằng xe riêng vì lý do trách nhiệm pháp lý."
+   },
+   {
+    "start": 123.47,
+    "end": 131.23,
+    "text": "So, they provided a bus that held 60 people and drove the three of them back and forth several hours to Laramie.",
+    "verified": true,
+    "vi": "Cô phải đi xe buýt của trường.\""
+   },
+   {
+    "start": 131.43,
+    "end": 138.69,
+    "text": "Her husband is also a science teacher, and he takes his biology class on a hike in the nearby national park.",
+    "verified": true,
+    "vi": "Thế là họ cấp một chiếc xe buýt 60 chỗ và chở ba người họ đi về mấy tiếng đến Laramie."
+   }
+  ],
+  "glossary": {
+   "overhaul": {
+    "lemma": "overhaul",
+    "pos": "verb",
+    "ipa": "/ˌoʊvərˈhɔːl/",
+    "meaning_vi": "đại tu, cải tổ toàn diện",
+    "usage_vi": "Cũng là danh từ: a complete overhaul.",
+    "example": "The tax system needs to be overhauled.",
+    "example_vi": "Hệ thống thuế cần được cải tổ toàn diện."
+   },
+   "general counsel": {
+    "lemma": "general counsel",
+    "pos": "noun",
+    "ipa": "/ˌdʒenərəl ˈkaʊnsəl/",
+    "meaning_vi": "luật sư trưởng (pháp chế) của công ty",
+    "usage_vi": "Số nhiều: general counsels.",
+    "example": "Ask the general counsel before signing.",
+    "example_vi": "Hỏi luật sư trưởng trước khi ký."
+   },
+   "phenomenon": {
+    "lemma": "phenomenon",
+    "pos": "noun",
+    "ipa": "/fəˈnɑːmɪnən/",
+    "meaning_vi": "hiện tượng",
+    "usage_vi": "Số nhiều: phenomena.",
+    "example": "It's a new social phenomenon.",
+    "example_vi": "Đó là một hiện tượng xã hội mới."
+   },
+   "preserve": {
+    "lemma": "preserve",
+    "pos": "noun",
+    "ipa": "/prɪˈzɜːrv/",
+    "meaning_vi": "khu bảo tồn",
+    "usage_vi": "Là động từ: bảo tồn, giữ gìn.",
+    "example": "This area is a wildlife preserve.",
+    "example_vi": "Khu này là khu bảo tồn động vật hoang dã."
+   },
+   "wholly": {
+    "lemma": "wholly",
+    "pos": "adverb",
+    "ipa": "/ˈhoʊlli/",
+    "meaning_vi": "hoàn toàn",
+    "usage_vi": "Trang trọng hơn completely.",
+    "example": "I'm wholly convinced.",
+    "example_vi": "Tôi hoàn toàn bị thuyết phục."
+   },
+   "pouring out": {
+    "lemma": "pour out",
+    "pos": "phrasal verb",
+    "ipa": "/pɔːr ˈaʊt/",
+    "meaning_vi": "tuôn ra (lời nói, cảm xúc)",
+    "usage_vi": "",
+    "example": "All her worries poured out.",
+    "example_vi": "Mọi lo lắng của cô tuôn ra."
+   },
+   "sue": {
+    "lemma": "sue",
+    "pos": "verb",
+    "ipa": "/suː/",
+    "meaning_vi": "kiện",
+    "usage_vi": "sue sb for sth; lawsuit = vụ kiện.",
+    "example": "They threatened to sue the company.",
+    "example_vi": "Họ doạ kiện công ty."
+   },
+   "stand up to": {
+    "lemma": "stand up to",
+    "pos": "phrasal verb",
+    "ipa": "/stænd ˈʌp tuː/",
+    "meaning_vi": "đứng lên chống lại, không khuất phục",
+    "usage_vi": "",
+    "example": "You need to stand up to bullies.",
+    "example_vi": "Bạn cần đứng lên chống lại kẻ bắt nạt."
+   },
+   "legal proceedings": {
+    "lemma": "legal proceedings",
+    "pos": "noun",
+    "ipa": "/ˈliːɡəl prəˈsiːdɪŋz/",
+    "meaning_vi": "thủ tục tố tụng, vụ kiện",
+    "usage_vi": "take legal proceedings against = khởi kiện.",
+    "example": "Legal proceedings can take years.",
+    "example_vi": "Thủ tục tố tụng có thể kéo dài nhiều năm."
+   },
+   "capitulated": {
+    "lemma": "capitulate",
+    "pos": "verb",
+    "ipa": "/kəˈpɪtʃəleɪt/",
+    "meaning_vi": "đầu hàng, chịu thua",
+    "usage_vi": "",
+    "example": "After hours of argument, he capitulated.",
+    "example_vi": "Sau hàng giờ tranh cãi, anh ấy chịu thua."
+   },
+   "liability": {
+    "lemma": "liability",
+    "pos": "noun",
+    "ipa": "/ˌlaɪəˈbɪləti/",
+    "meaning_vi": "trách nhiệm pháp lý",
+    "usage_vi": "for liability reasons = vì lý do trách nhiệm pháp lý; liable (adj).",
+    "example": "The company denied any liability.",
+    "example_vi": "Công ty phủ nhận mọi trách nhiệm pháp lý."
+   }
+  },
+  "notes": [
+   "Philip K. Howard là luật sư, tác giả sách về cải cách pháp luật Mỹ.",
+   "Giọng Mỹ chuẩn, tốc độ vừa, nhiều từ vựng pháp lý thông dụng."
+  ]
+ },
+ {
+  "id": "en-ted-fraser-eyewitness",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "buhMdC7MO0U",
+   "url": "https://www.ted.com/talks/scott_fraser_why_eyewitnesses_get_it_wrong",
+   "title": "Why eyewitnesses get it wrong",
+   "speaker": "Scott Fraser",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/scott_fraser_why_eyewitnesses_get_it_wrong/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/15/67/002/products/2012x-scott-fraser-002-fallback-9531263f2e54ebdc79d87fb5d9726f4c-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 4.29,
+    "end": 23.45,
+    "text": "The murder happened a little over 21 years ago, January the 18th, 1991, in a small bedroom community of Lynwood, California, just a few miles southeast of Los Angeles.",
+    "verified": true,
+    "vi": "Vụ giết người xảy ra cách đây hơn 21 năm một chút, ngày 18 tháng 1 năm 1991, ở Lynwood, California, một khu dân cư nhỏ chỉ cách Los Angeles vài dặm về phía đông nam."
+   },
+   {
+    "start": 24.03,
+    "end": 40.71,
+    "text": "A father came out of his house to tell his teenage son and his five friends that it was time for them to stop horsing around on the front lawn and on the sidewalk, to get home, finish their schoolwork, and prepare themselves for bed.",
+    "verified": true,
+    "vi": "Một người cha bước ra khỏi nhà bảo cậu con trai tuổi teen và năm người bạn rằng đến lúc thôi đùa nghịch trên bãi cỏ trước nhà và trên vỉa hè,"
+   },
+   {
+    "start": 41.47,
+    "end": 59.89,
+    "text": "And as the father was administering these instructions, a car drove by, slowly, and just after it passed the father and the teenagers, a hand went out from the front passenger window, and – \"Bam, Bam!\" – killing the father.",
+    "verified": false,
+    "vi": "về nhà, làm xong bài tập và chuẩn bị đi ngủ."
+   },
+   {
+    "start": 60.59,
+    "end": 62.03,
+    "text": "And the car sped off.",
+    "verified": true,
+    "vi": "Đúng lúc người cha đang dặn dò, một chiếc xe chạy chậm qua, và vừa qua khỏi người cha và đám thiếu niên thì một bàn tay thò ra từ cửa sổ ghế phụ phía trước,"
+   },
+   {
+    "start": 63.77,
+    "end": 68.39,
+    "text": "The police, investigating officers, were amazingly efficient.",
+    "verified": true,
+    "vi": "và \"Đoàng, đoàng!\", người cha bị bắn chết."
+   },
+   {
+    "start": 69.51,
+    "end": 83.53,
+    "text": "They considered all the usual culprits, and in less than 24 hours, they had selected their suspect: Francisco Carrillo, a 17-year-old kid who lived about two or three blocks away from where the shooting occurred.",
+    "verified": false,
+    "vi": "Rồi chiếc xe phóng đi."
+   },
+   {
+    "start": 84.79,
+    "end": 97.93,
+    "text": "They found photos of him. They prepared a photo array, and the day after the shooting, they showed it to one of the teenagers, and he said, \"That's the picture.",
+    "verified": true,
+    "vi": "Cảnh sát, các nhân viên điều tra, làm việc hiệu quả đáng kinh ngạc."
+   },
+   {
+    "start": 98.31,
+    "end": 102.75,
+    "text": "That's the shooter I saw that killed the father.\"",
+    "verified": true,
+    "vi": "Họ xét tất cả các nghi phạm quen thuộc, và chưa đầy 24 giờ, họ đã chọn ra nghi phạm: Francisco Carrillo, một cậu 17 tuổi sống cách đó hai ba dãy nhà"
+   },
+   {
+    "start": 103.35,
+    "end": 112.69,
+    "text": "That was all a preliminary hearing judge had to listen to, to bind Mr. Carrillo over to stand trial for a first-degree murder.",
+    "verified": true,
+    "vi": "tính từ chỗ xảy ra vụ nổ súng."
+   },
+   {
+    "start": 114.01,
+    "end": 123.93,
+    "text": "In the investigation that followed before the actual trial, each of the other five teenagers was shown photographs, the same photo array.",
+    "verified": true,
+    "vi": "Họ tìm được ảnh cậu. Họ chuẩn bị một bộ ảnh nhận dạng, và ngay hôm sau vụ nổ súng, họ cho một trong các thiếu niên xem, và cậu ta nói: \"Đúng tấm đó."
+   },
+   {
+    "start": 124.59,
+    "end": 132.15,
+    "text": "The picture that we best can determine was probably the one that they were shown in the photo array is in your bottom left hand corner of these mug shots.",
+    "verified": true,
+    "vi": "Đó là kẻ bắn súng tôi thấy đã giết người cha.\""
+   },
+   {
+    "start": 133.51,
+    "end": 164.09,
+    "text": "The reason we're not sure absolutely is because of the nature of evidence preservation in our judicial system, but that's another whole TEDx talk for later. So at the actual trial, all six of the teenagers testified, and indicated the identifications they had made in the photo array.",
+    "verified": true,
+    "vi": "Chỉ cần thế, thẩm phán phiên điều trần sơ bộ đã cho đưa ông Carrillo ra xét xử tội giết người cấp độ một."
+   },
+   {
+    "start": 164.09,
+    "end": 169.23,
+    "text": "He was convicted. He was sentenced to life imprisonment, and transported to Folsom Prison.",
+    "verified": false,
+    "vi": "Trong quá trình điều tra sau đó, trước phiên toà chính thức, năm thiếu niên còn lại lần lượt được cho xem ảnh, cùng một bộ ảnh nhận dạng."
+   },
+   {
+    "start": 171.41,
+    "end": 172.91,
+    "text": "So what's wrong?",
+    "verified": true,
+    "vi": "Tấm ảnh mà theo chúng tôi xác định được thì có lẽ là tấm họ được xem trong bộ ảnh, nằm ở góc dưới bên trái của những ảnh căn cước này."
+   }
+  ],
+  "glossary": {
+   "bedroom community": {
+    "lemma": "bedroom community",
+    "pos": "noun",
+    "ipa": "/ˈbedruːm kəˈmjuːnəti/",
+    "meaning_vi": "khu ngoại ô chủ yếu để ở (người dân đi làm ở thành phố khác)",
+    "usage_vi": "",
+    "example": "It's a quiet bedroom community.",
+    "example_vi": "Đó là một khu ngoại ô yên tĩnh."
+   },
+   "horsing around": {
+    "lemma": "horse around",
+    "pos": "phrasal verb",
+    "ipa": "/hɔːrs əˈraʊnd/",
+    "meaning_vi": "đùa nghịch ầm ĩ",
+    "usage_vi": "Thân mật.",
+    "example": "Stop horsing around and do your homework.",
+    "example_vi": "Thôi đùa nghịch đi và làm bài tập."
+   },
+   "administering": {
+    "lemma": "administer",
+    "pos": "verb",
+    "ipa": "/ədˈmɪnɪstər/",
+    "meaning_vi": "thực hiện, đưa ra (chỉ dẫn, thuốc, hình phạt)",
+    "usage_vi": "administer justice = thực thi công lý.",
+    "example": "The nurse administered the medicine.",
+    "example_vi": "Y tá cho uống thuốc."
+   },
+   "culprits": {
+    "lemma": "culprit",
+    "pos": "noun",
+    "ipa": "/ˈkʌlprɪt/",
+    "meaning_vi": "thủ phạm",
+    "usage_vi": "the usual culprits = những đối tượng hay bị nghi.",
+    "example": "Police are still looking for the culprit.",
+    "example_vi": "Cảnh sát vẫn đang tìm thủ phạm."
+   },
+   "suspect": {
+    "lemma": "suspect",
+    "pos": "noun",
+    "ipa": "/ˈsʌspekt/",
+    "meaning_vi": "nghi phạm",
+    "usage_vi": "Động từ đọc /səˈspekt/: nghi ngờ.",
+    "example": "The suspect was arrested last night.",
+    "example_vi": "Nghi phạm bị bắt tối qua."
+   },
+   "photo array": {
+    "lemma": "photo array",
+    "pos": "noun",
+    "ipa": "/ˈfoʊtoʊ əˈreɪ/",
+    "meaning_vi": "bộ ảnh nhận dạng nghi phạm",
+    "usage_vi": "Tương tự: photo lineup.",
+    "example": "The witness picked a face from the photo array.",
+    "example_vi": "Nhân chứng chọn một khuôn mặt trong bộ ảnh."
+   },
+   "preliminary hearing": {
+    "lemma": "preliminary hearing",
+    "pos": "noun",
+    "ipa": "/prɪˈlɪmɪneri ˈhɪrɪŋ/",
+    "meaning_vi": "phiên điều trần sơ bộ",
+    "usage_vi": "Toà xem xét có đủ chứng cứ để đưa ra xét xử không.",
+    "example": "The preliminary hearing is next week.",
+    "example_vi": "Phiên điều trần sơ bộ vào tuần sau."
+   },
+   "bind": {
+    "lemma": "bind sb over (for trial)",
+    "pos": "phrasal verb",
+    "ipa": "/baɪnd ˈoʊvər/",
+    "meaning_vi": "quyết định đưa ra xét xử",
+    "usage_vi": "Thuật ngữ tố tụng Mỹ.",
+    "example": "The judge bound him over for trial.",
+    "example_vi": "Thẩm phán quyết định đưa anh ta ra xét xử."
+   },
+   "stand trial": {
+    "lemma": "stand trial",
+    "pos": "verb phrase",
+    "ipa": "/stænd ˈtraɪəl/",
+    "meaning_vi": "bị đưa ra xét xử",
+    "usage_vi": "stand trial for + tội danh.",
+    "example": "He will stand trial for fraud.",
+    "example_vi": "Ông ta sẽ bị xét xử tội lừa đảo."
+   },
+   "mug shots": {
+    "lemma": "mug shot",
+    "pos": "noun",
+    "ipa": "/ˈmʌɡ ʃɑːt/",
+    "meaning_vi": "ảnh căn cước (chụp khi bị bắt)",
+    "usage_vi": "Thân mật.",
+    "example": "His mug shot was in the newspaper.",
+    "example_vi": "Ảnh căn cước của hắn lên báo."
+   },
+   "firstdegree murder": {
+    "lemma": "first-degree murder",
+    "pos": "noun",
+    "ipa": "/ˌfɜːrst dɪˌɡriː ˈmɜːrdər/",
+    "meaning_vi": "tội giết người cấp độ một (có chủ đích, có tính toán)",
+    "usage_vi": "",
+    "example": "He was charged with first-degree murder.",
+    "example_vi": "Anh ta bị buộc tội giết người cấp độ một."
+   }
+  },
+  "notes": [
+   "Scott Fraser là nhà tâm lý học pháp y, nghiên cứu vì sao nhân chứng nhận dạng sai.",
+   "Giọng Mỹ, nói chậm, câu dài có cấu trúc rõ, nhiều thuật ngữ tố tụng hình sự."
+  ]
+ },
+ {
+  "id": "en-ted-senghor-deeds",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "GtXyGFMBWBs",
+   "url": "https://www.ted.com/talks/shaka_senghor_why_your_worst_deeds_don_t_define_you",
+   "title": "Why your worst deeds don’t define you",
+   "speaker": "Shaka Senghor",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/shaka_senghor_why_your_worst_deeds_don_t_define_you/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/18/48/004/products/2014-shaka-senghor-004-fallback-2c8d55cb69661c179fd2927702856920-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 4.59,
+    "end": 11.45,
+    "text": "Twenty-three years ago, at the age of 19, I shot and killed a man.",
+    "verified": true,
+    "vi": "Hai mươi ba năm trước, năm 19 tuổi, tôi đã bắn chết một người."
+   },
+   {
+    "start": 13.13,
+    "end": 19.33,
+    "text": "I was a young drug dealer with a quick temper and a semi-automatic pistol.",
+    "verified": true,
+    "vi": "Tôi là một tay buôn ma tuý trẻ, nóng tính và có một khẩu súng bán tự động."
+   },
+   {
+    "start": 21.35,
+    "end": 23.37,
+    "text": "But that wasn't the end of my story.",
+    "verified": true,
+    "vi": "Nhưng đó không phải là hồi kết câu chuyện của tôi."
+   },
+   {
+    "start": 24.55,
+    "end": 36.89,
+    "text": "In fact, it was beginning, and the 23 years since is a story of acknowledgment, apology and atonement.",
+    "verified": true,
+    "vi": "Thực ra đó là khởi đầu, và 23 năm sau đó là câu chuyện về sự thừa nhận, xin lỗi và chuộc lỗi."
+   },
+   {
+    "start": 38.05,
+    "end": 40.87,
+    "text": "But it didn't happen in the way that you might imagine or think.",
+    "verified": true,
+    "vi": "Nhưng điều đó không diễn ra theo cách bạn có thể hình dung hay nghĩ tới."
+   },
+   {
+    "start": 42.57,
+    "end": 47.53,
+    "text": "These things occurred in my life in a way that was surprising, especially to me.",
+    "verified": true,
+    "vi": "Những điều này đến trong đời tôi theo một cách đầy bất ngờ, nhất là với chính tôi."
+   },
+   {
+    "start": 47.79,
+    "end": 56.73,
+    "text": "See, like many of you, growing up, I was an honor roll student, a scholarship student, with dreams of becoming a doctor.",
+    "verified": true,
+    "vi": "Bạn thấy đấy, như nhiều người trong các bạn, hồi lớn lên tôi là học sinh giỏi, học sinh có học bổng, mơ ước trở thành bác sĩ."
+   },
+   {
+    "start": 57.85,
+    "end": 63.69,
+    "text": "But things went dramatically wrong when my parents separated and eventually divorced.",
+    "verified": true,
+    "vi": "Nhưng mọi thứ trở nên tồi tệ khi bố mẹ tôi ly thân rồi cuối cùng ly hôn."
+   },
+   {
+    "start": 66.41,
+    "end": 68.83,
+    "text": "The actual events are pretty straightforward.",
+    "verified": true,
+    "vi": "Những gì thực sự xảy ra khá đơn giản."
+   },
+   {
+    "start": 69.57,
+    "end": 75.35,
+    "text": "At the age of 17, I got shot three times standing on the corner of my block in Detroit.",
+    "verified": true,
+    "vi": "Năm 17 tuổi, tôi bị bắn ba phát khi đang đứng ở góc phố nhà mình ở Detroit."
+   },
+   {
+    "start": 75.35,
+    "end": 79.41,
+    "text": "My friend rushed me to the hospital.",
+    "verified": true,
+    "vi": "Bạn tôi vội đưa tôi vào bệnh viện."
+   },
+   {
+    "start": 80.25,
+    "end": 87.99,
+    "text": "Doctors pulled the bullets out, patched me up, and sent me back to the same neighborhood where I got shot.",
+    "verified": true,
+    "vi": "Bác sĩ gắp đạn ra, băng bó cho tôi, rồi cho tôi về lại đúng khu phố nơi tôi bị bắn."
+   },
+   {
+    "start": 89.77,
+    "end": 98.59,
+    "text": "Throughout this ordeal, no one hugged me, no one counseled me, no one told me I would be okay.",
+    "verified": true,
+    "vi": "Suốt quãng thời gian khốn khổ đó, không ai ôm tôi, không ai khuyên nhủ tôi, không ai nói với tôi rằng tôi sẽ ổn."
+   },
+   {
+    "start": 100.09,
+    "end": 109.63,
+    "text": "No one told me that I would live in fear, that I would become paranoid, or that I would react hyper-violently to being shot.",
+    "verified": true,
+    "vi": "Không ai nói với tôi rằng tôi sẽ sống trong sợ hãi, rằng tôi sẽ trở nên hoang tưởng, hay rằng tôi sẽ phản ứng cực kỳ bạo lực sau khi bị bắn."
+   },
+   {
+    "start": 110.79,
+    "end": 115.51,
+    "text": "No one told me that one day, I would become the person behind the trigger.",
+    "verified": true,
+    "vi": "Không ai nói với tôi rằng một ngày nào đó, chính tôi sẽ là người bóp cò."
+   },
+   {
+    "start": 118.15,
+    "end": 126.35,
+    "text": "Fourteen months later, at 2 a.m., I fired the shots that caused a man's death.",
+    "verified": true,
+    "vi": "Mười bốn tháng sau, lúc 2 giờ sáng, tôi nổ những phát súng làm một người đàn ông thiệt mạng."
+   },
+   {
+    "start": 126.85,
+    "end": 134.49,
+    "text": "When I entered prison, I was bitter, I was angry, I was hurt.",
+    "verified": true,
+    "vi": "Khi vào tù, tôi cay đắng, tôi giận dữ, tôi đau đớn."
+   },
+   {
+    "start": 136.01,
+    "end": 137.45,
+    "text": "I didn't want to take responsibility.",
+    "verified": true,
+    "vi": "Tôi không muốn nhận trách nhiệm."
+   },
+   {
+    "start": 138.61,
+    "end": 142.05,
+    "text": "I blamed everybody from my parents to the system.",
+    "verified": true,
+    "vi": "Tôi đổ lỗi cho tất cả, từ bố mẹ tôi đến cả hệ thống."
+   },
+   {
+    "start": 143.75,
+    "end": 151.83,
+    "text": "I rationalized my decision to shoot because in the hood where I come from, it's better to be the shooter than the person getting shot.",
+    "verified": true,
+    "vi": "Tôi biện minh cho quyết định nổ súng của mình, vì ở khu phố tôi lớn lên, thà là người bắn còn hơn là người bị bắn."
+   },
+   {
+    "start": 152.79,
+    "end": 160.89,
+    "text": "As I sat in my cold cell, I felt helpless, unloved and abandoned.",
+    "verified": true,
+    "vi": "Ngồi trong xà lim lạnh lẽo, tôi thấy bất lực, không được yêu thương và bị bỏ rơi."
+   },
+   {
+    "start": 161.63,
+    "end": 169.85,
+    "text": "I felt like nobody cared, and I reacted with hostility to my confinement.",
+    "verified": true,
+    "vi": "Tôi thấy như chẳng ai quan tâm, và tôi phản ứng với việc bị giam giữ bằng sự thù địch."
+   },
+   {
+    "start": 170.21,
+    "end": 182.33,
+    "text": "And I found myself getting deeper and deeper into trouble.",
+    "verified": true,
+    "vi": "Và tôi thấy mình ngày càng lún sâu vào rắc rối."
+   }
+  ],
+  "glossary": {
+   "drug dealer": {
+    "lemma": "drug dealer",
+    "pos": "noun",
+    "ipa": "/ˈdrʌɡ ˌdiːlər/",
+    "meaning_vi": "kẻ buôn ma tuý",
+    "usage_vi": "deal drugs = buôn ma tuý.",
+    "example": "The drug dealer was arrested.",
+    "example_vi": "Kẻ buôn ma tuý đã bị bắt."
+   },
+   "quick temper": {
+    "lemma": "quick temper",
+    "pos": "noun",
+    "ipa": "/kwɪk ˈtempər/",
+    "meaning_vi": "tính nóng nảy",
+    "usage_vi": "have a quick temper = dễ nổi nóng.",
+    "example": "He has a quick temper.",
+    "example_vi": "Anh ấy rất nóng tính."
+   },
+   "acknowledgment": {
+    "lemma": "acknowledgment",
+    "pos": "noun",
+    "ipa": "/əkˈnɑːlɪdʒmənt/",
+    "meaning_vi": "sự thừa nhận",
+    "usage_vi": "acknowledge = thừa nhận.",
+    "example": "An apology starts with acknowledgment.",
+    "example_vi": "Lời xin lỗi bắt đầu từ sự thừa nhận."
+   },
+   "atonement": {
+    "lemma": "atonement",
+    "pos": "noun",
+    "ipa": "/əˈtoʊnmənt/",
+    "meaning_vi": "sự chuộc lỗi",
+    "usage_vi": "atone for sth = chuộc lỗi về điều gì.",
+    "example": "He spent years seeking atonement.",
+    "example_vi": "Ông ấy dành nhiều năm để chuộc lỗi."
+   },
+   "honor roll": {
+    "lemma": "honor roll",
+    "pos": "noun",
+    "ipa": "/ˈɑːnər roʊl/",
+    "meaning_vi": "danh sách học sinh giỏi",
+    "usage_vi": "honor roll student = học sinh có tên trong danh sách khen thưởng.",
+    "example": "She made the honor roll again.",
+    "example_vi": "Cô ấy lại vào danh sách học sinh giỏi."
+   },
+   "patched me up": {
+    "lemma": "patch sb up",
+    "pos": "phrasal verb",
+    "ipa": "/pætʃ ˈʌp/",
+    "meaning_vi": "băng bó, chữa tạm",
+    "usage_vi": "",
+    "example": "The nurse patched him up.",
+    "example_vi": "Y tá băng bó cho anh ấy."
+   },
+   "ordeal": {
+    "lemma": "ordeal",
+    "pos": "noun",
+    "ipa": "/ɔːrˈdiːl/",
+    "meaning_vi": "thử thách khổ sở, cơn ác mộng",
+    "usage_vi": "",
+    "example": "The trial was a long ordeal.",
+    "example_vi": "Phiên toà là một thử thách dài khổ sở."
+   },
+   "paranoid": {
+    "lemma": "paranoid",
+    "pos": "adjective",
+    "ipa": "/ˈpærənɔɪd/",
+    "meaning_vi": "hoang tưởng, đa nghi",
+    "usage_vi": "",
+    "example": "Don't be so paranoid.",
+    "example_vi": "Đừng đa nghi thế."
+   },
+   "trigger": {
+    "lemma": "trigger",
+    "pos": "noun",
+    "ipa": "/ˈtrɪɡər/",
+    "meaning_vi": "cò súng",
+    "usage_vi": "pull the trigger = bóp cò; động từ: gây ra.",
+    "example": "He pulled the trigger.",
+    "example_vi": "Hắn bóp cò."
+   },
+   "take responsibility": {
+    "lemma": "take responsibility (for sth)",
+    "pos": "verb phrase",
+    "ipa": "/teɪk rɪˌspɑːnsəˈbɪləti/",
+    "meaning_vi": "nhận trách nhiệm",
+    "usage_vi": "",
+    "example": "You must take responsibility for your actions.",
+    "example_vi": "Bạn phải nhận trách nhiệm về hành động của mình."
+   },
+   "rationalized": {
+    "lemma": "rationalize",
+    "pos": "verb",
+    "ipa": "/ˈræʃənəlaɪz/",
+    "meaning_vi": "biện minh, hợp lý hoá",
+    "usage_vi": "",
+    "example": "He rationalized his bad behavior.",
+    "example_vi": "Anh ta biện minh cho hành vi xấu."
+   },
+   "the hood": {
+    "lemma": "the hood",
+    "pos": "noun",
+    "ipa": "/hʊd/",
+    "meaning_vi": "khu phố (nghèo) nơi mình lớn lên",
+    "usage_vi": "Tiếng lóng Mỹ, viết tắt neighborhood.",
+    "example": "He never forgot the hood.",
+    "example_vi": "Anh ấy không bao giờ quên khu phố cũ."
+   },
+   "confinement": {
+    "lemma": "confinement",
+    "pos": "noun",
+    "ipa": "/kənˈfaɪnmənt/",
+    "meaning_vi": "sự giam giữ",
+    "usage_vi": "solitary confinement = biệt giam.",
+    "example": "He spent years in solitary confinement.",
+    "example_vi": "Ông bị biệt giam nhiều năm."
+   }
+  },
+  "notes": [
+   "Shaka Senghor từng ngồi tù 19 năm vì tội giết người, nay hoạt động cải cách tư pháp hình sự.",
+   "Giọng Mỹ vùng Detroit, trầm, nói chậm và chắc; hợp để nhại ngữ điệu kể chuyện."
+  ]
+ },
+ {
+  "id": "en-ted-loftus-memory",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "PB2OegI6wvI",
+   "url": "https://www.ted.com/talks/elizabeth_loftus_the_fiction_of_memory",
+   "title": "How reliable is your memory?",
+   "speaker": "Elizabeth Loftus",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/elizabeth_loftus_the_fiction_of_memory/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/16/98/011/products/2013g-elizabeth-loftus-011-fallback-5c86cd64f58d1ebf172590dde2a1ad2d-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 3.61,
+    "end": 11.35,
+    "text": "I'd like to tell you about a legal case that I worked on involving a man named Steve Titus.",
+    "verified": true,
+    "vi": "Tôi muốn kể với các bạn về một vụ án mà tôi từng tham gia, liên quan đến một người tên là Steve Titus."
+   },
+   {
+    "start": 11.73,
+    "end": 14.99,
+    "text": "Titus was a restaurant manager.",
+    "verified": true,
+    "vi": "Titus là quản lý nhà hàng."
+   },
+   {
+    "start": 14.99,
+    "end": 23.83,
+    "text": "He was 31 years old, he lived in Seattle, Washington, he was engaged to Gretchen, about to be married, she was the love of his life.",
+    "verified": true,
+    "vi": "Anh 31 tuổi, sống ở Seattle, Washington, đã đính hôn với Gretchen, sắp cưới, cô là tình yêu của đời anh."
+   },
+   {
+    "start": 24.09,
+    "end": 29.03,
+    "text": "And one night, the couple went out for a romantic restaurant meal.",
+    "verified": true,
+    "vi": "Một tối, đôi bạn đi ăn tối lãng mạn ở nhà hàng."
+   },
+   {
+    "start": 29.03,
+    "end": 33.17,
+    "text": "They were on their way home, and they were pulled over by a police officer.",
+    "verified": true,
+    "vi": "Trên đường về nhà, họ bị một cảnh sát chặn xe."
+   },
+   {
+    "start": 33.65,
+    "end": 47.71,
+    "text": "You see, Titus' car sort of resembled a car that was driven earlier in the evening by a man who raped a female hitchhiker, and Titus kind of resembled that rapist.",
+    "verified": true,
+    "vi": "Bạn biết đấy, xe của Titus hơi giống chiếc xe mà một gã đàn ông lái trước đó trong tối, gã đã cưỡng hiếp một phụ nữ đi nhờ xe, và Titus cũng hơi giống tên hiếp dâm đó."
+   },
+   {
+    "start": 48.21,
+    "end": 57.43,
+    "text": "So the police took a picture of Titus, they put it in a photo lineup, they later showed it to the victim, and she pointed to Titus' photo.",
+    "verified": true,
+    "vi": "Thế là cảnh sát chụp ảnh Titus, cho vào một bộ ảnh nhận dạng, sau đó cho nạn nhân xem, và cô chỉ vào ảnh Titus."
+   },
+   {
+    "start": 57.43,
+    "end": 60.15,
+    "text": "She said, \"That one's the closest.\"",
+    "verified": true,
+    "vi": "Cô nói: \"Người đó giống nhất.\""
+   },
+   {
+    "start": 60.87,
+    "end": 74.75,
+    "text": "The police and the prosecution proceeded with a trial, and when Steve Titus was put on trial for rape, the rape victim got on the stand and said, \"I'm absolutely positive that's the man.\"",
+    "verified": true,
+    "vi": "Cảnh sát và bên công tố tiến hành xét xử, và khi Steve Titus bị đưa ra xét xử tội hiếp dâm, nạn nhân lên bục nhân chứng và nói: \"Tôi hoàn toàn chắc chắn đó là người đàn ông ấy.\""
+   },
+   {
+    "start": 75.05,
+    "end": 77.43,
+    "text": "And Titus was convicted.",
+    "verified": true,
+    "vi": "Và Titus bị kết tội."
+   },
+   {
+    "start": 77.79,
+    "end": 88.31,
+    "text": "He proclaimed his innocence, his family screamed at the jury, his fiancée collapsed on the floor sobbing, and Titus is taken away to jail.",
+    "verified": true,
+    "vi": "Anh khẳng định mình vô tội, gia đình anh gào thét với bồi thẩm đoàn, vị hôn thê ngã quỵ xuống sàn khóc nức nở, và Titus bị giải đi vào tù."
+   },
+   {
+    "start": 88.43,
+    "end": 91.81,
+    "text": "So what would you do at this point?",
+    "verified": true,
+    "vi": "Vậy đến lúc này bạn sẽ làm gì?"
+   },
+   {
+    "start": 91.99,
+    "end": 93.23,
+    "text": "What would you do?",
+    "verified": true,
+    "vi": "Bạn sẽ làm gì?"
+   },
+   {
+    "start": 93.79,
+    "end": 99.75,
+    "text": "Well, Titus lost complete faith in the legal system, and yet he got an idea.",
+    "verified": true,
+    "vi": "Titus mất hoàn toàn niềm tin vào hệ thống pháp luật, nhưng anh nảy ra một ý."
+   },
+   {
+    "start": 99.75,
+    "end": 113.55,
+    "text": "He called up the local newspaper, he got the interest of an investigative journalist, and that journalist actually found the real rapist, a man who ultimately confessed to this rape,",
+    "verified": true,
+    "vi": "Anh gọi cho tờ báo địa phương, thu hút được sự quan tâm của một nhà báo điều tra, và nhà báo đó đã thực sự tìm ra kẻ hiếp dâm thật, một gã cuối cùng đã thú nhận vụ này,"
+   },
+   {
+    "start": 113.61,
+    "end": 123.27,
+    "text": "a man who was thought to have committed 50 rapes in that area, and when this information was given to the judge, the judge set Titus free.",
+    "verified": true,
+    "vi": "một gã bị cho là đã gây ra 50 vụ hiếp dâm trong vùng, và khi thông tin này được trình lên thẩm phán, thẩm phán trả tự do cho Titus."
+   },
+   {
+    "start": 124.23,
+    "end": 128.27,
+    "text": "And really, that's where this case should have ended.",
+    "verified": true,
+    "vi": "Và đáng lẽ vụ án nên kết thúc ở đó."
+   },
+   {
+    "start": 128.27,
+    "end": 129.25,
+    "text": "It should have been over.",
+    "verified": true,
+    "vi": "Đáng lẽ nó đã xong rồi."
+   },
+   {
+    "start": 129.25,
+    "end": 135.21,
+    "text": "Titus should have thought of this as a horrible year, a year of accusation and trial, but over.",
+    "verified": true,
+    "vi": "Đáng lẽ Titus nên coi đó là một năm khủng khiếp, một năm bị buộc tội và xét xử, nhưng đã qua."
+   },
+   {
+    "start": 135.41,
+    "end": 137.45,
+    "text": "It didn't end that way.",
+    "verified": true,
+    "vi": "Nhưng nó không kết thúc như vậy."
+   },
+   {
+    "start": 138.11,
+    "end": 140.09,
+    "text": "Titus was so bitter.",
+    "verified": true,
+    "vi": "Titus cay đắng vô cùng."
+   },
+   {
+    "start": 140.09,
+    "end": 142.89,
+    "text": "He'd lost his job. He couldn't get it back.",
+    "verified": true,
+    "vi": "Anh mất việc. Anh không thể lấy lại được."
+   },
+   {
+    "start": 143.01,
+    "end": 144.25,
+    "text": "He lost his fiancée.",
+    "verified": false,
+    "vi": "Anh mất vị hôn thê."
+   },
+   {
+    "start": 144.75,
+    "end": 147.57,
+    "text": "She couldn't put up with his persistent anger.",
+    "verified": true,
+    "vi": "Cô không chịu nổi cơn giận dai dẳng của anh."
+   },
+   {
+    "start": 147.65,
+    "end": 157.41,
+    "text": "He lost his entire savings, and so he decided to file a lawsuit against the police and others whom he felt were responsible for his suffering.",
+    "verified": true,
+    "vi": "Anh mất hết tiền tiết kiệm, nên anh quyết định khởi kiện cảnh sát và những người mà anh cho là phải chịu trách nhiệm cho nỗi khổ của mình."
+   },
+   {
+    "start": 157.67,
+    "end": 171.47,
+    "text": "And that's when I really started working on this case, trying to figure out how did that victim go from \"That one's the closest\" to \"I'm absolutely positive that's the guy.\"",
+    "verified": true,
+    "vi": "Và đó là lúc tôi thực sự bắt đầu làm việc với vụ này, cố tìm hiểu làm thế nào nạn nhân đi từ \"Người đó giống nhất\" đến \"Tôi hoàn toàn chắc chắn đó là hắn\"."
+   }
+  ],
+  "glossary": {
+   "legal case": {
+    "lemma": "legal case",
+    "pos": "noun",
+    "ipa": "/ˈliːɡəl keɪs/",
+    "meaning_vi": "vụ án, vụ việc pháp lý",
+    "usage_vi": "work on a case = tham gia/xử lý một vụ.",
+    "example": "The lawyer won a famous legal case.",
+    "example_vi": "Luật sư thắng một vụ án nổi tiếng."
+   },
+   "engaged": {
+    "lemma": "engaged (to sb)",
+    "pos": "adjective",
+    "ipa": "/ɪnˈɡeɪdʒd/",
+    "meaning_vi": "đã đính hôn",
+    "usage_vi": "fiancé (nam) / fiancée (nữ) = vị hôn phu/hôn thê.",
+    "example": "She's engaged to a lawyer.",
+    "example_vi": "Cô ấy đã đính hôn với một luật sư."
+   },
+   "pulled over": {
+    "lemma": "pull sb over",
+    "pos": "phrasal verb",
+    "ipa": "/pʊl ˈoʊvər/",
+    "meaning_vi": "(cảnh sát) chặn xe, bắt tấp vào lề",
+    "usage_vi": "",
+    "example": "I got pulled over for speeding.",
+    "example_vi": "Tôi bị chặn xe vì chạy quá tốc độ."
+   },
+   "resembled": {
+    "lemma": "resemble",
+    "pos": "verb",
+    "ipa": "/rɪˈzembəl/",
+    "meaning_vi": "giống, trông giống",
+    "usage_vi": "Không dùng 'resemble to'.",
+    "example": "She resembles her mother.",
+    "example_vi": "Cô ấy giống mẹ."
+   },
+   "hitchhiker": {
+    "lemma": "hitchhiker",
+    "pos": "noun",
+    "ipa": "/ˈhɪtʃhaɪkər/",
+    "meaning_vi": "người đi nhờ xe (vẫy xe dọc đường)",
+    "usage_vi": "hitchhike = đi nhờ xe.",
+    "example": "We picked up a hitchhiker.",
+    "example_vi": "Chúng tôi cho một người đi nhờ xe."
+   },
+   "photo lineup": {
+    "lemma": "photo lineup",
+    "pos": "noun",
+    "ipa": "/ˈfoʊtoʊ ˈlaɪnʌp/",
+    "meaning_vi": "bộ ảnh để nhân chứng nhận dạng",
+    "usage_vi": "lineup = hàng người để nhận dạng.",
+    "example": "The victim identified him in a photo lineup.",
+    "example_vi": "Nạn nhân nhận ra hắn trong bộ ảnh."
+   },
+   "prosecution": {
+    "lemma": "the prosecution",
+    "pos": "noun",
+    "ipa": "/ˌprɑːsɪˈkjuːʃən/",
+    "meaning_vi": "bên công tố, bên buộc tội",
+    "usage_vi": "Đối lập: the defense (bên bào chữa).",
+    "example": "The prosecution called its first witness.",
+    "example_vi": "Bên công tố gọi nhân chứng đầu tiên."
+   },
+   "the stand": {
+    "lemma": "the (witness) stand",
+    "pos": "noun",
+    "ipa": "/stænd/",
+    "meaning_vi": "bục nhân chứng",
+    "usage_vi": "take the stand = lên bục làm chứng.",
+    "example": "The witness took the stand.",
+    "example_vi": "Nhân chứng lên bục khai."
+   },
+   "convicted": {
+    "lemma": "convict",
+    "pos": "verb",
+    "ipa": "/kənˈvɪkt/",
+    "meaning_vi": "kết tội",
+    "usage_vi": "be convicted of + tội; danh từ conviction. Đối lập: acquit (tuyên trắng án).",
+    "example": "He was convicted of fraud.",
+    "example_vi": "Ông ta bị kết tội lừa đảo."
+   },
+   "proclaimed his innocence": {
+    "lemma": "proclaim one's innocence",
+    "pos": "phrase",
+    "ipa": "/proʊˈkleɪm ˈɪnəsəns/",
+    "meaning_vi": "khẳng định mình vô tội",
+    "usage_vi": "Tương tự: maintain one's innocence.",
+    "example": "She proclaimed her innocence until the end.",
+    "example_vi": "Bà khẳng định mình vô tội đến cùng."
+   },
+   "jury": {
+    "lemma": "jury",
+    "pos": "noun",
+    "ipa": "/ˈdʒʊri/",
+    "meaning_vi": "bồi thẩm đoàn",
+    "usage_vi": "juror = một bồi thẩm viên.",
+    "example": "The jury reached a verdict.",
+    "example_vi": "Bồi thẩm đoàn đã ra phán quyết."
+   },
+   "confessed": {
+    "lemma": "confess",
+    "pos": "verb",
+    "ipa": "/kənˈfes/",
+    "meaning_vi": "thú nhận, thú tội",
+    "usage_vi": "confess to (doing) sth; danh từ confession.",
+    "example": "He confessed to the crime.",
+    "example_vi": "Hắn thú nhận tội ác."
+   },
+   "file a lawsuit": {
+    "lemma": "file a lawsuit",
+    "pos": "verb phrase",
+    "ipa": "/faɪl ə ˈlɔːsuːt/",
+    "meaning_vi": "đệ đơn kiện",
+    "usage_vi": "file a lawsuit against sb.",
+    "example": "They filed a lawsuit against the city.",
+    "example_vi": "Họ đệ đơn kiện thành phố."
+   }
+  },
+  "notes": [
+   "Elizabeth Loftus là nhà tâm lý học nổi tiếng về trí nhớ sai, thường làm chuyên gia ở toà.",
+   "Giọng Mỹ chuẩn, rõ, nhịp kể chuyện; nhiều từ vựng tố tụng: prosecution, jury, convicted, lawsuit."
+  ]
+ },
+ {
+  "id": "en-ted-cain-3",
+  "lang": "en",
+  "level": "C1",
+  "source": {
+   "platform": "mp4",
+   "videoId": "c0KYU2j0TM4",
+   "url": "https://www.ted.com/talks/susan_cain_the_power_of_introverts",
+   "title": "The power of introverts (phần 3)",
+   "speaker": "Susan Cain",
+   "channel": "TED",
+   "license": "CC BY-NC-ND 4.0 (TED)",
+   "transcript": "https://www.ted.com/talks/susan_cain_the_power_of_introverts/transcript",
+   "file": "https://py.tedcdn.com/consus/projects/00/08/02/004/products/2012-susan-cain-004-fallback-66ef4cf9770be3e7a83e06c8383de267-1200k.mp4"
+  },
+  "segments": [
+   {
+    "start": 275.23,
+    "end": 283.53,
+    "text": "Our most important institutions, our schools and our workplaces, they are designed mostly for extroverts and for extroverts' need for lots of stimulation.",
+    "verified": true,
+    "vi": "Những thiết chế quan trọng nhất của chúng ta, trường học và nơi làm việc, phần lớn được thiết kế cho người hướng ngoại và nhu cầu được kích thích nhiều của họ."
+   },
+   {
+    "start": 284.13,
+    "end": 295.63,
+    "text": "And also we have this belief system right now that I call the new groupthink, which holds that all creativity and all productivity comes from a very oddly gregarious place.",
+    "verified": true,
+    "vi": "Và hiện ta còn có một hệ niềm tin mà tôi gọi là \"tư duy nhóm mới\", cho rằng mọi sáng tạo và năng suất đều đến từ một nơi ồn ào hội hè kỳ lạ."
+   },
+   {
+    "start": 296.97,
+    "end": 303.83,
+    "text": "So if you picture the typical classroom nowadays: When I was going to school, we sat in rows.",
+    "verified": true,
+    "vi": "Vậy nếu bạn hình dung lớp học điển hình ngày nay: hồi tôi đi học, chúng tôi ngồi theo hàng."
+   },
+   {
+    "start": 304.27,
+    "end": 308.23,
+    "text": "We sat in rows of desks like this, and we did most of our work pretty autonomously.",
+    "verified": true,
+    "vi": "Chúng tôi ngồi theo hàng bàn như thế này, và làm phần lớn bài vở khá độc lập."
+   },
+   {
+    "start": 308.35,
+    "end": 314.67,
+    "text": "But nowadays, your typical classroom has pods of desks – four or five or six or seven kids all facing each other.",
+    "verified": true,
+    "vi": "Nhưng ngày nay, lớp học điển hình có những cụm bàn, bốn, năm, sáu hay bảy đứa trẻ ngồi quay mặt vào nhau."
+   },
+   {
+    "start": 314.67,
+    "end": 316.95,
+    "text": "And kids are working in countless group assignments.",
+    "verified": true,
+    "vi": "Và trẻ em làm vô số bài tập nhóm."
+   },
+   {
+    "start": 316.95,
+    "end": 325.55,
+    "text": "Even in subjects like math and creative writing, which you think would depend on solo flights of thought, kids are now expected to act as committee members.",
+    "verified": true,
+    "vi": "Ngay cả ở những môn như toán và viết sáng tạo, vốn tưởng phải dựa vào suy nghĩ một mình, trẻ giờ cũng bị yêu cầu cư xử như thành viên một uỷ ban."
+   },
+   {
+    "start": 325.55,
+    "end": 334.07,
+    "text": "And for the kids who prefer to go off by themselves or just to work alone, those kids are seen as outliers often or, worse, as problem cases.",
+    "verified": true,
+    "vi": "Còn những đứa trẻ thích tách riêng hay làm việc một mình thì thường bị xem là kẻ lạc loài, hoặc tệ hơn là trường hợp có vấn đề."
+   },
+   {
+    "start": 337.35,
+    "end": 349.71,
+    "text": "And the vast majority of teachers reports believing that the ideal student is an extrovert as opposed to an introvert, even though introverts actually get better grades and are more knowledgeable, according to research.",
+    "verified": true,
+    "vi": "Và đại đa số giáo viên cho biết họ tin học sinh lý tưởng là người hướng ngoại chứ không phải hướng nội, dù theo nghiên cứu, người hướng nội thật ra đạt điểm cao hơn và hiểu biết nhiều hơn."
+   },
+   {
+    "start": 349.77,
+    "end": 355.05,
+    "text": "Okay, same thing is true in our workplaces.",
+    "verified": true,
+    "vi": "Được rồi, nơi làm việc cũng vậy."
+   },
+   {
+    "start": 355.29,
+    "end": 363.29,
+    "text": "Now, most of us work in open plan offices, without walls, where we are subject to the constant noise and gaze of our coworkers.",
+    "verified": true,
+    "vi": "Giờ phần lớn chúng ta làm việc trong văn phòng mở, không tường, nơi ta liên tục chịu tiếng ồn và ánh nhìn của đồng nghiệp."
+   },
+   {
+    "start": 363.75,
+    "end": 374.69,
+    "text": "And when it comes to leadership, introverts are routinely passed over for leadership positions, even though introverts tend to be very careful, much less likely to take outsize risks – which is something we might all favor nowadays.",
+    "verified": true,
+    "vi": "Và khi nói đến lãnh đạo, người hướng nội thường xuyên bị bỏ qua khi xét vị trí lãnh đạo, dù họ thường rất cẩn trọng, ít khi chấp nhận rủi ro quá lớn, điều mà có lẽ ngày nay ai cũng mong."
+   },
+   {
+    "start": 374.69,
+    "end": 385.95,
+    "text": "And interesting research by Adam Grant at the Wharton School has found that introverted leaders often deliver better outcomes than extroverts do, because when they are managing proactive employees,",
+    "verified": true,
+    "vi": "Và một nghiên cứu thú vị của Adam Grant ở trường Wharton cho thấy lãnh đạo hướng nội thường đạt kết quả tốt hơn lãnh đạo hướng ngoại, vì khi quản lý những nhân viên chủ động,"
+   },
+   {
+    "start": 385.95,
+    "end": 398.95,
+    "text": "they're much more likely to let those employees run with their ideas, whereas an extrovert can, quite unwittingly, get so excited about things that they're putting their own stamp on things, and other people's ideas might not as easily then bubble up to the surface.",
+    "verified": true,
+    "vi": "họ dễ để nhân viên tự triển khai ý tưởng hơn, trong khi người hướng ngoại có thể vô tình hào hứng quá mức đến mức áp dấu ấn của mình lên mọi thứ, và ý tưởng của người khác khó nổi lên bề mặt."
+   },
+   {
+    "start": 399.47,
+    "end": 403.37,
+    "text": "Now in fact, some of our transformative leaders in history have been introverts.",
+    "verified": true,
+    "vi": "Thật ra, một số nhà lãnh đạo làm thay đổi lịch sử là người hướng nội."
+   },
+   {
+    "start": 403.37,
+    "end": 405.35,
+    "text": "I'll give you some examples.",
+    "verified": true,
+    "vi": "Tôi sẽ đưa vài ví dụ."
+   },
+   {
+    "start": 405.59,
+    "end": 412.29,
+    "text": "Eleanor Roosevelt, Rosa Parks, Gandhi – all these people described themselves as quiet and soft-spoken and even shy.",
+    "verified": true,
+    "vi": "Eleanor Roosevelt, Rosa Parks, Gandhi, tất cả họ đều tự mô tả mình là người trầm lặng, nói nhỏ nhẹ, thậm chí nhút nhát."
+   },
+   {
+    "start": 412.29,
+    "end": 418.19,
+    "text": "And they all took the spotlight, even though every bone in their bodies was telling them not to.",
+    "verified": true,
+    "vi": "Và tất cả họ đều bước ra ánh đèn sân khấu, dù từng thớ thịt trong người bảo họ đừng làm thế."
+   },
+   {
+    "start": 419.47,
+    "end": 426.19,
+    "text": "And this turns out to have a special power all its own, because people could feel that these leaders were at the helm not because they enjoyed directing others",
+    "verified": true,
+    "vi": "Và hoá ra điều này có một sức mạnh đặc biệt riêng, vì người ta cảm nhận được những nhà lãnh đạo ấy cầm lái không phải vì họ thích chỉ huy người khác"
+   },
+   {
+    "start": 426.19,
+    "end": 432.95,
+    "text": "and not out of the pleasure of being looked at; they were there because they had no choice, because they were driven to do what they thought was right.",
+    "verified": true,
+    "vi": "và không phải vì thích được nhìn ngắm; họ ở đó vì không có lựa chọn nào khác, vì họ bị thôi thúc làm điều họ cho là đúng."
+   }
+  ],
+  "glossary": {
+   "extroverts": {
+    "lemma": "extrovert",
+    "pos": "noun",
+    "ipa": "/ˈekstrəvɜːrt/",
+    "meaning_vi": "người hướng ngoại",
+    "usage_vi": "Trái nghĩa: introvert.",
+    "example": "Extroverts love parties.",
+    "example_vi": "Người hướng ngoại thích tiệc tùng."
+   },
+   "stimulation": {
+    "lemma": "stimulation",
+    "pos": "noun",
+    "ipa": "/ˌstɪmjəˈleɪʃən/",
+    "meaning_vi": "sự kích thích",
+    "usage_vi": "stimulate = kích thích.",
+    "example": "Babies need stimulation.",
+    "example_vi": "Trẻ sơ sinh cần được kích thích."
+   },
+   "groupthink": {
+    "lemma": "groupthink",
+    "pos": "noun",
+    "ipa": "/ˈɡruːpθɪŋk/",
+    "meaning_vi": "tư duy bầy đàn, tư duy nhóm",
+    "usage_vi": "",
+    "example": "Groupthink leads to bad decisions.",
+    "example_vi": "Tư duy bầy đàn dẫn đến quyết định tồi."
+   },
+   "gregarious": {
+    "lemma": "gregarious",
+    "pos": "adjective",
+    "ipa": "/ɡrɪˈɡeriəs/",
+    "meaning_vi": "thích giao du, hợp đàn",
+    "usage_vi": "",
+    "example": "He's a gregarious person.",
+    "example_vi": "Anh ấy là người thích giao du."
+   },
+   "autonomously": {
+    "lemma": "autonomously",
+    "pos": "adverb",
+    "ipa": "/ɔːˈtɑːnəməsli/",
+    "meaning_vi": "một cách độc lập, tự chủ",
+    "usage_vi": "",
+    "example": "The robot works autonomously.",
+    "example_vi": "Robot hoạt động tự động."
+   },
+   "outliers": {
+    "lemma": "outlier",
+    "pos": "noun",
+    "ipa": "/ˈaʊtlaɪər/",
+    "meaning_vi": "kẻ lạc loài, trường hợp ngoại lệ",
+    "usage_vi": "",
+    "example": "He was always an outlier at school.",
+    "example_vi": "Ở trường cậu luôn là kẻ khác biệt."
+   },
+   "vast majority": {
+    "lemma": "the vast majority",
+    "pos": "phrase",
+    "ipa": "/væst məˈdʒɔːrəti/",
+    "meaning_vi": "đại đa số",
+    "usage_vi": "",
+    "example": "The vast majority agreed.",
+    "example_vi": "Đại đa số đồng ý."
+   },
+   "open plan offices": {
+    "lemma": "open-plan office",
+    "pos": "noun",
+    "ipa": "/ˌoʊpən ˈplæn/",
+    "meaning_vi": "văn phòng mở (không vách ngăn)",
+    "usage_vi": "",
+    "example": "I can't focus in an open-plan office.",
+    "example_vi": "Tôi không tập trung được ở văn phòng mở."
+   },
+   "passed over": {
+    "lemma": "pass sb over",
+    "pos": "phrasal verb",
+    "ipa": "/pæs ˈoʊvər/",
+    "meaning_vi": "bỏ qua (khi xét thăng chức)",
+    "usage_vi": "",
+    "example": "She was passed over for promotion.",
+    "example_vi": "Cô bị bỏ qua khi xét thăng chức."
+   },
+   "unwittingly": {
+    "lemma": "unwittingly",
+    "pos": "adverb",
+    "ipa": "/ʌnˈwɪtɪŋli/",
+    "meaning_vi": "vô tình, không cố ý",
+    "usage_vi": "",
+    "example": "He unwittingly broke the rules.",
+    "example_vi": "Anh vô tình phạm quy."
+   },
+   "spotlight": {
+    "lemma": "spotlight",
+    "pos": "noun",
+    "ipa": "/ˈspɑːtlaɪt/",
+    "meaning_vi": "ánh đèn sân khấu; sự chú ý",
+    "usage_vi": "in the spotlight = được chú ý.",
+    "example": "She doesn't like being in the spotlight.",
+    "example_vi": "Cô không thích bị chú ý."
+   },
+   "at the helm": {
+    "lemma": "at the helm",
+    "pos": "idiom",
+    "ipa": "/helm/",
+    "meaning_vi": "cầm lái, nắm quyền điều hành",
+    "usage_vi": "helm = bánh lái.",
+    "example": "With her at the helm, the company grew fast.",
+    "example_vi": "Dưới sự điều hành của bà, công ty lớn nhanh."
+   },
+   "softspoken": {
+    "lemma": "soft-spoken",
+    "pos": "adjective",
+    "ipa": "/ˌsɔːftˈspoʊkən/",
+    "meaning_vi": "nói nhỏ nhẹ",
+    "usage_vi": "",
+    "example": "My teacher was soft-spoken but strict.",
+    "example_vi": "Cô giáo tôi nói nhỏ nhẹ nhưng nghiêm."
+   }
+  },
+  "notes": [
+   "Phần 3 của bài Susan Cain, nối tiếp phần 2. Giọng Mỹ, nói nhẹ nhàng, rõ, tốc độ vừa."
+  ]
  }
 ]
