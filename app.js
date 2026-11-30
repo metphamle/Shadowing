@@ -98,7 +98,8 @@ function renderLib(){
   const f=$("lvl-filter"); f.innerHTML="";
   ["Tất cả",...LEVELS].forEach(l=>{ const b=el("button","chip",l); b.type="button"; b.setAttribute("aria-pressed",String(l===level)); b.onclick=()=>{level=l; renderLib();}; f.appendChild(b); });
   const list=$("clips"); list.innerHTML="";
-  const vis=clips.filter(c=>c.lang===lang && (level==="Tất cả"||c.level===level));
+  const vis=clips.filter(c=>c.lang===lang && (level==="Tất cả"||c.level===level))
+    .sort((x,y)=>(LEVELS.indexOf(x.level)-LEVELS.indexOf(y.level)) || (x.user?1:0)-(y.user?1:0));
   $("lib-empty").hidden = vis.length>0;
   vis.forEach(c=>{
     const li=el("li"), b=el("button","clip"); b.type="button";
