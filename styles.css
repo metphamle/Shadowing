@@ -251,3 +251,16 @@ dialog h2{font-size:1.3rem}
   .controls .btn{padding:10px 8px;font-size:.85rem;gap:6px}
   .controls .btn svg{width:16px;height:16px}
 }
+
+/* Chữ đậm và tương phản hơn cho dễ đọc */
+:root{--muted:#54493d;--faint:#76695a}
+@media (prefers-color-scheme:dark){:root{--muted:#cdbfad;--faint:#a39581}}
+body{font-weight:500;font-size:15.5px}
+.sentence{font-weight:600}
+.clip .t{font-weight:700}
+.seg-line{color:var(--fg)}
+.seg-line[aria-current="true"]{font-weight:600}
+.trans,.clip .s,.clip-meta,.status,.heard-line,.pop-body,.timing-body p{font-weight:500}
+.chip,.seg button,.btn{font-weight:700}
+.mode,.field.check{font-weight:500}
+.foot{color:var(--muted)}
